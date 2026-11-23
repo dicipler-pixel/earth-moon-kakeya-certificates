@@ -4,7 +4,9 @@ from copy import deepcopy
 from itertools import combinations
 from pathlib import Path
 import json
+import os
 import random
+import sys
 import time
 
 from decision_dag import Context, DecisionDAG, Registry, basis_of, digest
@@ -54,9 +56,29 @@ def run():
         known, _ = c.closure(c.state(selection))
         assert len(known) == c.n
         passed.append(name+' complete calibration survives the quotient-space engine')
-    random_dir = Path(__file__).resolve().parent.parent/'frontier/certificates/random'
+    # The prior arbitrary-initial-T certificates are input data: they were produced
+    # by an earlier engine and must not be regenerated here, or the check would be
+    # comparing the engine with itself.  They are looked for in the location the
+    # original run used and in an override, and their ABSENCE is reported loudly
+    # rather than silently shrinking the check.
+    EXPECTED_RANDOM = 240
+    default_dir = Path(__file__).resolve().parent.parent/'frontier/certificates/random'
+    override = os.environ.get('AK_RANDOM_CERT_DIR')
+    random_dir = None
+    for cand in ([Path(override)] if override else []) + [default_dir]:
+        if cand.is_dir():
+            random_dir = cand
+            break
     random_checked = 0
-    if random_dir.exists():
+    if random_dir is None:
+        random_status = ('MISSING: the %d prior arbitrary-initial-T certificates are not '
+                         'present (looked in %s and in AK_RANDOM_CERT_DIR); this check did NOT run'
+                         % (EXPECTED_RANDOM, default_dir))
+        print('WARNING: ' + random_status, file=sys.stderr, flush=True)
+        if os.environ.get('AK_REQUIRE_RANDOM') == '1' or '--require-random' in sys.argv:
+            raise SystemExit('verify_engine: refusing to report a passing suite while the '
+                             'prior-certificate check cannot run. ' + random_status)
+    else:
         for path in sorted(random_dir.glob('*.json')):
             cert = json.loads(path.read_text())
             check_primal(cert)
@@ -68,6 +90,9 @@ def run():
             known, _ = c.closure(c.state(selection))
             assert known == [c.ids[tuple(v)] for v in cert['forced_vertices']]
             random_checked += 1
+        random_status = 'CHECKED %d of %d' % (random_checked, EXPECTED_RANDOM)
+        if random_checked != EXPECTED_RANDOM:
+            random_status += ' (SHORT: fewer certificates present than the original run checked)'
         passed.append(f'{random_checked} prior arbitrary-initial-T certificates agree with new exact closures')
     p = {'schema': 'arithmetic-kakeya-tower-v1', 'name': 'positive DAG control',
          'dims': [1], 'X': [[0, 0], [1, 0], [0, 1]], 'levels': [[]],
@@ -132,6 +157,9 @@ def run():
         raise AssertionError('Stale scope was accepted.')
     result = {'all_passed': True, 'checks': passed, 'rejected_false_controls': bad_controls,
               'random_existing_certificates_checked': random_checked,
+              'random_existing_certificates_status': random_status,
+              'random_existing_certificates_expected': EXPECTED_RANDOM,
+              'random_existing_certificates_directory': str(random_dir) if random_dir else None,
               'seconds': time.perf_counter()-started, 'lean_formalized': False}
     save(RESULTS/'engine_verification.json', result)
     print(json.dumps(result, indent=2), flush=True)

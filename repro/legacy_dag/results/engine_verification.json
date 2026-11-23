@@ -23,6 +23,9 @@
     "stale obstruction reused after changing edge labels"
   ],
   "random_existing_certificates_checked": 240,
-  "seconds": 3.5378209949994925,
+  "random_existing_certificates_status": "CHECKED 240 of 240",
+  "random_existing_certificates_expected": 240,
+  "random_existing_certificates_directory": "/workspace/nucleus/work/projects/p-02ab8f4971644728addd6028cc77188b/repo/repro/frontier/certificates/random",
+  "seconds": 6.207473843009211,
   "lean_formalized": false
 }
