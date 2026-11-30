@@ -1,10 +1,21 @@
-# The Weight Between and the Exit Line — code and proofs (v4)
+# The Weight Between and the Exit Line — code and proofs (v5)
 
-Jeromie Beasley, 4 November 2026.
+Jeromie Beasley, 4 November 2026; revised 30 November 2026.
 
 This archive holds everything behind the numbers and the machine-checked steps of the paper
 *The Weight Between and the Exit Line*. The paper itself (PDF) and its web edition (HTML) are
 uploaded as separate files beside this archive.
+
+**What is new in v5.** The paper's one open step is closed. §5.5 now derives the entanglement
+ladder from $T_R$: the Schwarz--Christoffel rectangle of the hidden-band curve (Lemma 5.5), the
+biorthogonal Bloch mode (5.6), its endpoint quantisation (5.7), the half-chain Cauchy sum giving the
+level of $C_R$ (5.8), and the third-kind period identity that fixes the phase as the Abel image of
+$z_0=-v/w$ (Theorem 5.9). `scripts/s19_period_identity.py` evaluates the five period quantities by
+direct quadrature at six gapped points and checks the identity in both forms. `notes/exit_ladder/`
+holds the working note behind §5.5 with every identity and number, including a check script that
+independent code reproduces. Nothing in the paper now rests on a numerical agreement; the remaining
+scope statement, that the argument covers the cut-edge family and not the whole spectrum of $T_R$,
+is carried in the paper's Scope paragraph.
 
 ## Layout
 
@@ -16,6 +27,7 @@ uploaded as separate files beside this archive.
 | `outputs/` | The printed results of the scripts from the reference run quoted in the paper. |
 | `figures/` | Figure `fig09_exit_ladder_v2` (PNG and PDF) used by the paper, made by `scripts/fig09_exit_ladder_v2.py`; `fig09_exit_ladder` is the earlier figure, made by `scripts/fig09_exit_ladder.py`. |
 | `lean/votkp/` | The author's Lean file `VOTKP/MatterDisk.lean` (Lean 4 v4.34.1, Mathlib v4.34.1). Build with `lake build` inside `lean/votkp/`. |
+| `notes/exit_ladder/` | The working note behind §5.5 (`abel_step.md`, `.tex`, `.pdf`) with `abel_step_checks.py` (the exact algebraic proof, plus a 200-point sweep), `tR_spectrum.py` (independent diagonalisation of $T_R$ and the four-point check of $\lambda_j=j\tau+i\eta$), `ladder_check.py`, `structure_probe.py` (a recorded dead end) and `tail_probe.py`. |
 | `lean/formal_suite/` | The imported formal suite `MatterGas` (matrix-block theorems for the weight between), prepared with OpenAI tools for the formal development of *Matter, Then On Down* and kept as imported. Build with `lake build` inside `lean/formal_suite/`. Its `formalization_status.md` refers to audit files that are not in this archive; see `lean/formal_suite/AUDIT_ARTIFACTS_NOT_INCLUDED.md`. |
 
 ## Running the scripts
@@ -27,6 +39,7 @@ Python 3 with `numpy`, `scipy`, `mpmath`, `sympy` and `matplotlib`.
 | `s15_exit_ladder_v2.py` | Eigenvector residual of `C_R` on the selected edge eigenvectors of `T_R` (600 levels, three per point, asserted), the ladder spacing (400 pairs) and phase at 200 random points, the in/out verdict, the dimer limit, the exit line, the maximum of s at the test points | about 15 s |
 | `s16_weight_between_checks_v2.py` | On 400 random contractions: the defect identity, the two order diagnostics, the positive-spectrum agreement, the ordered-eigenvalue comparison and the norm-stability estimate. On 64 interior covariances: the two information inequalities. Also the sharp family, 100 orthogonal projectors (pure Slater states) and the saturating pair | about 2 s |
 | `s17_exit_converse_sympy.py` | The symbolic factorisation behind Theorem 5.4(b), both directions | about 10 s |
+| `s19_period_identity.py` | The third-kind period identity behind Theorem 5.9: $\Phi$, $\Psi$, $\alpha$, $b$ and $\mathrm{Ab}(z_0)$ by direct quadrature at six gapped points, three on each side of the exit line, both forms checked to about $10^{-79}$ | about 1 s |
 | `s18_census_rotation_vs_abel.py` | Plain finite blocks, no commuting operator: the census rotation against the Abel phase at nine points | about 1 s |
 | `s05b_predict_exit.py` | Exits predicted from mean Petermann factor 2 before the run, then measured on a 40-cell block (uses `s05a_exit_line.py`) | about 75 s |
 | `s06_second_model_exit_law.py` | The massive band, where the census exits far earlier | about 60 s |
