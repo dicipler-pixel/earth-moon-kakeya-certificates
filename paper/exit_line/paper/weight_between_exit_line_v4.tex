@@ -38,7 +38,7 @@ Cut a fermionic system into a region $A$ and its complement $B$. The one-body co
 
 On the PT-symmetric Su--Schrieffer--Heeger chain the correlation matrix is a biorthogonal idempotent. There the radial census survives and positivity does not. The band-averaged Petermann factor equals $2$ exactly on the line $E(0)E(\pi)=u^2$, equivalently $(w^2-v^2)^2=2u^2(w^2+v^2)$.
 
-We construct a linearly weighted operator $T_R=\tfrac12\{X+\tfrac12,H\}_R$ that commutes entrywise with the half-chain correlation block. The proof uses only $H(k)^2=E(k)^2I$, so it holds without Hermiticity. Its cut-edge eigenvectors carry an equally spaced entanglement ladder $\varepsilon_j=j\Delta+i\theta$ with one shared phase, and we derive it analytically. The spacing is $\Delta=2\pi K'(k)/K(k)$, with modulus $k=v'/w'$ taken from the Hermitian band hidden in the opened one. The phase is $\theta=\pi F(\arcsin s\,|\,k)/K(k)$, with $s=uw/(w^2-v'^2)$. As a check at 200 sampled gapped points, the eigenvector residual is below $8\times10^{-12}$, the spacing agrees to $2\times10^{-8}$, the phase to $4\times10^{-7}$, and the inside/outside verdict holds at 200 of 200 points. For this ladder we prove simultaneous crossing of the Cayley unit circle and show that its phase reaches $\pi/2$ exactly on the band-averaged Petermann line $\langle K\rangle=2$, in both directions, the converse through an explicit factorisation. The dimer limit is proved exactly. The ladder is derived for the cut-edge family, from the Schwarz--Christoffel rectangle of the hidden band and a third-kind period identity; completeness of that family inside the spectrum of $T_R$ is not claimed.
+We construct a linearly weighted operator $T_R=\tfrac12\{X+\tfrac12,H\}_R$ that commutes entrywise with the half-chain correlation block. The proof uses only $H(k)^2=E(k)^2I$, so it holds without Hermiticity. Its cut-edge eigenvectors carry an equally spaced entanglement ladder $\varepsilon_j=j\Delta+i\theta$ with one shared phase, and we derive it analytically. The spacing is $\Delta=2\pi K'(k)/K(k)$, with modulus $k=v'/w'$ taken from the Hermitian band hidden in the opened one. The phase is $\theta=\pi F(\arcsin s\,|\,k)/K(k)$, with $s=uw/(w^2-v'^2)$. As a check at 200 sampled gapped points, the eigenvector residual is below $8\times10^{-12}$, the spacing agrees to $2\times10^{-8}$, the phase to $7\times10^{-7}$, and the inside/outside verdict holds at 200 of 200 points. For this ladder we prove simultaneous crossing of the Cayley unit circle and show that its phase reaches $\pi/2$ exactly on the band-averaged Petermann line $\langle K\rangle=2$, in both directions, the converse through an explicit factorisation. The dimer limit is proved exactly. The ladder is derived for the cut-edge family, from the Schwarz--Christoffel rectangle of the hidden band and a third-kind period identity; completeness of that family inside the spectrum of $T_R$ is not claimed.
 \end{abstract}
 
 \paragraph{Grades.} \grade{T} proved here; \grade{L} also checked in Lean in the author's formal suite; \grade{V} verified numerically with the stated controls; \grade{R} a known result in this coordinate; \grade{C} open.
@@ -289,7 +289,13 @@ All levels share one phase, and there is no real offset. \grade{T}
 \item the phase error is at most $4.2\times10^{-7}$ on the levels $j=0,\pm1$;
 \item the domain condition $0<s<1$ holds on the whole gapped region by the domain lemma; at the test points the maximum is $0.913$.
 \end{itemize}
-Deeper levels have $\nu$ within $10^{-10}$ of $0$ or $1$. There the nonnormal eigenproblem is ill-conditioned, and they are not used. At $u=0$, $k=v/w$ and the spacing is the elliptic spacing of the Hermitian dimerized chain known from corner-transfer-matrix methods~\cite{peschel04,peschelEisler09}, with the protected $\nu=\tfrac12$ edge level at $j=0$ \grade{R}. Opening the chain keeps the spacing of the hidden Hermitian band and rotates the whole ladder by one phase.
+Deeper levels have $\nu$ within $10^{-10}$ of $0$ or $1$. There the nonnormal eigenproblem is
+ill-conditioned, and they are not used. Re-running this script with the same seed on a different
+linear-algebra build reproduces (a), (d), the level count, the domain bound, the dimer limit and the
+exit-line check to the last printed digit, and gives $2.2\times10^{-8}$ and $6.6\times10^{-7}$ for the
+two maxima in (b) and (c); that second output is printed in Appendix~B.1. Those two maxima move with
+the LAPACK build, as far as the conditioning of the nonnormal eigenproblem permits, and should be read
+as order-of-magnitude statements. The statements they support are unchanged. At $u=0$, $k=v/w$ and the spacing is the elliptic spacing of the Hermitian dimerized chain known from corner-transfer-matrix methods~\cite{peschel04,peschelEisler09}, with the protected $\nu=\tfrac12$ edge level at $j=0$ \grade{R}. Opening the chain keeps the spacing of the hidden Hermitian band and rotates the whole ladder by one phase.
 
 \subsection{The exit theorem}
 \begin{theorem}[the exit ladder]\label{thm:exit}
@@ -524,6 +530,7 @@ Each listing prints the numbers quoted in the text. The outputs are reproduced a
 \subsection*{B.1 \texttt{s15\_exit\_ladder\_v2.py}}
 \lstinputlisting[language=Python]{../scripts/s15_exit_ladder_v2.py}
 \lstinputlisting{../outputs/s15_exit_ladder_v2.txt}
+\lstinputlisting{../outputs/s15_exit_ladder_v2_rerun_20261130.txt}
 \subsection*{B.2 \texttt{s16\_weight\_between\_checks\_v2.py}}
 \lstinputlisting[language=Python]{../scripts/s16_weight_between_checks_v2.py}
 \lstinputlisting{../outputs/s16_weight_between_checks_v2.txt}
