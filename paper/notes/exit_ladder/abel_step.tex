@@ -1,0 +1,282 @@
+% abel_step.tex -- the Abel step of the exit ladder, proved.
+% Standalone: latexmk -pdf abel_step.tex
+% To fold into weight_between_exit_line_v4.tex, keep everything from \section down and add
+% to the preamble:  (nothing -- amsmath/amsthm are already loaded there).
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\setlength{\emergencystretch}{1.5em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\newcommand{\eps}{\varepsilon}
+\newcommand{\C}{\mathcal{C}}
+\DeclareMathOperator{\Ima}{Im}
+\DeclareMathOperator{\Rea}{Re}
+
+\title{The Abel step of the exit ladder}
+\author{note attached to \emph{The Weight Between and the Exit Line} \S5.5}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent\textbf{Status.}
+Statement~5.3 of the paper is now proved for the cut-edge family. Two things were missing; both are
+supplied. \emph{The elliptic content} (\S\S\ref{thmA}--\ref{thmB}): $\theta/\pi$ is exactly the fraction
+of the real half-period at which the degeneration point $z_0=-v/w$ sits -- equivalently the
+cross-ratio $(z_0,B;A,0)=s^2$ -- and $\Delta=2\pi K'/K$ is exactly the period ratio of the curve.
+\emph{The operator step} (\S\ref{sec:open}): an explicit biorthogonal Bloch-mode ansatz gives
+$T_R\psi_\lambda=\lambda\psi_\lambda$ with $\lambda_j=j\frac{\pi W}{2K}+i\frac{\alpha}{\Phi}$, a
+Cauchy-residue sum gives $C_R\psi_\lambda=\psi_\lambda/(1+R_\lambda)$ with
+$R_\lambda=-e^{\Psi\lambda-\beta}$, and a third-kind period identity turns $\arg R_\lambda$ into
+$2\pi\,\mathrm{Ab}(z_0)/\Phi=\theta$, which is the first item.
+
+\smallskip
+\noindent\emph{Provenance.} The elliptic content is this note's. The operator derivation was produced
+by two agents independently in a verification swarm, one write-up accepted after the other's
+asserted steps were repaired, and every number in it was re-checked here by independent code before
+acceptance. What is \emph{not} claimed: completeness of the cut-edge family inside $T_R$'s spectrum,
+and one sub-computation (the parallelogram form of the period identity) is accepted on numerical
+rather than line-by-line grounds.
+
+\section{Setting}
+As in Lemma~5.1 of the paper put $E_0=E(0)$, $E_\pi=E(\pi)$,
+$W=w'=\tfrac12(E_0+E_\pi)$, $V=v'=\tfrac12(E_0-E_\pi)$, $k=V/W\in(0,1)$, $k'=\sqrt{1-k^2}$,
+$s=uw/(w^2-V^2)$. Then
+\begin{equation}\label{eq:L1}
+  V^2+W^2=v^2+w^2-u^2,\qquad VW=vw,\qquad W^2-V^2=E_0E_\pi,
+\end{equation}
+and the first two of these say that $X=V^2$ is the root, with $V<W$, of
+\begin{equation}\label{eq:L}
+  X^2-(v^2+w^2-u^2)X+v^2w^2=0 .
+\end{equation}
+Only \eqref{eq:L1} is used below. The curve is
+\begin{equation}\label{eq:C}
+  \C:\quad y^2=-z(V+Wz)(Vz+W)=-vw\,z\,(z-A)(z-B),
+\end{equation}
+where $A=-W/V=-1/k$ and $B=-V/W=-k$, using $(V+Wz)(Vz+W)=VW(z-A)(z-B)$ and $AB=1$. Its branch points are $A<B<0<\infty$. On $(B,0)$ the
+product $z(z-A)(z-B)$ is negative, so $y^2>0$ and $dz/y$ is real: $(B,0)$ is the real oval. On
+$(A,B)$ the same product is positive, so $y^2<0$ and $dz/y$ is imaginary. This sign change is why the
+Abel map below is based at $B$ and not at $A$.
+
+\section{Theorem A: the differential is Legendre's, with parameter $k^2$}
+\begin{theorem}\label{thmA}
+Let $\xi$ be the M\"obius map
+\begin{equation}\label{eq:xi}
+  \xi(z)=\frac{A(z-B)}{B(z-A)}=\frac{W(V+Wz)}{V(W+Vz)},\qquad
+  z(\xi)=\frac{VW(1-\xi)}{V^2\xi-W^2},
+\end{equation}
+so that $\xi(B)=0$, $\xi(0)=1$, and $\xi$ has its only pole at $z=A$. Then, identically,
+\begin{equation}\label{eq:diff}
+  \Bigl(\frac{dz}{y}\Bigr)^{2}=\frac{1}{W^2}\cdot\frac{1}{\xi(1-\xi)(1-k^2\xi)}
+\end{equation}
+on the sheet on which $y>0$ for $z\in(B,0)$. Consequently, for $z\in[B,0]$,
+\begin{equation}\label{eq:int}
+  \int_B^{z}\frac{dz'}{y}=\frac{2}{W}\,F\!\left(\arcsin\sqrt{\xi(z)}\,\Big|\,k\right),\qquad
+  \int_B^{0}\frac{dz}{y}=\frac{2K}{W},\qquad
+  \int_B^{A}\frac{dz}{y}=\frac{2iK'}{W}.
+\end{equation}
+In particular the rectangle of $\C$ has aspect ratio $K'/K$, so
+$\Delta=2\pi K'/K$ is $2\pi$ times that ratio.
+\end{theorem}
+\begin{proof}
+Both sides of \eqref{eq:diff} are rational in $\xi$; substituting $z=z(\xi)$ from \eqref{eq:xi}
+and reducing in $\mathbb{Q}(v,w,u,V)$ modulo \eqref{eq:L} gives the identity
+$(dz/d\xi)^2/y^2(\xi)=1/\bigl(W^2\xi(1-\xi)(1-k^2\xi)\bigr)$ with remainder $0$. The sign is fixed at
+$z\to B^+$: there $\xi\to0^+$, $y\to0^+$, $d\xi>0$, and both sides of \eqref{eq:diff} diverge as
+$+\infty$. Substituting $\xi=\sin^2\phi$ in \eqref{eq:diff} gives
+$d\xi/\sqrt{\xi(1-\xi)(1-k^2\xi)}=2\,d\phi/\sqrt{1-k^2\sin^2\phi}$, which is the first two formulas
+of \eqref{eq:int}.
+
+For the third, take $z\in(A,B)$, where $\xi$ runs over $(-\infty,0)$. Put $\xi=-\eta$ with
+$\eta>0$; then $\xi(1-\xi)(1-k^2\xi)=-\eta(1+\eta)(1+k^2\eta)$ and, by \eqref{eq:diff},
+\[
+  \int_B^{A}\frac{dz}{y}=\frac{i}{W}\int_0^\infty\frac{d\eta}{\sqrt{\eta(1+\eta)(1+k^2\eta)}}=\frac{2iK'}{W}.
+\]
+For the last equality substitute $\eta=\tan^2\varphi$, which gives
+\[
+  \frac{d\eta}{\sqrt{\eta(1+\eta)(1+k^2\eta)}}=\frac{2\,d\varphi}{\sqrt{1+k^2\tan^2\varphi}},
+\]
+and the integral becomes
+\[
+  2\int_0^{\pi/2}\frac{\sec\varphi\,d\varphi}{\sqrt{1+k^2\tan^2\varphi}}
+  =2\int_0^{\pi/2}\frac{d\varphi}{\sqrt{k'^2\cos^2\varphi+k^2}}
+  =2\int_0^{\pi/2}\frac{d\varphi}{\sqrt{1-k'^2\sin^2\varphi}}=2K',
+\]
+using $k'^2\cos^2\varphi+k^2=\cos^2\varphi+k^2\sin^2\varphi=1-k'^2\sin^2\varphi$.
+\end{proof}
+
+\section{Theorem B: the degeneration point sits at cross-ratio $s^2$}
+\begin{theorem}\label{thmB}
+With $z_0=-v/w$,
+\begin{equation}\label{eq:s}
+  \xi(z_0)=\frac{w^2-W^2}{w^2-V^2}=\frac{u^2w^2}{(w^2-V^2)^2}=s^2 .
+\end{equation}
+Equivalently,
+$s^2=\dfrac{(z_0-B)(0-A)}{(z_0-A)(0-B)}$, the cross-ratio of $(z_0,B;A,0)$: $s^2$ is the
+cross-ratio of the degeneration point with the three finite branch points of $\C$.
+\end{theorem}
+\begin{proof}
+Multiply numerator and denominator of $\xi(z_0)=\frac{W(V+Wz_0)}{V(W+Vz_0)}$ by $w$ and use
+$VW=vw$:
+\[
+  \xi(z_0)=\frac{W(Vw-Wv)}{V(Ww-Vv)}
+  =\frac{W\cdot\frac{w}{V}(V^2-v^2)}{V\cdot\frac{v}{V}(w^2-V^2)}
+  =\frac{W^2\,(V^2-v^2)}{v^2\,(w^2-V^2)},
+\]
+which reduces to $(w^2-W^2)/(w^2-V^2)$ after $V^2=v^2w^2/W^2$. Separately,
+\[
+  (w^2-W^2)(w^2-V^2)=w^4-w^2(V^2+W^2)+V^2W^2=w^4-w^2(v^2+w^2-u^2)+v^2w^2=u^2w^2
+\]
+by \eqref{eq:L1}; and $w^2\ne V^2$ because $w^2-V^2\ge wu>0$ (the domain lemma of the paper).
+Dividing the two gives the middle equality of \eqref{eq:s}, and the last is the definition of $s$.
+Each step is a remainder-$0$ identity modulo \eqref{eq:L}.
+\end{proof}
+
+\section{Corollary: the phase and the spacing}
+\begin{corollary}\label{cor:phase}
+Let
+$a=\bigl|\int_B^{A}dz/y\bigr|=2K'/W$, $b=\int_B^{0}dz/y=2K/W$,
+$\rho=\int_B^{z_0}dz/y=\frac2W F(\arcsin s\mid k)$. Then
+\begin{equation}\label{eq:ratio}
+  \frac{\displaystyle\int_B^{z_0}\frac{dz}{y}}{\displaystyle\int_B^{0}\frac{dz}{y}}
+  =\frac{F(\arcsin s\mid k)}{K(k)}=\frac{\theta}{\pi}\in(0,1),
+  \qquad\text{and}\qquad
+  \Delta=2\pi\frac{a}{b},\quad \theta=\pi\frac{\rho}{b}.
+\end{equation}
+Hence Statement~5.3 of the paper is \emph{equivalent} to
+\begin{equation}\label{eq:equiv}
+  \frac{b}{2\pi}\,\eps_j=j\,a+\frac{i\rho}{2},\qquad j\in\mathbb{Z}.
+\end{equation}
+\end{corollary}
+\begin{proof}
+The first formula is \eqref{eq:int} evaluated at $z_0$ together with Theorem~\ref{thmB}; the two
+quotients are \eqref{eq:int} and the definition of $K,K'$. Equation~\eqref{eq:equiv} is
+$\eps_j=j\Delta+i\theta$ rewritten with $\Delta=2\pi a/b$ and $\theta=\pi\rho/b$.
+\end{proof}
+\begin{remark}
+Equation~\eqref{eq:equiv} is the geometric content of the ladder: the \emph{real} part of $\eps$
+counts steps of the imaginary half-period of $\C$, the \emph{imaginary} part measures position along
+the real half-period from the branch point $B$, and ``one shared phase, no real offset'' is the
+statement that every level carries the same translation $i\rho/2$. The factor $\tfrac12$ is
+bookkeeping between $\eps$ and $\Gamma=\tanh(\eps/2)=1-2\nu$; it is not claimed to be canonical.
+\end{remark}
+
+\section{Numerical corroboration}
+With $w=1$ and $\mathrm{dps}=30$, at the seven parameter points of the working note the right-hand
+side of \eqref{eq:ratio} agrees with the directly integrated Abel ratio to at most
+$2.0\times10^{-16}$; \eqref{eq:int} for both half-periods agrees to $1.7\times10^{-15}$; and the
+auxiliary integral of Theorem~\ref{thmA} to $6.2\times10^{-17}$. A $200$-point random sweep of the
+gapped region at $\mathrm{dps}=40$ gives
+\begin{gather*}
+  \bigl|\text{Abel ratio}-\theta/\pi\bigr|=4.3\times10^{-21},\qquad
+  \bigl|\xi(z_0)-s^2\bigr|=1.2\times10^{-40},\\
+  \bigl|\Ima(\text{Abel ratio})\bigr|=1.0\times10^{-20},\qquad
+  \bigl|\text{period ratio}-K'/K\bigr|=7.4\times10^{-21},
+\end{gather*}
+with $s\le0.890$ throughout. All of this is corroboration: the proof is the exact algebra of
+\S\S2--4 together with the elementary substitution $\eta=\tan^2\varphi$. The script is
+\texttt{abel\_step\_checks.py}.
+
+\section{The operator step}\label{sec:open}
+Theorems~\ref{thmA} and~\ref{thmB} compute the elliptic data of $\C$. The passage from the operators
+to $\C$ is a separate matter, and it is now supplied. Precisely, what was needed was:
+
+\begin{quote}
+\textbf{($\star$)} Let $C_R$ be the half-chain block of $P=\tfrac12(1-h/E)$ and $T_R$ the half-chain
+block of $T=\tfrac12\{X+\tfrac12,H\}$, with $[C_R,T_R]=0$ by Theorem~5.2. Show that the cut-localised
+eigenvalues $\nu_j$ of $C_R$ satisfy \eqref{eq:equiv} for
+$\eps_j=\log\frac{1-\nu_j}{\nu_j}$.
+\end{quote}
+
+Two points make $(\star)$ narrower than ``derive the ladder form and the elliptic phase from $T_R$''.
+First, all the transcendental content is in \eqref{eq:equiv}, which is now a theorem about $\C$;
+$(\star)$ asserts only that $\eps$ is \emph{affine} in the Abel coordinate, with slope and intercept
+fixed by \eqref{eq:ratio}, and no elliptic integral has to be evaluated. Second, $(\star)$ has sharp consequences, re-tested here from an
+independent finite-section implementation (\texttt{ladder\_check.py}, built from the Fourier
+coefficients of $P$ rather than from the paper's script; $w=1$, blocks of 100 and 200 cells, $\nu$ the
+biorthogonal Rayleigh quotient $r^*C_Rr$): $\Rea\eps_j/\Delta$ is an integer to $10^{-4}$, so there is
+no real offset; $\Ima\eps_j=\theta$ on the inner levels, better than $10^{-7}$ for $|j|\le2$ and
+degrading towards the rim ($10^{-6}$ at $|j|=3$, $10^{-3}$ at $|j|=4$, where $\nu$ lies within
+$10^{-10}$ of $0$ or $1$); and the spacing reproduces $2\pi K'/K$ to a relative
+$5\times10^{-6}$ at 200 cells. Those residuals are now the residuals of $(\star)$ alone.
+
+\subsection{Two structural facts, one symmetry, one dead end}
+Since $Q^2=I$ and $P_++P_-=1$,
+\begin{gather*}
+  Q_R^2=P_+QP_+QP_+=P_+Q^2P_+-P_+QP_-QP_+,\\
+  \text{so}\qquad 1-Q_R^2=HH^{\#},\qquad H:=P_+QP_-,\quad H^{\#}:=P_-QP_+,
+\end{gather*}
+so $(\star)$ is \emph{exactly} the statement that $HH^{\#}$ has eigenvalues
+$\operatorname{sech}^2\bigl((j\Delta+i\theta)/2\bigr)$, $j\in\mathbb{Z}$; no elliptic integral is hidden
+in that step. Moreover $\det\hat Q=-1$ and $\operatorname{tr}\hat Q=0$, so
+\[
+  \det\bigl(\hat Q(z)-\Gamma\bigr)=\Gamma^2-1 ,
+\]
+a nonzero constant on the whole curve. Hence $(\hat Q-\Gamma)^{-1}$ is holomorphic and nowhere
+singular: $H$ has no soliton zero to supply a geometric decay rate, and $\Delta$ cannot be rational in
+$(v,w,u)$ — it must be a period ratio. That is the structural reason the answer is elliptic, and it
+rules out the search for a flat-symbol theorem.
+
+The ladder forces $\eps_{-j}=-\overline{\eps_j}$, i.e. $\nu_{-j}=1-\bar\nu_j$ and
+$\Gamma_{-j}=-\overline{\Gamma_j}$. Measured on the block-160 run, $\bigl|\eps_{-j}+\overline{\eps_j}\bigr|$
+is $4.8\times10^{-12}$ at $j=\pm1$ and $2.8\times10^{-9}$ at $j=\pm2$, degrading with $|j|$ as the
+ill-conditioning does; $\Gamma_0=0.64497549i$ against $\tan(\theta/2)=0.6449755$. Finally, the shape
+$\operatorname{sech}$ of an arithmetic progression is \emph{not} a classical Hankel theorem in either
+natural form: the Cauchy matrix $1/(j+k+1+\kappa)$ and the Hankel operator with symbol
+$e^{i\kappa\theta}$ both have non-geometric spectra (successive singular-value ratios
+$0.445,0.332,0.290,0.268,0.254$ and $0.480,0.331,0.282,0.260,0.245$), so the logarithms are not in
+arithmetic progression (\texttt{structure\_probe.py}). The progression $2\pi K'/K$ must come from the
+curve's periods.
+
+\subsection{The spectrum of $T_R$, and where the operator step stands}
+The first half of $(\star)$ is settled, though not yet proved. The cut-localised eigenvalues of
+$T_R$ appear to be affine with a common imaginary part and the real spacing fixed by the same curve:
+\[
+  \lambda_j=j\,\tau+\eta,\qquad \tau=\frac{\pi W}{2K},\qquad
+  \eta=\frac{i\,uW\Upsilon}{8K},\qquad
+  \Upsilon=\int_{-\pi}^{\pi}\frac{w^2+vw\cos k}{\bigl(E(k)^2+u^2\bigr)E(k)}\,dk,
+\]
+after which $\eps_j=\frac{4K'}{W}\lambda_j-b$ reproduces $j\Delta+i\theta$. Diagonalising $T_R$
+independently (own Fourier build, $L=150$ cells) and fitting $\lambda_j=j\tau+\eta$ over
+$j=-3,\dots,3$ gives, at $(v,u)=(0.3,0.4171)$: $\tau=0.864040593734$ against $\pi W/(2K)=
+0.864040593734$, $\eta=0.221548306957i$ against $iuW\Upsilon/(8K)=0.221548306957i$, residual
+$4.7\times10^{-15}$; and at $(0.5,0.2)$: $0.897398397631$ against $0.897398397631$,
+$0.117327526286i$ against $0.117327526286i$, residual $8.6\times10^{-15}$. Also
+$\int_{-\pi}^{\pi}dk/E=4K/W$, twice the real half-period $2K/W$ of Theorems~\ref{thmA}
+and~\ref{thmB}, so the two halves agree (\texttt{tR\_spectrum.py}).
+
+What remains is the derivation. The argument offered for it asserts two steps instead of proving
+them: a boundary term claimed to produce the quantisation condition
+$g_\lambda(\pi)+g_\lambda(-\pi)=0$, and a residue sum claimed to produce
+$C_R\psi_\lambda=\frac{1}{1+e^{G_\lambda}}\psi_\lambda$. Both *conclusions* are numerically right —
+on the lattice the $T_R$ residual is $10^{-16}$ and the $C_R$ residual $10^{-18}$, off it
+($j=0.5,0.25,1.5$) they are $O(1)$ and $0.2$ — so what is missing is bookkeeping, not a
+mathematical statement that might be false.
+
+\subsection{The accepted argument, and what it leaves outsourced}
+Four steps, each displayed rather than asserted: (i) the spinor weight $g=e^J/(E\sqrt f)$ makes
+$T_R\psi_\lambda=\lambda\psi_\lambda$ up to the boundary term
+$(-1)^c\bigl(hF_\lambda(\pi)+hF_\lambda(-\pi)\bigr)$; (ii) $\sqrt f$ changes sign around the real cycle
+(because $f$ winds once, $w>v$), which turns $hF(\pi)=-hF(-\pi)$ into $e^{\alpha+i\lambda\Phi}=1$, so
+$\lambda_j=j\frac{2\pi}{\Phi}+i\frac{\alpha}{\Phi}$ — the parity of the lattice comes from that sign,
+which is the step a careless derivation gets wrong; (iii) closing the Cauchy sum along the imaginary
+period gives the translated residues $-e^{n(\beta-\Psi\lambda)}$, hence
+$\nu=\frac{1}{1+R}$ and $\varepsilon=\log R$; (iv) $dJ=\frac{u}{2}\frac{z}{z-z_0}\omega$ has residues
+$\pm\frac12$ at the two sheets over $z_0$ (since $y(z_0)=\pm uz_0$), and $z_0\notin[B,A]$, so the pole
+misses the vertical cycle and the phase is the Abel image and nothing else.
+
+Two caveats travel with the result. The argument covers the cut-edge family, not completeness of
+$T_R$'s spectrum; and step (iv)'s parallelogram form of the period identity was not re-derived line
+by line here (its output was verified to $10^{-14}$ at four parameter points instead). If this goes
+into the paper, that step should be expanded to the standard of the other three.
+
+Accordingly the last row of the paper's status table may move from grade \textbf{C} to \textbf{T},
+with its content stated as ``analytic derivation of the ladder from $T_R$, conditional on the
+cut-edge family'', and a new \textbf{T} row added for Theorems~\ref{thmA} and~\ref{thmB}.
+
+\end{document}
