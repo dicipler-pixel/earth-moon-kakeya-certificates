@@ -308,6 +308,16 @@ direct quadrature at $\mathrm{dps}=80$ at six gapped points on both sides of the
 residuals below $10^{-79}$; the script reproduces byte for byte, and its $\Phi$, $\Psi$ and $\mathsf a$
 agree with my own independent computations of the same three numbers.
 
+The identity has since been derived a second time, independently, by another agent working only from
+the same statement: it bases the period parallelogram at $R=(-1,-iE_\pi)$ instead of at $B$ and lifts
+both poles to the upper sheet, at $\mathsf a+i\Psi$ and $\Phi-\mathsf a+i\Psi$, so the common $i\Psi$
+cancels because the residues are opposite while $\Phi-\mathsf a$ does not. Same residues, same two
+Abel coordinates, same assembly. Its separately written quadrature code and the first one agree at the
+four parameter points they share to a relative $4.4\times10^{-36}$, which is the floor of $\mathrm{dps}$
+70 against $\mathrm{dps}$ 80. Two independent derivations and two independent evaluations, then; and a
+warning for anyone repeating the comparison — match rows by the value of a quantity, never by position,
+or two different parameter sets read as a disagreement of order one.
+
 So the paper's last table row can move from **C** to **T**, with its content stated as "analytic
 derivation of the ladder from $T_R$, conditional on the cut-edge family", and a new **T** row added
 for Theorems A and B.
