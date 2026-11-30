@@ -17,8 +17,9 @@ Provenance, so nothing is blurred: (1) is mine. (2) was produced by two agents i
 swarm `smx2yypao` — m5's write-up is the one I accepted, m2 reached the same result by different
 bookkeeping — and I verified every number in both with my own code before accepting (§7.2). What is
 **not** claimed: completeness of the cut-edge family inside $T_R$'s spectrum (the source says so
-itself, and Theorem 5.2 does not assert it either), and one sub-computation — the parallelogram
-identity in the source's §5.3 — is accepted on numerical rather than line-by-line grounds.
+itself, and Theorem 5.2 does not assert it either). Every step of the argument is now derived; the
+last one, the third-kind period identity, was closed in a second swarm and is Theorem 5.9's
+equation (6) in the paper.
 
 Nothing in the paper has been edited. This note is an attachment to §5.5.
 
@@ -295,11 +296,17 @@ the translated residues $-e^{n(\beta-\Psi\lambda)}$, hence $\nu=\frac{1}{1+R}$, 
 $y(z_0)=\pm u z_0$), and $z_0\notin[B,A]$ so the pole misses the vertical cycle, which is why the
 phase is $(1)$ and nothing else.
 
-Two things the accepted report states and this note repeats: the argument covers the cut-edge
-family, not completeness of $T_R$'s spectrum; and step (iv)'s parallelogram form of the period
-identity is the one piece I did not re-derive line by line (I verified its output to $10^{-14}$ at
-four parameter points instead). If any of this goes into the paper, that step should be expanded to
-the standard of the other three.
+Step (iv) was at first accepted only numerically, and a second swarm was put on it. The identity
+$\Phi b-\Psilpha=\pi\Phi-2\pi\,\mathrm{Ab}(z_0)$ now follows from the third-kind Riemann bilinear
+relation for $(\omega,dJ)$: the residues of $dJ$ are $\mprac12$ on the two sheets over $z_0$, their
+Abel coordinates are $\mathsf a$ and $\Phi-\mathsf a$ — the second one carries the full real period,
+which is where the bare $\pi\Phi=2\pi i\cdotrac{\Phi}{2}$ comes from, not a branch of $\log(-1)$ —
+and integrating $	au\,dJ$ round the period rectangle gives $\Phieta-i\Psilpha$ on one side and
+$\pi i\Phi-2\pi i\mathsf a$ on the other. Replacing $\Phi-\mathsf a$ by $-\mathsf a$ is exactly the step
+that loses $\Phi/2$, which is why the naive count fails. All five quantities were then evaluated by
+direct quadrature at $\mathrm{dps}=80$ at six gapped points on both sides of the exit line, with
+residuals below $10^{-79}$; the script reproduces byte for byte, and its $\Phi$, $\Psi$ and $\mathsf a$
+agree with my own independent computations of the same three numbers.
 
 So the paper's last table row can move from **C** to **T**, with its content stated as "analytic
 derivation of the ladder from $T_R$, conditional on the cut-edge family", and a new **T** row added
@@ -323,7 +330,7 @@ All in `paper/notes/exit_ladder/`:
 
 ## 9. What this note does not claim
 
-- Statement 5.3 is proved for the cut-edge family only; no completeness statement about $T_R$'s whole spectrum is claimed, and the source report says the same.
+- Statement 5.3 is proved for the cut-edge family only; no completeness statement about $T_R$'s whole spectrum is claimed, and the source report says the same. No step of the argument now rests on a numerical agreement.
 - It does not claim the paper's numbers are wrong. The paper's own `s15`/`s18` tests are untouched and
   unaffected; what was wrong was a *working note's* written formula for the Abel ratio, not the paper.
 - It does not claim the operator derivation as its own: §7 is swarm work, verified here.

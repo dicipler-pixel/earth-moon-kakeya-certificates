@@ -464,22 +464,61 @@ In particular $\Rea\varepsilon_0=0$: the ladder has no real offset.
 \end{theorem}
 \begin{proof}
 Since $f=w(z-z_0)$ and $\omega=dz/y=dk/E$, one has exactly
-$dJ=\tfrac{u}{2}\tfrac{z}{z-z_0}\omega$. At $f=0$ we have $E^2=-u^2$, so
-$y(z_0)=iz_0E(z_0)=\pm uz_0$ and the residues of $dJ$ on the two sheets over $z_0$ are $\pm\tfrac12$.
-The point $z_0$ lies in $(B,0)$ by the domain lemma and does not meet $\mathcal B$, whose $z$-image is
-$[A,B]$; integrating $\tau\,dJ$ round the period parallelogram and applying the Legendre relation
-therefore gives the displayed $\theta$. Equivalently
-$\theta=2\pi\,\mathrm{Ab}(z_0)/\Phi$ with $\mathrm{Ab}(z_0)=\int_B^{z_0}dz/y$, which is $\theta$ by
-Lemma~\ref{lem:rect}, since $\mathrm{Ab}(z_0)=\tfrac{2}{w'}F(\arcsin s\,|\,k)$ and $\Phi=4K/w'$.
+$dJ=\tfrac{u}{2}\tfrac{z}{z-z_0}\omega$, so $dJ$ is a differential of the third kind whose only poles lie
+over $z_0$. Put $\mathsf a=\mathrm{Ab}(z_0)=\int_B^{z_0}dz/y_+$ on the positive-$y$ sheet, so that
+$0<\mathsf a<\Phi/2$ because $z_0\in(B,0)$.
+
+\emph{Residues.} At $f=0$ we have $E^2=-u^2$, hence $y(z_0)=iz_0E(z_0)=\pm uz_0$. Since $z_0<0$, the
+point $P_+$ with $y>0$ has $y=-uz_0>0$ and the other, $P_-$, has $y=uz_0<0$, so
+$\operatorname{Res}_{P_+}dJ=\pm\frac12$ is fixed as
+\[
+  \operatorname{Res}_{P_+}dJ=-\tfrac12,\qquad \operatorname{Res}_{P_-}dJ=+\tfrac12 .
+\]
+
+\emph{Abel coordinates, and why they are not $\pm\mathsf a$.} Taking $\tau(B)=0$ on the real oval gives
+$\tau(P_+)=\mathsf a$ and $\tau(0)=\Phi/2$. On the lower sheet the arc $0\to P_-$ contributes
+$\int_0^{P_-}\omega=-\int_0^{z_0}dz/y_+=\int_{z_0}^{0}dz/y_+=\Phi/2-\mathsf a$, so
+\[
+  \tau(P_-)=\tfrac{\Phi}{2}+\Bigl(\tfrac{\Phi}{2}-\mathsf a\Bigr)=\Phi-\mathsf a ,
+\]
+equivalently the closing arc $P_-\to B$ has integral $\mathsf a$. Replacing $\Phi-\mathsf a$ by the
+representative $-\mathsf a$ while dropping the real-period shift would lose $\Phi/2$ and with it the
+whole of the $\pi\Phi$ below.
+
+\emph{Boundary and residues.} Since $0<\mathsf a<\Phi/2$, both poles lie strictly inside the rectangle
+$D=\{t+is:-\varepsilon<t<\Phi-\varepsilon,\ -\varepsilon<s<\Psi-\varepsilon\}$ of the $\tau$-plane,
+whose sides project to small displacements of the two cycles and whose boundary stays in the
+twice-punctured curve. Across the sides $\tau$ jumps by $i\Psi$ on the $\mathcal A$-pair and by $\Phi$ on
+the $\mathcal B$-pair, while $dJ$ is single-valued, so
+\[
+  \int_{\partial D}\tau\,dJ=\Phi\beta-i\Psi\alpha ;
+\]
+replacing $\tau$ by $\tau+C$ adds $C\int_{\partial D}dJ=0$, so the normalisation of $\tau$ cancels.
+The residue theorem on the same rectangle, where $\tau$ is holomorphic, gives
+\[
+  \int_{\partial D}\tau\,dJ
+  =2\pi i\Bigl(-\tfrac12\mathsf a+\tfrac12(\Phi-\mathsf a)\Bigr)=\pi i\Phi-2\pi i\mathsf a .
+\]
+Equating the two, and writing $\beta=ib$ with $b$ real, yields the period identity
+\begin{equation}\label{eq:period-identity}
+  \Phi b-\Psi\alpha=\pi\Phi-2\pi\,\mathrm{Ab}(z_0),
+  \qquad\text{that is}\qquad \theta=\pi+\frac{\alpha\Psi}{\Phi}-b .
+\end{equation}
+These two displays are the third-kind Riemann bilinear relation for $(\omega,dJ)$, with their own
+$2\pi i$ normalisation; no quasi-period convention is imported. The term $\pi\Phi$ is exactly
+$2\pi i\cdot\frac{\Phi}{2}$, the full-period part of $\tau(P_-)$; it is not a branch of $\log(-1)$.
+By Lemma~\ref{lem:rect}, $\mathrm{Ab}(z_0)=\tfrac{2}{w'}F(\arcsin s\,|\,k)$ and $\Phi=4K/w'$, so
+\eqref{eq:period-identity} is also $\theta=2\pi\,\mathrm{Ab}(z_0)/\Phi$.
+
 Finally $2\pi\Psi/\Phi=2\pi K'/K$, so $\Psi\lambda_j$ has real part $j\Delta$ and imaginary part
 $\alpha\Psi/\Phi$, and $\log R_{\lambda_j}=\Psi\lambda_j-\beta+i\pi$ gives
-$\varepsilon_j=j\Delta+i(\pi+\alpha\Psi/\Phi-b)=j\Delta+i\theta$.
+$\varepsilon_j=j\Delta+i(\pi+\alpha\Psi/\Phi-b)=j\Delta+i\theta$ by \eqref{eq:period-identity}.
 \end{proof}
 
 \noindent\emph{Scope.} Lemmas~\ref{lem:mode}--\ref{lem:level} and Theorem~\ref{thm:ladder} construct the
 cut-edge family and its ladder; they are not a completeness theorem for the whole spectrum of $T_R$,
 just as Theorem~\ref{thm:commute} does not assert one. The numerical evidence of this section remains
-the check that this family is the low-index edge levels. The elliptic input is Lemma~\ref{lem:rect}
+the check that this family is the low-index edge levels. Every step above is derived; the elliptic input is Lemma~\ref{lem:rect}
 alone: the phase is the cross-ratio $(z_0,B;A,0)=s^2$, so $\theta$ is not an independent integral but
 the position of $z_0$ on the rectangle of $\mathcal C$.
 
@@ -556,4 +595,9 @@ Each listing prints the numbers quoted in the text. The outputs are reproduced a
 \subsection*{B.9 \texttt{incoming\_exit\_filter.py} (imported audit, prepared with OpenAI tools)}
 \lstinputlisting[language=Python]{../external/gpt_formal_20261103/review/incoming_exit_filter.py}
 \lstinputlisting{../outputs/incoming_exit_filter_rerun_20261104.txt}
+\subsection*{B.10 \texttt{s19\_period\_identity.py}}
+Evaluates $\Phi$, $\Psi$, $\alpha$, $b$ and $\mathrm{Ab}(z_0)$ by direct quadrature and checks both
+forms of \eqref{eq:period-identity} at six gapped points, three on each side of the exit line.
+\lstinputlisting[language=Python]{../scripts/s19_period_identity.py}
+\lstinputlisting{../outputs/s19_period_identity.txt}
 \end{document}
