@@ -1,0 +1,64 @@
+THE HONEYCOMB AND PLATO'S ROAD STEPS AS UNITS, CHECKED IN LMFDB AND PARI
+25 November 2026.  Query run against the LMFDB MCP endpoint (nf_fields,
+nf_fields_extra); everything re-derived independently in PARI/GP 2.x locally.
+
+THE ANSWER IN ONE LINE.  Of the seven steps, five are fundamental units and two
+are exact SQUARES of the fundamental unit: 3+2*sqrt(2) = (1+sqrt(2))^2 and
+phi^2 = phi^2.  All four honeycomb steps are fundamental units.  The four
+quartic fields are pairwise distinct (discriminants -400, -2000, -2375, -2475).
+
+TABLE 1: THE THREE QUADRATIC STEPS  (all signature (r1,r2) = (2,0), h = 1)
+
+ step      minimal poly   LMFDB     field disc   regulator R      fundamental unit    verdict
+ 3+2sqrt2  x^2-6x+1       2.2.8.1   8            0.8813735870195    1+sqrt2             = (1+sqrt2)^2, a SQUARE
+ 2+sqrt3   x^2-4x+1       2.2.12.1  12           1.3169578969248    2+sqrt3             IS the fundamental unit
+ phi^2     x^2-3x+1       2.2.5.1   5            0.4812118250596    phi = (1+sqrt5)/2   = phi^2, a SQUARE
+
+LMFDB stores, in its own generator a: 2.2.8.1 a = sqrt2, unit a+1; 2.2.12.1
+a = sqrt3, unit a-2 (= -1/(2+sqrt3)); 2.2.5.1 a = phi, unit a.  In each case
+the stored unit is fundamental, and PARI's bnfisunit gives the exponent of the
+step against it: -2 for 3+2sqrt2 (i.e. the INVERSE square of sqrt2-1, which is
+1/(1+sqrt2), hence a square of 1+sqrt2), -1 for 2+sqrt3, and +2 for phi^2.
+A one-line check the regulator makes visible: log(3+2sqrt2) = 2R = 1.7627...,
+log(phi^2) = 2R = 0.9624..., log(2+sqrt3) = R = 1.3170...
+
+TABLE 2: THE FOUR HONEYCOMB STEPS  (all signature (2,1), h = 1, torsion {+-1},
+unit rank 2, Galois group 4T3 = D4)
+
+ polynomial                  LMFDB      field disc  regulator R      LMFDB's two fundamental units
+ x^4-2x^3-2x^2-2x+1          4.2.400.1   -400        0.5106981094296  a^3-a , a^2-a            (polredabs a^4-a^2-1)
+ x^4-6x^3+6x^2-6x+1          4.2.2000.1  -2000       1.5561636532036  (a^2-1)/2 , (a^3-a^2+a-3)/2      (polredabs a^4-5)
+ x^4-6x^3-9x^2-6x+1          4.2.2375.1  -2375       1.9178880106808  a^3/6-a^2/2+a/6-1/3 , a^3/6+a^2/2+7a/6+2/3  (polredabs a^4-a^3+a^2-6a-4)
+ x^4-5x^3-3x^2-5x+1          4.2.2475.1  -2475       1.6713411380219  a^3/5-3a^2/5 , a^3/5+2a^2/5   (polredabs a^4-a^3-a^2-5a-5)
+
+VERDICT FOR EACH HONEYCOMB STEP: the real root > 1 is a FUNDAMENTAL unit in all
+four fields, and in three of the four it is literally one of LMFDB's two stored
+units after pulling back along the isomorphism:
+  -400 : root = a^2-a in LMFDB's generator, i.e. LMFDB unit 2 pulled back is x.
+  -2000: LMFDB unit 2 pulled back is -x, so root = -(that unit).
+  -2375: LMFDB unit 2 pulled back is -x^3+6x^2+9x+6 and the root is its inverse.
+  -2475: LMFDB unit 2 pulled back is x.
+So no honeycomb step is a proper power of anything: each generates a direct
+summand of the unit group.
+
+ARE ANY TWO OF THE FOUR THE SAME FIELD?  No.  Their field discriminants are
+-400, -2000, -2375 and -2475, pairwise distinct, which settles it without any
+isomorphism test.  All four happen to have Galois group 4T3 = D4.
+
+METHOD, so it can be repeated.
+  LMFDB: nf_fields for label, disc_abs, r2, class_number, regulator, coeffs;
+  nf_fields_extra for the fundamental units and the torsion generator.
+  Local, exact, in PARI/GP:
+      p = x^4-6*x^3+6*x^2-6*x+1;
+      nfdisc(p)              \\ field discriminant, not the polynomial's
+      polsturm(p)            \\ number of real roots
+      b = bnfinit(p,1); b.no; b.reg; b.fu; b.tu
+      bnfisunit(b, x)        \\ [exponent vector, root of unity] for the root
+  nfisisom(polredabs(p), p) gives the map between LMFDB's generator and the
+  polynomial above, which is how each stored unit was pulled back.
+
+CAVEATS.  Units are determined up to sign and inversion; "fundamental" here
+means a basis element of the unit group modulo torsion, which is what bnfisunit
+tests.  The LMFDB MCP mirror can lag production.  Discriminant plus regulator
+plus class number identify the field here, but the identifications above were
+confirmed by an explicit isomorphism, not by those invariants alone.

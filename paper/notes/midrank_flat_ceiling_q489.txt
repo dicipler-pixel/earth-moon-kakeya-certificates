@@ -1,0 +1,75 @@
+MIDDLE-RANK FLAT CEILING AT q = 4, 8, 9: BRUTE FORCE, PASSES THE KILL LINE
+25 November 2026.  Exact arithmetic, full enumeration of the matrix space.
+
+RESULT.  For all four requested pairs the ceiling holds and the closed form is
+exact:
+  (q,n) = (4,2):  r=2 maximum 5/4 = 1.25      at k=1
+  (q,n) = (4,3):  r=2 maximum 5/4 = 1.25      at k=1 ;  r=3 maximum 21/16 = 1.3125 at k=1
+  (q,n) = (8,2):  r=2 maximum 9/8 = 1.125     at k=1
+  (q,n) = (9,2):  r=2 maximum 10/9 = 1.111... at k=1
+Each equals (q/(q-1))(1 - q^(-r)) exactly, as a rational number, and each is
+attained at k = 1 and at no other k.  The brute-force E_r(k) equals the closed
+form C_r(k)/N_r exactly (difference 0, not merely below 1e-12) in every case.
+
+METHOD.  Full enumeration of all n x n matrices over GF(q), not sampling:
+q^(n^2) = 256, 262144, 4096, 6561 matrices for (4,2), (4,3), (8,2), (9,2).
+GF(4) = GF(2)[x]/(x^2+x+1), GF(8) = GF(2)[x]/(x^3+x+1), GF(9) = GF(3)[x]/(x^2+1).
+For each matrix D the rank r is computed by exact elimination, and for one
+representative C of each rank k (the identity block of size k) the value
+tr(C^T D) and then AbsoluteTrace(tr) to GF(p) are computed in the field; the
+average of Re psi over the rank-r matrices is accumulated as an exact rational
+(Re psi is 1 or -1 for p=2, and 1 or -1/2 for p=3).
+
+  N_r (brute force) = N_r (closed form):
+     (4,2): 1, 75, 180
+     (4,3): 1, 1323, 79380, 181440
+     (8,2): 1, 567, 3528
+     (9,2): 1, 800, 5760
+
+E_r(k), exact fractions.  Rows k = 0..n, columns r = 0..n.
+  (4,2)   k=0:  1      1        1
+          k=1:  1      11/75    -1/15
+          k=2:  1     -1/15     1/45
+  (4,3)   k=0:  1      1        1          1
+          k=1:  1      299/1323 43/1323    -1/63
+          k=2:  1      43/1323 -59/19845    1/945
+          k=3:  1     -1/63     1/945      -1/2835
+  (8,2)   k=0:  1      1        1
+          k=1:  1      55/567   -1/63
+          k=2:  1     -1/63     1/441
+  (9,2)   k=0:  1      1        1
+          k=1:  1      71/800   -1/80
+          k=2:  1     -1/80     1/640
+
+RATIO (1 - E_r(k))/(1 - E_1(k)), k = 1..n:
+  (4,2) r=2: 1.25        0.9166666667                      target 1.25
+  (4,3) r=2: 1.25        1.0366666667   0.9833333333       target 1.25
+  (4,3) r=3: 1.3125      1.0325         0.9847222222       target 1.3125
+  (8,2) r=2: 1.125       0.9821428571                      target 1.125
+  (9,2) r=2: 1.1111111111 0.9861111111                     target 1.1111111111
+The ratio is strictly decreasing in k, so k = 1 is the unique maximiser for
+every r >= 2.
+
+TWO CONTROLS.
+ 1. Prime q, reproducing the results already on record: (2,2) r=2 -> 1.5;
+    (2,3) r=2 -> 1.5, r=3 -> 1.75; (2,4) r=2 -> 1.5, r=3 -> 1.75, r=4 -> 1.875;
+    (3,2) r=2 -> 4/3; (3,3) r=2 -> 4/3, r=3 -> 13/9.  All match, and in each
+    case brute force equals the closed form exactly.
+ 2. The premise "E_r depends only on k = rank(C)": checked directly.  In
+    GF(4), n = 3, two random matrices of rank 1 and two of rank 2, different
+    from the identity block, give E vectors identical to the identity block's,
+    entry for entry, as exact fractions.
+
+THE KILL LINE, as written before the run.  No (q,n,r) had brute force differing
+from the closed form (difference 0 everywhere), none missed the value
+(q/(q-1))(1 - q^(-r)), and none attained its maximum at k > 1.  PASS.
+
+WHAT THIS DOES AND DOES NOT SETTLE.  It settles the ceiling for n <= 3 over
+GF(4), GF(8) and GF(9), and it confirms the closed form C_r(k)/N_r on all nine
+(q,n) tested, prime and non-prime.  It does not prove the ceiling for general n
+or general q; the pattern "k = 1 is the maximiser, with margin increasing in r"
+is consistent with the claim but the brute force covers only n <= 3.
+
+NOTE ON r = 1.  For r = 1 the ratio is identically 1, so every k is a maximiser;
+that is the denominator, not a failure.  The claim's content is r >= 2, and
+there k = 1 is strictly best.

@@ -1,0 +1,882 @@
+HOW THIS MATERIAL SHOULD BE LAID OUT AS A PAPER -- working notes
+=================================================================
+State: 2026-11-23, after refereeing swarm smwt1b4gr (6 submissions accepted,
+2 directions still running). This file is a running document; append to it,
+do not rewrite earlier entries. Every claim below is tagged with what backs it:
+
+  W  = written proof in the manuscript, and I read it and found no gap
+  IC = independent computation or proof by a referee (the swarm or myself)
+  AR = archived result, not replayed in this edition
+  GAP= known defect, repair identified
+  PEN= pending, a swarm direction is still on it
+
+Nothing here is Lean-checked except where it says so.
+
+
+1. THE EDITORIAL DECISION TO MAKE FIRST
+---------------------------------------
+Recommendation: split into two papers. The current single preprint says its own
+connection between the halves is "deliberately modest", and that sentence is the
+weakest part of it: it invites the referee question "why is this one paper?".
+Each half now has a self-contained contribution and its own audience, and the
+verification machinery differs completely (graph density and colouring on one
+side, integer linear algebra on the other). The evidence-discipline material is
+real but it is a third, short contribution, not the glue for the other two.
+
+  Paper 1: Earth-Moon finite exclusions (graph theory, colouring).
+  Paper 2: Exact forcing for one unrestricted direction (arithmetic combinatorics).
+  Optional short note: "what a certificate buys" -- the replay discipline,
+      published separately if wanted, or an appendix in each paper.
+
+If the single-paper form is kept for continuity with version 2, use Layout A
+below; it is the same content with an honest transition paragraph and a Part III
+that carries the referee results. The risk of Layout A is that Paper-2 material
+carries Paper-1 review weight and the paper looks like two papers stapled.
+
+What must NOT move in either layout: the statement that neither Epoch target is
+achieved. It is the first thing a reader checks, and burying it destroys trust.
+
+
+2. EVIDENCE LEDGER (what can be asserted, and how strongly)
+-----------------------------------------------------------
+Earth-Moon side
+  E1  e(H) <= 4v(H) - 8 for triangle-free subgraphs of biplanar graphs.   W + IC
+      Used by two independent referees as the rejection engine; no gap found.
+  E2  C_n[K_r] not biplanar for n,r >= 4.                                 W + IC
+      The n = 4..20 decompositions were rebuilt and planarity-checked.
+  E3  theta(C_n[K_4]) = 3.                                               W + IC
+      Upper: explicit three layers, verified disjoint, covering, each planar
+      by its stored rotation system AND by a Boyer-Myrvold call. Lower: E2.
+  E4  Every biplanar subgraph of C_7[K_4] is nine-colourable.             W + IC
+      All 112 one-join-deletion colourings rechecked proper.
+  E5  chi(C_7[K_4]) = 10.                                                IC (twice)
+      Proper 10-colouring plus no 9-colouring, once by MILP, once via alpha = 3.
+  E6  Six-addition extension: for every A in Q with |A| <= 6, B u A is
+      nonbiplanar or nine-colourable; 168,592,708,201 labelled sets.      IC (twice)
+      Two independent recursions, 9.96M and 48.2M states, no uncovered leaf.
+  E7  Nineteen-vertex profile census (8,044 profiles).                   AR + PEN
+  E8  A 19-vertex, 100-edge, 10-chromatic graph with unknown thickness.  GAP
+      The object is not in this repository or any tracked revision.
+
+Arithmetic side
+  A1  First-escape classification (Lemma 21).                            W + IC
+      Independent proof of the case split; explicit integer duals for the
+      no-first-escape labels, where the naive base dual Cr_t provably fails.
+  A2  Closed barriers (Lemma 22), sharpened to an exact equivalence.      W + IC
+      "T is forcing-closed iff every outside target has an integer dual",
+      with the converse, and a justification of the producer's barrier
+      extraction and single-coordinate basis update.
+  A3  Representative transport: one barrier per class covers the class.   W + IC
+      Ray: u_{qp} = q u_p exactly. Plane: N_K^perp = Q closes the step.
+  A4  One unrestricted direction on the fixed core: 861 pairs, 5,166
+      families, 6,112 representatives, 25,498 integer duals.              IC
+  A5  Singleton case: 6 contexts, 36 families, 38 representatives, 152
+      duals.                                                              IC
+  A6  Four-vertex family: completes iff q = 2, score 7/4; q = 1 stuck.    IC
+      Reproduced through an independent implementation of the published
+      contract, not through the project's code.
+  A7  Lean supplement: five modules, pinned commit, external to this repo. AR
+      Not re-run locally. Never call the theorems of A1-A6 "formalised".
+
+Corrections that must be made before anything is submitted
+  C1  Class-count census double counts. Stored four counters sum to 43,287
+      against 29,598 actual site-target pairs; the excess is exactly the
+      13,689 rejected classes. Repaired disjoint census: 7,926 empty /
+      4,867 ray / 3,116 plane / 13,689 discarded; singleton 34/22/16/108.
+      No representative or dual count changes.
+  C2  X is not fixed: a generator label must belong to X, so the theorem
+      needs X_q = X_cal u pool u {q} for each unrestricted label q.
+  C3  "Same entire future forcing closure" must say span over Q. Forceability
+      is a Q-condition only because the rule allows nonzero multiples; over Z
+      the two rows generate different lattices.
+  C4  The 100-edge survivor needs its edge list, a checksum and a persistent
+      identifier for the external archive, plus a 10-colouring and a witness
+      for the chromatic lower bound.
+  C5  Priority: cite Tutte 1963 (K9 non-biplanar) and Beineke 1997 (the
+      biplanar survey) next to the classical bounds, not only KSS and Trivedi.
+
+
+3. LAYOUT A -- one paper, three parts
+-------------------------------------
+Title: Certified Obstructions and Exact Forcing
+       (keep it; it is honest about both halves)
+
+Part I. The construction problems and the evidence standard
+  1. Two targets, two failure modes.  Job: state both contracts verbatim,
+     state that neither is met, and say what a partial result can still be.
+     Do not open with methodology; open with the targets.
+  2. What counts as evidence here.  The four labels (written theorem,
+     recorded computation, fresh check, formal result) stay, because every
+     later section uses them.  One paragraph on the independent checker, one
+     on what an official verifier run would add.
+
+Part II. Earth-Moon
+  3. The triangle-free bound and inflated cycles.
+  4. The host: theta = 3, chi = 10, nine colours for every biplanar subgraph.
+     This is the strongest self-contained result in the paper; give it the
+     full argument and the 112 colourings.
+  5. The nineteen-vertex route, with its evidence status stated in the
+     section title or first sentence, not in a footnote.
+  6. The 100-edge survivor: present it as an open instance and say plainly
+     that the object is not in the edition.
+  7. Six additions instead of two.  New theorem, own section, with the
+     hitting-set argument spelled out; it is the best graph-theory result here.
+
+Part III. Arithmetic Kakeya
+  8. The verifiable model and the score.
+  9. Exact forcing: rows, duals, denominators, the nonzero-multiple rule.
+ 10. First-escape classification, with the no-escape duals.
+ 11. Closed barriers and their converse; why the producer is sound.
+ 12. Transport: one barrier per class; span over Q.
+ 13. The fixed core and the singleton case: what exactly is excluded.
+ 14. Bookkeeping: the corrected census, X_q, and why the numbers overlap
+     the older corpus rather than adding to it.
+
+Part IV. Boundaries
+ 15. Formal status: the five Lean modules, the pinned commit, the gap.
+ 16. What is not claimed.  One page, no hedging, itemised.
+
+Transition paragraph that Part II -> Part III needs (draft):
+  "The two problems are not the same problem. What they share is a shape of
+   argument: a finite object, a linear certificate that a step is impossible,
+   and a finite cover that turns an unbounded choice into finitely many
+   checks. Part II uses that shape over the integers of a graph's incidence
+   structure; Part III over the integer row module of a tower. We keep the
+   shape visible and the analogies out."
+
+
+4. LAYOUT B -- two papers (recommended)
+---------------------------------------
+PAPER 1  Finite exclusions for the Earth-Moon problem
+  1. Introduction: the problem, the 9 <= chi_2 <= 12 window, what a certificate
+     must contain. One sentence on why finite exclusion is worth publishing:
+     it closes repair strategies, not just bounded searches.
+  2. A triangle-free density bound for biplanar graphs, and inflated cycles.
+     Short, self-contained, and the engine of everything after it.
+  3. The host C_7[K_4]: three-planar, ten-chromatic, and no biplanar subgraph
+     reaches ten colours. This is the paper's centre; argue it completely.
+  4. The nineteen-vertex complement route. State the archived status without
+     embarrassment and say what would upgrade it.
+  5. A 100-edge ten-chromatic graph of unknown thickness. Framed as: here is
+     the conjunction we cannot yet certify; here is the artifact.
+  6. From two additions to six: the certificate-backed extension (new).
+     Include the hitting-set completeness argument; it is short and a referee
+     will want it in the body, not an appendix.
+  7. Certificates and reproduction: what the scripts check, what they do not.
+  Limits: no target, no global classification, fixed deletion pattern.
+
+PAPER 2  Exact forcing and finite coverage for one unrestricted direction
+  1. Introduction: arithmetic Kakeya, the tower model, the 67/40 target, and
+     the exact question this paper answers (one label leaves every pool).
+  2. Rows, duals, denominators; why the nonzero-multiple rule makes rational
+     rank the right notion.
+  3. First-escape classification, with the explicit duals for labels that do
+     not escape (the Gram construction goes here; it is the cleanest lemma).
+  4. Closed barriers, the converse, and the producer's two implicit steps.
+  5. Transport: one representative per class suffices; state span over Q.
+  6. The fixed six-vertex core: 861 / 5,166 / 6,112 / 25,498, and exactly
+     what "excluded" means.
+  7. The singleton case: 6 / 36 / 38 / 152.
+  8. A complete four-vertex family at 7/4, and its projector. Keep it short;
+     it is an illustration of the machinery, not a result about the target.
+  9. Bookkeeping and the corrected census; X_q.
+ 10. Formal status of the finite bridges; what the Lean modules do not cover.
+  Limits: simultaneous unrestricted generators, other towers, other core
+  graphs are untouched.
+
+
+5. ABSTRACT DRAFTS
+------------------
+Paper 1 (about 130 words):
+  We study the Earth-Moon problem, which asks whether a graph whose edges
+  split into two planar parts can have chromatic number ten. We give a
+  certificate-based account of three finite exclusions. A triangle-free
+  subgraph of a biplanar graph on N vertices has at most 4N-8 edges, which
+  excludes every inflated cycle C_n[K_r] with n,r >= 4. On the 28-vertex host
+  C_7[K_4] we prove thickness three by an explicit three-layer decomposition
+  and chromatic number ten by a colouring and a matching bound, and we prove
+  that every biplanar subgraph of the host is nine-colourable, closing the
+  entire edge-deletion repair route. Finally we extend a published two-edge
+  addition exclusion to six additions: for every set of at most six nonedges
+  of the eight-join-deleted host, the resulting graph is nonbiplanar or
+  nine-colourable, a certified family of 168,592,708,201 labelled graphs.
+  No ten-chromatic biplanar graph is constructed.
+
+Paper 2 (about 140 words):
+  Katz and Tao's arithmetic Kakeya conjecture, in the form used for the
+  FrontierMath target, asks for a finite set X in Z^2 and a labelled tower
+  whose forcing score is at most 67/40. Under the verifiable model, a vertex
+  becomes known when an integer combination of the tower's rows equals a
+  nonzero multiple of (1,-1) there. We show that forceability is exactly
+  membership of a target vector in the rational row module, that a proper
+  known set is closed exactly when every outside target has an integer dual
+  vector separating it, and that one such dual per first-escape class
+  annihilates every admissible integer label in that class, including
+  non-primitive multiples and the two-dimensional collinear case. On the
+  fixed six-vertex calibration core this turns 5,166 site-parameter families
+  into 6,112 exactly checked representative barriers and 25,498 integer dual
+  identities; a separate certificate covers an initially known singleton.
+  No object at the target score is constructed.
+
+
+6. WHERE THE NEW RESULTS LAND (map)
+-----------------------------------
+  transport lemma                  Paper 2 s5        (Paper A s12)
+  barrier converse + code steps    Paper 2 s4        (Paper A s11)
+  no-escape integer duals          Paper 2 s3        (Paper A s10)
+  six-addition extension           Paper 1 s6        (Paper A s7) -- headline
+  corrected class census           Paper 2 s9        (Paper A s14)
+  X_q formulation                  Paper 2 s9        (Paper A s14)
+  contract-level four-vertex check Paper 2 s8        (Paper A s13)
+  100-edge gap statement           Paper 1 s5        (Paper A s6)
+
+
+7. WORDING RULES FOR THIS MATERIAL
+----------------------------------
+  - "verified" only with the tool named: "independent checker", "MILP",
+    "two independent recursions", "Lean module at commit ...". Never bare.
+  - "formalised" only for the five Lean modules, never for Lemmas 21/22 or
+    the parametric certificates.
+  - "excluded" means excluded within the stated family. Always restate the
+    family in the sentence that claims the exclusion.
+  - 168,592,708,201 counts labelled edge sets, not isomorphism classes.
+  - Symmetric-difference of parameters: the parametric families overlap the
+    481,712-configuration corpus. Never add the counts.
+  - Do not claim priority: Tutte 1963, Ringel 1959, Sulanke 1980, Beineke
+    1997, Katz-Tao 2001, Green-Ruzsa 2019, KSS 2023, Trivedi 2026 all sit
+    in front of parts of this. Cite them where they bite.
+  - Say "as far as we know" once, in the limitations, not in every section.
+
+
+8. OPEN ITEMS AND NEXT WRITING ACTIONS
+--------------------------------------
+  pending swarm directions:
+    - nineteen-vertex profile census and the 8,044-profile Boolean record
+    - thickness of the 100-edge survivor (a decomposition would settle it;
+      a non-biplanarity proof needs more than a failed search)
+  writing order I would follow:
+    1. Fix C1-C5 in the manuscript text. They are small edits.
+    2. Draft Paper 1 s2-s3 (density bound, host). Everything else in that
+       paper depends on them and they are already airtight.
+    3. Draft Paper 2 s3-s5 (the three lemmas). Then s6-s7 numbers.
+    4. Only then the introductions: write them last, from what the body
+       actually proves, not from what you hoped it would.
+  decisions needed from the author:
+    - one paper or two (Layout A vs B)
+    - whether the evidence-discipline note is a separate publication
+    - whether the 158 MB archive gets a DOI so C4 can be closed
+
+--- APPENDED 2026-11-23, after m4 (d6) was accepted ---
+
+LEDGER CHANGE
+  E7  Nineteen-vertex profile census (8,044 profiles).        was AR+PEN -> now IC
+      A fresh proof replaces the archived Boolean census entirely: for every
+      biplanar 19-vertex G with no independent triple, 100 <= e(G) <= 102.
+      Chain: H = complement is triangle-free (no independent triple), alpha(H)
+      <= 8 because K9 is non-biplanar, so Delta(H) <= 8 and e(H) <= 76; complete
+      nauty enumeration for e(H) = 72..76 with the min-degree bound gives
+      0/0/1/22/1168 graphs; exact independent-set recursion leaves nine; three
+      are C5 blow-ups whose complements contain triangle-free cross-graphs of
+      69, 70, 72 edges against the ceiling 68; the other six are one-edge
+      deletions of the two 73-edge blow-ups, so their complements contain an
+      already excluded graph. Hence e(H) <= 71 and e(G) >= 100.
+      Verified twice: the member's 99 s regeneration and my own independent
+      recomputation of the counts, the alpha filter, the cross-graph edge
+      counts and the deletion containments.
+
+WHAT THIS CHANGES IN THE WRITING
+  1. Section 5 of Paper 1 (the nineteen-vertex route) is no longer an appeal to
+     an archive. It becomes a short, self-contained argument with a nine-graph
+     residual list. That is a much stronger section, and it is now the natural
+     place to show the method at its best: complete generation, exact filter,
+     three explicit obstructions, six containments.
+  2. The 8,044-profile census can be demoted to a remark ("an independent orbit
+     count reproduces the figure, 78,810 profiles modulo dihedral symmetry"),
+     not to evidence.
+  3. Correction C4 shrinks: the external 158 MB archive is no longer needed for
+     the edge window. What remains is the 100-edge survivor's own edge list,
+     its checksum, and witnesses for its stated chromatic and clique data.
+  4. The claim vocabulary changes in two places: "recorded computational
+     result" becomes "written theorem with a finite certificate" for the edge
+     window, and the trust base must be named (nauty complete generation plus
+     explicit recomputation), not implied.
+  5. One sentence worth writing once, in the methods paragraph of Paper 1:
+     complete graph generation plus an exact filter plus explicit obstructions
+     is cheaper to check than a Boolean unsatisfiability proof, and it is the
+     right default when the universe is small enough to enumerate.
+
+STILL OPEN
+  one direction: thickness of the 100-edge survivor (m8). A two-layer
+  decomposition would settle it positively; a failure of search settles nothing,
+  and a non-biplanarity proof would need a density or minor obstruction.
+
+--- APPENDED 2026-11-23, after m8 (d4) was accepted; swarm closed solved ---
+
+LEDGER CHANGE
+  E8  The 19-vertex, 100-edge, 10-chromatic graph.        was GAP -> now IC
+      theta(G) = 3 exactly, so the graph is not biplanar and not an Earth-Moon
+      witness. Lower bound: an explicit K9 minor (nine disjoint connected
+      branch sets of sizes 1,1,1,1,2,4,3,4,2 covering all 19 vertices, with an
+      explicit graph edge between every one of the 36 branch pairs);
+      biplanarity is minor-closed and K9 is not biplanar. Upper bound: explicit
+      planar layers of 34, 33, 33 edges, each with a checked rotation system.
+      Also chi = 10 (proper ten-colouring; every one of the 969 triples meets an
+      edge, so alpha <= 2) and omega = 8 (an 8-clique, and no 9-clique among all
+      92,378 nine-subsets).
+      Provenance: the edge list is archived in the author-linked public branch
+      dicipler-pixel/operator-first at commit 3c3a8b2, path
+      research/earth_moon_2026_09_09/inputs/c5_71_survivor_G.json,
+      SHA-256 689faa4d6f66aec4b972416608f3ce9fd712ce114749ef1ae017382db4578016.
+      I fetched it at that commit and matched it edge for edge to the
+      certificate. The file's own status field says "thickness_unknown": the
+      question is settled here, not in the archive.
+
+WHAT THIS CHANGES IN THE WRITING
+  1. Paper 1 section 5 stops being "an instance we cannot certify" and becomes
+     "a resolved instance": the survivor is three-planar. Rewrite it as the
+     counterpoint to the C7[K4] section -- there, density and colouring decide;
+     here a minor obstruction decides, and a failed partition search would have
+     decided nothing. That contrast is the most instructive thing in the paper.
+  2. The honest-limits paragraph loses its last open item on the graph side.
+     The sentence "The 100-edge survivor's thickness is still unresolved" must
+     go from the README, the abstract and the limitations, and be replaced by
+     "its thickness is three; a K9 minor certifies it".
+  3. Correction C4 is now purely mechanical: ship the edge list (or the commit
+     and SHA) in the release. Nothing mathematical is missing any more.
+  4. New wording rule: identify the object as the archived c5_71_survivor_G.json
+     that matches every invariant the paragraph asserts -- not as "the" graph
+     the author had in mind. The identification is evidential, not archival.
+  5. K9's non-biplanarity is now used twice, so cite it once, properly: Tutte
+     1963 (Zbl 0113.38803), next to the KSS citation the paper already carries.
+
+STATE OF THE EVIDENCE AFTER THE RUN
+  Earth-Moon: E1-E6 and E8 all IC; E7 replaced by a fresh proof (no dependence
+  on the 158 MB archive). Arithmetic: A1-A6 IC; A7 (Lean supplement) still AR
+  and not re-run here. The five corrections C1-C5 stand, with C4 reduced.
+  The swarm's board has eight accepted submissions and no open directions.
+
+WHAT I WOULD WRITE NEXT, in order
+  1. Paper 1 section 2-3 (density bound, C7[K4] host): airtight, no pending work.
+  2. Paper 1 section 5 (the survivor): short now -- K9 minor, three layers,
+     chi = 10, omega = 8 -- and it closes the section that the swarm spent the
+     most effort on.
+  3. Paper 2 sections 3-5 (first escape, barriers, transport).
+  4. The introductions, last.
+
+--- APPENDED 2026-11-23, after drafting Paper 1 sections 2, 3 and 5 ---
+
+DRAFTED
+  paper/paper1/earth_moon.tex   (compiles: latexmk -pdf, 6 pages, no overfull)
+  paper/paper1/earth_moon.pdf
+
+  What is in it:
+  s2  the triangle-free planar bound (with proof), the biplanar corollary, the
+      inflated cycle definition, C_n[K_r] not biplanar for n,r >= 4, and a
+      remark on why the crude Euler count fails from n = 6 on.
+  s3  the host: 154 edges, the 112-edge triangle-free join part, theta = 3 with
+      a three-layer table expressed in blocks PP/QQ/PQ/QP, chi = 10 with the
+      explicit 28-vertex colouring and alpha = 3, and the nine-colourability of
+      every biplanar subgraph via 112 one-join-deletion colourings.
+  s5  the hundred-edge object: provenance block (repo, commit, path, SHA-256 in
+      two lines), theta = 3 by an explicit K9 minor plus 34/33/33 planar
+      layers, chi = 10 and omega = 8, and two remarks on why the instance is
+      instructive and what it means for the target.
+
+  Wording rules observed:
+  - every computational claim names its tool (rotation systems with V-E+F per
+    component, Boyer-Myrvold planarity, explicit edge checks);
+  - every exclusion names its family (edge deletions of this host; the fixed
+    base set; not other hosts);
+  - the general-n claim is marked recorded, not proved;
+  - priority is not claimed; Tutte, Ringel, Sulanke, Beineke, KSS and Trivedi
+    are cited where they bite;
+  - "as far as we know" appears once, in the limits paragraph of s5.
+
+  What the draft newly verifies rather than imports:
+  - the three C7[K4] layer tables were re-derived from the stored edge lists and
+    the layer rotation systems were checked here (38/24/22 faces, 2/2/3
+    components, V-E+F = 2 per component);
+  - the survivor's provenance was checked by fetching the file at the pinned
+    commit and matching its SHA-256 and edge list.
+
+STILL TO DRAFT
+  s1  introduction (write last): the problem, the window 9 <= chi_2 <= 12, what
+      a certificate must contain, and the two-conjunct framing that s5 closes.
+  s4  the nineteen-vertex complement route: m4's proof (nauty counts 0/0/1/22/
+      1168, the nine survivors, the three blow-ups, the six deletions) plus the
+      edge window 100 <= e(G) <= 102.
+  s6  the six-addition extension (m2): 120 screens, 24 signatures, 351
+      colourings, the transversal argument, 168,592,708,201 labelled sets.
+  s7  certificates and reproduction: file names, commands, what each script
+      checks and does not check.
+
+--- APPENDED 2026-11-23, after checking the author's Zenodo (ORCID 0009-0006-4645-5643) ---
+
+CORRECTION TO THE DRAFT (applied)
+  The obstruction in s2 is not new: it is Lemma 1 and Theorem 1 of
+  J. Beasley, "A subgraph density obstruction to biplanarity, and the thickness
+  of inflated cycles", Zenodo, 4 Sep 2026, doi:10.5281/zenodo.22307184.
+  That note also proves theta(C_n[K_4]) = 3 for every n >= 4 as its Corollary 1,
+  via Nash-Williams arboricity of the 5-regular closed 2-blowup of C_n[K_2] and
+  Albertson-Boutin-Gethner's blow-up theorem. Consequences for the draft:
+    - s2 now attributes the lemma, the corollary and the theorem, and says so in
+      the first paragraph of the section;
+    - the earlier remark "general n is recorded, not proved" was wrong and is
+      replaced by a citation of Corollary 1 with the arboricity mechanism;
+    - s3 now cites Albertson-Boutin-Gethner, Boutin-Gethner-Sulanke and
+      Gethner's survey beside KSS and Trivedi.
+  What remains genuinely ours in this draft: the explicit 112 nine-colourings of
+  C_7[K_4] minus one join edge, the ten-colouring and alpha = 3 check, the
+  three-layer table for n = 7, and the K_9 minor plus 34/33/33 layers for the
+  hundred-edge graph.
+
+RULE ADDED
+  Before drafting any section, search the author's Zenodo by ORCID. Four of the
+  records bear directly on this programme (the density note, the certified
+  obstructions deposit, and the two Kakeya-adjacent notes), and the density note
+  predates this draft by eleven weeks.
+
+N-BODY RECORDS ON ZENODO (for the record; not this paper)
+  10.5281/zenodo.20818169  2026-06-23  four-body, 11 pp
+  10.5281/zenodo.21855591  2026-08-09  square case N = d+1
+  10.5281/zenodo.22080702  2026-08-24  three-body, 9 pp
+  The June drafts of 19 June 2026 (5 pp and 17 pp) are not deposits.
+
+--- APPENDED 2026-11-23, after drafting s4 and s6 and diffing the 3-body drafts ---
+
+DRAFTED
+  s4  the nineteen-vertex complement route. Theorem: a biplanar 19-vertex graph
+      with no independent triple has 100 <= e(G) <= 102. Proof by complete nauty
+      enumeration (0/0/1/22/1168 at m = 76..72), exact alpha filter leaving nine
+      graphs, three explicit C5 blow-ups excluded by cross-graphs of 69/70/72
+      edges against 68, six one-edge deletions excluded by containment. The
+      archived 8,044-profile census is not used; an orbit count reproduces it as
+      a remark.
+  s6  from two additions to six. B = C7[K4] minus eight joins, Q = 224 nonedges.
+      Theorem: every A in Q with |A| <= 6 gives B u A nonbiplanar or
+      nine-colourable; 168,592,708,201 labelled sets. Certificate: 120 singleton
+      screens, 24 signatures, 351 colourings, and the transversal recursion with
+      its exhaustiveness argument. Remark fixes the scope and records that the
+      coverage recursion was implemented twice (9.96M memoised, 48.2M not).
+  Both sections cite the Version 2 deposit (10.5281/zenodo.22812168) where they
+  refer to what earlier editions recorded, and s4 cites nauty (McKay-Piperno).
+
+DRAFT NOW HOLDS
+  paper/paper1/earth_moon.tex: s2, s3, s4, s5, s6, 9 pages, no overfull boxes.
+  Remaining: s1 introduction, s7 certificates and reproduction.
+
+3-BODY DIFF
+  paper/notes/three_body_june_vs_august.txt: nine claims compared. The August
+  deposit is not a revision of the June draft; it replaces the weighted tensor by
+  M = dPhi^T dPhi with spectrum {cos^2 vartheta, 1}, demotes the cos^4 law to a
+  fold normal form, withdraws the diabolical reading, drops the refraction law
+  and the five-step reconstruction, and replaces them with a measured ledger
+  along the figure-eight. The June draft should be marked superseded, not
+  submitted.
+
+--- APPENDED 2026-11-23, inventory of what is still needed ---
+
+HAVE, no need to send
+  - Zenodo: all 42 records by ORCID 0009-0006-4645-5643 enumerated; the Version 2
+    deposit 10.5281/zenodo.22812168 (paper + 8.8 MB supplement zip) read;
+    doi 22812167 resolves to the same record.
+  - The Lean supplement: cloned from github.com/dicipler-pixel/
+    arithmetic-kakeya-finite-bridges. Thirteen modules under OperatorFirst
+    (1652 lines), 127 theorem/lemma declarations, zero occurrences of sorry,
+    lean-toolchain v4.33.0. The Version 2 manuscript still describes five
+    modules at commit a2f239e; the current HEAD is 9c78329, so that paragraph
+    needs updating wherever it is reused.
+  - The density note 10.5281/zenodo.22307184, whose Lemma 1 / Theorem 1 /
+    Corollary 1 s2 now cites.
+
+NEEDED
+  1. Permission to install the pinned toolchain (Lean 4.33.0 and its Mathlib)
+     if the Lean build is to be re-run here. It is a multi-GB download into the
+     shared HOME, so it is the author's call. Without it, the modules can only
+     be audited by reading.
+  2. The note cited as [2] in the density paper, "Constructible proofs for the
+     arithmetic Kakeya conjecture: structure, obstructions, and the axis that
+     can pay". No Zenodo record carries that title (title search: 0 hits). If it
+     exists elsewhere, it is the missing source for Paper 2 s2-s5; if it was
+     abandoned, that should be recorded.
+  3. Optional: a DOI or URL for the 158 MB nineteen-vertex archive, if s7 is to
+     point at it. Nothing mathematical depends on it any more (s4 replaced the
+     census).
+
+NOT AVAILABLE
+  Google Drive: no connector in this session and no credentials are to be
+  passed. Files reach me as attachments or as a public download link only.
+
+NEXT BY DEFAULT
+  s1 introduction and s7 certificates/reproduction for Paper 1, from material
+  already in hand; then Paper 2 s2-s5.
+
+--- APPENDED 2026-11-23, after reading Kakeya_like_field.pdf and Kakeya census.zip ---
+
+KAKEYA CENSUS DROP-IN (gate 6)
+  census_closure_v5.tex + KAKEYA-CENSUS-03.py + gate6_out.json, dated 17 Aug 2026,
+  written as a drop-in for The Price of a Direction v5.
+  Rerun here: 0.17 s, output byte-identical to the recorded gate6_out.json.
+  Numbers confirmed: cell 4, C_geom 8.04, three thresholds in the window, capacity
+  equal to the census at 3/3, saturating at 7. Cell 6, C_geom 12.06, six
+  thresholds, equal at 4/6, saturating at 9-10.
+  DEFECT in the stated proposition: it claims equality whenever the census is
+  below the geometric capacity, but in cell 6 two window thresholds (N = 10, 12,
+  both below C_geom = 12.06) give capacity 9, not N. The body text says "four of
+  six" and admits the saturation value sits below the aperture estimate, so the
+  data are consistent and the proposition's statement is not. Repair: restrict the
+  proposition to the coarse part of the window, or state it as an empirical
+  regularity with the two exceptions named.
+
+KAKEYA-INSPIRED TRANSPORT FIELD (4 pp)
+  Builds A(w) = J^T P_H T(w) J, its dominant eigenvector N, the rank-one projector
+  P = N N^T, persistence C(Delta), curvature kappa, the refraction law
+  R1 sin^2 th1 = R2 sin^2 th2, a Grassmannian bridge, Davis-Kahan stability, and a
+  QHE covariance realisation.
+  DEFECT in the foundation: A(w) with T(w) = diag(w_i^2) is the June operator that
+  the August 3-body deposit replaced by M = dPhi^T dPhi (spectrum {cos^2 v, 1}).
+  The note inherits the refraction law from the three-body reduction, and August
+  drops that law. As written it re-asserts two superseded results.
+  Repair, one of two: re-base the field on M = dPhi^T dPhi (then the three-body
+  example is the M case and the law must be re-derived or dropped), or present the
+  field for a generic operator field and make no inheritance claim.
+  Minor: the Davis-Kahan corollary needs the uniform gap hypothesis restated; with
+  only continuity it is a local statement. The QHE numbers are experimental input
+  and must be attributed, not asserted.
+
+--- APPENDED 2026-11-23, branch comparison for the Kakeya transport field ---
+
+paper/notes/kakeya_field_two_branches.txt holds both repairs side by side instead
+of choosing. Result of computing them: on the August operator the dominant
+eigenvector is e_phi identically, so the dominant-direction field is true and
+empty (C = cos^2 dphi, kappa = |dphi/ds|, both verified numerically); on the June
+operator it is rich and unsound. The only non-trivial and consistent branch is the
+SOFT direction field e_v, which is the fold the August paper measures. No decision
+taken; all three remain on the record.
+
+--- APPENDED 2026-11-23, refraction held against fold ---
+
+paper/notes/refraction_vs_fold.txt. Both claims kept. Verified: the Snell law is
+exact for a jump between finite rigidities (Fermat, six decimals); at the fold the
+Snell product is not conserved (factor 2.01 along one geodesic) while
+sin(psi)/cos(vartheta) is (4e-13). General law: R = sec^{2k} gives
+sin(psi) ~ eps^{k-1}; measured exponents 0, 1, 2 for k = 1, 2, 3. June's law at
+the fold would predict eps^k, one power too many, and that one power is the simple
+zero of dPhi. Testable next step: on the figure-eight record, sin(psi) should
+vanish linearly at each of the six syzygies per period.
+
+--- APPENDED 2026-11-23, refraction held against fold, with measurement ---
+
+paper/notes/refraction_vs_fold.txt rewritten. Outcome: (i) the June Snell law is
+exact for a jump between finite rigidities; (ii) for the fold weight R = sec^{2k}v
+the Snell product is conserved up to a factor sin v, and the tangency exponent is
+k (fitted 2.01 for k = 2), so the law and the fold are consistent; (iii) MY EARLIER
+CLAIM OF A ONE-POWER GAP IS RETRACTED - it came from using g = dv^2 + cos^2 v dp^2,
+which measures approach to a pole, not to the equator; (iv) the figure-eight,
+rebuilt from standard data (closure 5e-8, no orbit data in the deposit), has six
+syzygies at t/T = k/6 with sin psi = 0.546 at every crossing and fitted exponent
+0.004: transversal, not tangent. The refraction law governs a flow the three-body
+problem does not use.
+
+--- APPENDED 2026-11-23, methods swarm started; two indexes built ---
+
+Swarm smwtdjt8u (8 members, 120 min): recover the METHODS used across the corpus,
+including good ones dropped for non-mathematical reasons. Each member catalogues
+at least eight methods with DOI/section, the result each bought, its fate (kept /
+superseded / dropped / never written) and a verdict, plus a top-3 salvage list.
+
+Two indexes built while it runs:
+  paper/notes/corpus_headings.txt      section structure of 39 of the 42 records
+  paper/notes/formal_declarations.txt  the 127 theorem/lemma names in the Lean
+                                       supplement, which double as a method list
+Note for s7 of Paper 1: OperatorFirst/EarthMoon.lean already contains
+cycle_triangle_free, joins_triangle_free, two_layer_capacity,
+c7_no_capacity_cover, inflated_capacity_impossible, nine_classes_too_small,
+proper_ten_coloring and c7_no_two_euler_layers. So part of the Earth-Moon section
+is formalised in Lean, and the draft must say which parts are and which are not.
+
+--- APPENDED 2026-11-23, salvage ranking ---
+
+paper/notes/salvage_top.txt: six ranked salvageable methods, each with a citation
+opened and checked, the result it bought, why it is not in a paper, and one first
+action. Order: census-binding gate; record-survives-the-metric; probe-determinant
+numerator residue; false controls as theorems; two-species separation; card-per-
+claim atlas. Swarm smwtdjt8u is instructed to test this ranking.
+
+--- APPENDED 2026-11-23, methods swarm closed solved (8/8 accepted) ---
+
+All eight catalogues accepted. Merged, deduplicated, ranked list with citations and
+first actions: paper/notes/salvage_merged.txt (12 items plus honourable mentions).
+Consensus top three: (1) the soft-sector transport field, new mathematics and the
+only item absent from every current paper that is not merely bookkeeping;
+(2) the Gate-6 census drop-in, which answers Open Problem 1 and refutes the
+universality of Conjecture 3.1 of 10.5281/zenodo.21918464; (3) the scope-split
+refraction proposition with an exclusion box.
+Cross-cutting: the statement-fidelity lint (the vacuous AK.below_floor_excluded),
+pre-registered kill gates (the Russell Mars failure), clean-room contract validators
+and the 11+4 adversarial suite both missing from the release path, provenance.json,
+and a second coverage semantics for every compressed cover.
+Honest note: three of my own claims in the November notes were wrong (the kappa
+metric coefficient, the projector "degenerating" at the equator, and the
+Davis-Kahan restriction running the wrong way); each was caught by a member, verified,
+and corrected in place with attribution.
+
+--- APPENDED 2026-11-23, database skills exercised ---
+
+paper/notes/databases_used.txt. Character tables have real purchase: S3 acting on
+the C2-cosets and the C3-cosets decomposes as trivial+standard and trivial+sign,
+which is the permutation-module content of the k = 4 subgroup contrast in
+10.5281/zenodo.23245792. CSPLib returns a useful negative (no transversal or
+hitting-set problem among its 98; prob045 is covering arrays). DaRT tested and not
+applicable. No MCP endpoint needed.
+
+--- APPENDED 2026-11-23, Paper 1 s1 and s7 drafted ---
+
+paper/paper1/earth_moon_sec1_sec7.txt   plain text of s1 and s7 (2,050 words)
+paper/paper1/earth_moon.tex             now s1-s7 complete; compiles to 12 pages
+paper/paper1/earth_moon.pdf             built
+paper/paper1/earth_moon_full.txt        pdftotext of the whole paper (6,967 words)
+
+s1 frames the four acceptance conjuncts, says which one is hard, states that no
+certificate is proved, and gives the evidence vocabulary. s7 inventories the
+release driver, the arithmetic checkers, the graph audits, the nauty enumeration,
+the contract checkers and the Lean modules, and lists what none of them establish.
+Correction made while drafting: the Lean EarthMoon module does NOT prove the planar
+Euler bound - it takes it as an explicit premise (the module's own header says so).
+s1 and s7 now say exactly that, and the formal layer is credited only with the join
+counts, the capacity arithmetic, the ten-colouring and the no-two-Euler-layers
+statement.
+
+--- APPENDED 2026-11-23, Drive folder read ---
+
+paper/notes/drive_vs_zenodo.txt. The 49 files of "disciplers current papers" are
+downloaded: 32 byte-identical to Zenodo, 15 superseded earlier versions, 2 index
+files. The index files exposed (a) 22804072 as an older version of the
+nonnormality concept, and (b) 24403983, the 20 November figure-eight-knot paper,
+missing from the corpus because it carries no ORCID: the corpus is now 43 records,
+not 42. KnotInfo confirms the new record's arithmetic premise (3_1 Alexander
+1 - t + t^2; 4_1 Alexander 1 - 3t + t^2; the second follows from the first by
+squaring a root of z^2 - z - 1).
+
+--- APPENDED 2026-11-23, peel certificate shipped ---
+
+paper/notes/peel_certificate/. Criterion EXACT: W+1 nilpotent iff tr W = -2 and
+det W = 1, nonzero iff W != -I. ISCO instance EXACT (gap/sqrt(delta) -> sqrt(2)/18,
+reproduced). Peel instance BROKEN as stated: the scattering matrix is an involution
+(S+1 has trace 2), the loop product is parabolic only where it equals the identity,
+and two equal wall steps compose to 2sqrt2/3, not to the wall. The wall is an
+equal-face reflection condition, not a spectral coalescence. Constants differ by 18,
+not 36. Recommendation: do not add the peel to v15 as an instance.
+
+--- APPENDED 2026-11-23, November swarm closed, consolidated delta written ---
+
+Swarm smwtemxcc stopped after six accepted audits; the last two directions were
+finished to the point of use: m6's complete cross-cutting draft was reviewed
+directly and folded in with credit, m4 left extracts but no report, so the
+entanglement-bound record's delta is written by me from the deposit.
+
+paper/notes/november_delta.txt is now the consolidated sheet (181 lines):
+  - one paragraph per November record with adds, drops, and what only looks new;
+  - the cross-cutting list of nine October method families that never return, and
+    the portable core that does (Smith/peel coordinate, projector/cut accounting,
+    offset and weight bounds, connection-energy identity);
+  - what November narrows or corrects (Flock 1,920 -> 1,728; neutrino softenings;
+    theorem counts 201 -> 280; twelve BROKEN chat claims);
+  - eight concrete next actions, each tied to a named file or record.
+paper/notes/november_delta_interim.txt is kept as the working record.
+
+--- APPENDED 2026-11-23, s7 overfull fixed, Lean receipts restarted honestly ---
+
+paper/paper1/earth_moon.tex: the last overfull box is gone. It was 3.99 pt at
+lines 756-765, not a long word but a run-in \paragraph heading sharing a line
+with a 40-character filename in \texttt. Adding \allowbreak inside the filename
+did NOT help: the only feasible break left the first line far too loose for
+\tolerance 200, so TeX preferred the overfull box. Reworded to lead with the
+directory and put the two script names after it. Rebuilt: 12 pages, zero
+overfull boxes. earth_moon_sec1_sec7.txt and earth_moon_full.txt re-extracted
+to match.
+
+The two local Lean recomputations were restarted for a reason worth recording.
+The first driver (build_evidence.py) had no dependency ordering: it walked the
+tree alphabetically, so nine FalseControls modules were compiled before the
+modules they import and failed on a missing .olean. Its receipt would have
+reported 8 of 17 modules built - a false statement about the author's code,
+produced by our own tool. Replaced by build_evidence3.py: multi-pass dependency
+order, resume from existing oleans, a --max-seconds budget so it stops cleanly
+instead of being killed, and receipt.json rewritten after every file. Jobs
+jmwtgrldb (neutrinos, 50 min budget) and jmwtgrml9 (cmao, 3.5 h budget) are
+running. Both are labelled corroboration: Lean 4.35.0 with the locally
+installed Mathlib, not the pinned v4.36.0-rc2.
+
+paper/NEXT_ACTIONS.txt: the three things that need the author's own accounts -
+download the lean-evidence artifact and cite run 41253547440; get a green run
+at 3a4902cc in cmao-combined-lean before depositing; add the ORCID to
+10.5281/zenodo.24403983. Plain text, no LaTeX.
+
+--- APPENDED 2026-11-23, Paper 2 swarm opened ---
+
+Swarm smwtgsds1, eight members, moonshotai/kimi-k3.1-pro at max effort, 180
+minutes, 200 steps each. Target: the verified content spine of Paper 2
+(arithmetic Kakeya), which has no draft at all. Directions: d1 the Epoch
+contract and its checker; d2 Theorem 14 probe residue and Prop 15 updates;
+d3 the representative transport lemma (with a counterexample hunt);
+d4 Lemma 22+ and the producer's next/impose; d5 the four-vertex classification
+and the corrected census; d6 the denominator barrier and score granularity;
+d7 the statement-fidelity audit and a MAY claim / MAY NOT claim table;
+d8 literature, priority, and whether the missing reference [2] exists.
+Standard imposed on every member: each claim gets its exact statement, a check
+that was actually run or a line-by-line reading that names the failing step,
+and one of four labels - PROVED, NUMERICALLY-CONFIRMED, ASSERTED-UNCHECKED,
+WRONG - plus what it does not establish. Numbers must be reproduced, not copied.
+
+--- APPENDED 2026-11-23, Paper 2 spine assembled ---
+
+Swarm smwtgsds1 closed solved with three accepted reports: Theorem 14 and
+Proposition 15 (m2), the fixed four-vertex family with the corrected census
+(m5), and Lemma 22 plus its converse with the producer audit (m4). Five members
+ended without submitting; four of them had left usable artifacts, which is how
+d3 (transport), d6 (granularity) and d7 (statement fidelity) enter here at all.
+Every accepted claim was rechecked here, not merely read: I recomputed Theorem
+14 by a different method (symbolic determinant and adjugate, residual from an
+exactly orthonormalised nullspace, 40 random systems) and Propositions 15 on 30
+more; I ran the contract checker on both four-vertex examples; I verified the
+double-counting at repro/parametric_generator_search.py:99-111 in the source;
+and I re-derived the Farey arithmetic for 5/3 < 72/43 <= 67/40 by hand.
+
+paper/paper2/SPINE.txt is the result: the model, eleven sections with what each
+may claim, and the receipt for every number. paper/paper2/sections/ holds the
+three drafted sections (755, 814 and 886 words).
+paper/paper2/statement_fidelity_audit.md is recorded as a working document, not
+an accepted result; its 15-row defect ledger and MAY/MAY NOT table are the basis
+for the last section.
+
+The audit's most important finding is about our own framing. The contract
+condition is "a+b != 0" read coordinatewise, not the weaker "no opposite pair".
+Under the weaker reading a one-site tower with the generator (1,-1) scores 1 and
+the conjecture is false, so the stronger reading is forced. The earlier task
+statement for this run used the weaker one; it is corrected in the spine and
+raised in NEXT_ACTIONS.txt as an edit to the manuscript.
+
+Still open: the model paragraph (waiting on the benchmark's own sentence), prose
+for sections 3, 8, 9 and 11, the transport write-up with its completeness
+hypothesis, and the status of the missing reference [2].
+
+--- APPENDED 2026-11-23, second swarm closed 6 of 6, cmao receipt complete ---
+
+Swarm smwtklbr8 (six members, kimi-k3.1-pro, 100 minutes) closed solved with
+every member accepted: Section 3 exact forcing, Section 2 the model with the
+fetched benchmark sentence, Section 11 limits, Section 9 transport (twice, by
+independent arguments), the literature note with the reference [2] finding, and
+the cut-theorem consistency section. Against three of eight in the first run,
+after telling members to submit one verified section rather than polish.
+
+Two findings worth carrying forward. The benchmark's own prompt says "An easier,
+but non-trivial construction gives 1.75", so 7/4 is the problem statement's own
+easier construction and Paper 2 must attribute it there; what is new in the
+four-vertex section is the completeness classification and the projector. And
+five_thirds_attained, like below_floor_excluded, is a declaration whose docstring
+promises more than its statement delivers: it proves 40*(5k) <= 67*(3k) and
+3*(5k) = 5*(3k), which is numeral arithmetic, and at k = 0 it returns (0,0).
+
+paper/paper2/ now has ten drafted sections plus the statement-fidelity ledger.
+Section 8 (granularity and the denominator barrier) was written here rather than
+by a member, with Proposition 19's proof checked by direct inequality.
+
+Lean receipts. neutrinos: 17/17 files, 8/8 built and replayed, 9/9 false controls
+rejected mathematically, 76 theorems against 76 expected, 76 axiom verdicts, 0
+unexpected. cmao: 50/50 files, 25/25 main modules built, 23/25 replayed (two
+aggregate modules SIGKILLed by the OOM killer), 25/25 controls rejected
+mathematically, 274 axiom verdicts over 278 declarations with 0 unexpected.
+Both are corroboration under Lean 4.35.0 and the local Mathlib, not reproduction
+of the pinned toolchains, and both receipts say so.
+
+Three driver defects were found and fixed here, each of which would have put a
+false statement about the author's code into a receipt: missing dependency
+order, false controls treated as failures, and one axiom audit per file. The
+third was fixed by auditing once over all built modules with -DmaxErrors, which
+is what the repositories themselves do.
+
+--- APPENDED 2026-11-23, paper assembled and refereed ---
+
+paper/paper2/arithmetic_kakeya.txt is the assembled paper: 7,483 words, twelve
+sections, fifteen labelled results, an appendix mapping each claim to the file
+that checks it, and four references. It replaces nothing - the section drafts in
+paper/paper2/sections/ stay as working notes.
+
+Referee swarm smwtoc8lf found six defects, all applied:
+  1. Section 10 wrote the interval as (5/3, 67/40] and then claimed reduced
+     denominator at least 43. 67/40 has denominator 40, so the bracket made the
+     sentence false. Now open at the right end, with a sentence saying why the
+     endpoint must be excluded.
+  2. Section 11.2 said "two formal results" and omitted the denominator and
+     forcing formalisations, including stepQ_iff_stepZ in KakeyaDenominators,
+     which is Theorem 1 formalised. Now four, named by declaration and module.
+  3. The paper promised a formal commit and never gave one. Both promises are
+     gone; it now says plainly that no hash is given because an unverifiable
+     hash is worse than none.
+  4. The cut proof said internal site rows are deleted; they are the site labels
+     the argument needs. Reworded to "exterior edge and site rows vanish,
+     internal site rows survive".
+  5. Section 12 claimed Section 2 quotes the source; it did not. The quotation
+     was put into Section 2 instead, with its citation.
+  6. Reference [4] carried a filename instead of the record's title. Corrected
+     to "A subgraph density obstruction to biplanarity, and the thickness of
+     inflated cycles", with DOI 10.5281/zenodo.22307184.
+
+The referee also confirmed, independently: the coordinatewise label rule against
+the benchmark's verifiable setup, the one-site score-1 example under the weaker
+reading, the q=2 and q=1 contract outputs, the Crossref metadata for references
+[1] and [2], and that the paper nowhere claims 7/4 qualifies.
+
+--- APPENDED 2026-11-23, second referee, six more repairs ---
+
+Referee m4 found six further defects in the assembled paper; all applied.
+  - Lemma 6 had no proof. It now has one, from Theorem 2: the new dual space is
+    {Cz : w^T z = 0}, so forceability is r_t in span(w), and w = 0 would force
+    r_t = 0, which no outside target satisfies.
+  - Theorem 12 asserted the q = 1 closure without the calculation. Now given:
+    targets 1 and 3 are pinned diagonal and killed, target 2 has its second
+    coordinate killed first and then its first.
+  - The wedge solution set was called "a union of a point, a line and a plane".
+    It is one linear subspace of dimension 0, 1 or 2; a union of those pieces is
+    not a subspace, and the system is homogeneous linear in (a,b).
+  - Appendix A sent Proposition 13 to verify_ak.py, which checks closure and
+    score and no projector identity. It now sends Theorem 12 there and
+    Proposition 13 to the symbolic projector audit.
+  - Q was used in Theorem 7 before being defined. Section 5 now defines it as
+    the row space of the relation matrix augmented by the coordinate rows on K.
+  - Theorem 8's internal-site-row wording: found independently by both referees
+    and already repaired in the previous pass.
+
+Running total: twelve defects found by two referees, twelve fixed. The pattern is
+worth recording - the errors are not in the mathematics but at the seams: an
+omitted proof, an omitted case, a set described as a union of pieces when it is a
+single subspace, a cross-reference to a checker that checks something else, a
+symbol used before it is defined, and one bracket that made a true statement
+false.
+
+--- APPENDED 2026-11-23, referees done: sixteen repairs ---
+
+The fourth referee found four more, including the two best catches of the whole
+pass:
+  - Section 6 invoked an "explicit" local-seeding witness it never displayed.
+    It now points at Section 8's q = 2 control, where the three site generators
+    sit at three different sites, one label each, so no site carries an
+    independent pair and the family still completes.
+  - Section 10 said a finite search "cannot creep up on 67/40 in small steps".
+    That is false: 139/83, the mediant of 72/43 and 67/40, lies strictly inside
+    with gap 1/3320. The section now says the interval is dense near the cap and
+    the barrier is about denominators: a score at distance delta below the cap
+    has reduced denominator at least 1/(40 delta).
+  - Section 11 promised declaration names and gave one. It now carries a table
+    of eight declarations in six modules, and naming them caught an error in my
+    own mapping: dual_certificate is the barrier half, so it belongs to Lemma 4,
+    not Theorem 5, and canForce_iff_stepZ is the row/step correspondence, which
+    is Theorem 2.
+  - The appendix map gave descriptions instead of paths. It now says which
+    checks live in the repository, which are in the evidence archive, and that
+    no entry points at a file that exists in neither.
+
+Total for the referee pass: sixteen defects, sixteen repaired, across four
+independent readers. The paper is paper/paper2/arithmetic_kakeya.txt, 7,964
+words, and paper/paper2/README.txt says which file is which.

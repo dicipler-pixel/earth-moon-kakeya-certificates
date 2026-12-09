@@ -1,0 +1,109 @@
+Diff: the June 3-body draft against the August 2026 deposit
+===========================================================
+Prepared 2026-11-23. Sources, both read in full:
+
+  JUNE   "Explicit Spectral Transport Reduction of the Equal-Mass Planar
+         Three-Body Problem", Jeromie N Beasley, June 2026. 17 pp. PDF created
+         19 June 2026 18:36 UTC. No DOI. No title match on Zenodo.
+         (attachment: final_3_body (19).pdf)
+
+  AUG    "The Three-Body Problem, Operator-First: A Complete Spectral Anatomy of
+         Relational Transport on the Shape Sphere, ...", Jeromie Beasley.
+         9 pp. File three_body_operator_first_v3.pdf created 22 August 2026.
+         Zenodo 10.5281/zenodo.22080702, published 24 August 2026, CC BY 4.0.
+
+They are not two versions of one paper. AUG replaces JUNE's central operator and
+re-reads its claims; the structure does not overlap: JUNE is Parts II-VII of a
+construction (sections 2-7 plus Appendix A), AUG is thirteen sections with
+argumentative titles ("The cos4 law is a fold, not a three-body fact", "The
+equilateral degeneracy is not diabolical").
+
+One-line summary
+  JUNE: an operator built from T(w) = diag(w1^2, w2^2, w3^2), a cos^4 rigidity
+        law, a rank stratification keyed to the collinear equator, a refraction
+        law, a five-step reconstruction, and the claim that the figure-eight is
+        reproduced exactly.
+  AUG:  the same programme with the operator replaced by M = dPhi^T dPhi, the
+        Gram matrix of the differential of shape -> mutual distances, whose
+        spectrum is exactly {cos^2 vartheta, 1}; the degeneracies separated by
+        species; the cos^4 law demoted to a fold normal form; a measured ledger
+        along the figure-eight instead of a reconstruction claim; and a genuine
+        conical intersection only once the masses are unequal.
+
+Claim by claim
+  1. transport tensor T(w) = diag(w1^2, w2^2, w3^2)
+     REPLACED. AUG Remark 2: that tensor is axis-dependent; its determinant on
+     the sphere is (4/3) sin^6 vartheta cos^2 vartheta sin^2 2phi, vanishing on
+     phi = 0 and phi = pi/2 at generic latitude, two loci with no invariant
+     meaning. Only w3 = 0 survives a change of axes.
+  2. A_intr = J^T P_H T(w) J as a 2x2 matrix, with the entries "recorded in
+     Appendix A" and the expansion omitted
+     REPLACED by M = dPhi^T dPhi with a closed form and a one-line proof
+     (AUG Theorem 1): M = diag(cos^2 vartheta, 1), no phi dependence, no free
+     constant.
+  3. sigma_min ~ cos^2 theta, hence R ~ 1/cos^4 theta, presented as a three-body
+     fact about the composed operator
+     DEMOTED. AUG section 5, Proposition 8: the exponent 4 is two bookkeeping
+     squarings on top of a simple zero (Whitney fold); the invariant content is
+     only that dPhi has a simple zero on a codimension-one locus, so the same
+     exponent should appear for any generic fold and should fail at an A3 cusp.
+  4. rank stratification regular / "Euler" / binary collision, with rank 0 at
+     collision points
+     REVISED. AUG separates two loci that JUNE merged: at syzygy (collinear) the
+     operator drops rank while the spectral gap is maximal; at the equilateral
+     configurations the gap closes while the operator stays invertible. AUG
+     section 10 further shows rank dPhi = N - 2 at collinear configurations of N
+     bodies, so the three-body drop is the smallest member of a family.
+  5. the equilateral/weighted degeneracy read as "reminiscent of a diabolical
+     point", with a Berry-monopole strength
+     WITHDRAWN. AUG section 4: not diabolical; the gap closes quadratically
+     (gap/vartheta^2 -> 1.000000), the eigenvector returns +1 rather than -1, the
+     line field has integer index +1 at each pole, the obstruction to a global
+     most-rigid direction is chi(S^2) = 2, and no Berry phase is collected.
+  6. transport curvature as a Berry-curvature analogue, with "a precise
+     computation ... beyond the scope"
+     SUPERSEDED by the explicit index and chi(S^2) computation, the reciprocity
+     theorem (AUG Theorem 9), and the uniaxial/biaxial crystal reading.
+  7. refraction law sqrt(R1) sin psi1 = sqrt(R2) sin psi2 across rank-drop
+     interfaces
+     DROPPED. No counterpart in AUG; "refraction" there means conical refraction
+     at an optic axis. The transport form is instead shown to be pinched
+     everywhere on the regular stratum by two independent mechanisms.
+  8. five-step reconstruction reproduces the figure-eight "exactly (verified by
+     direct substitution)"
+     DROPPED as a claim. AUG measures a record along the orbit instead: R
+     diverges at six syzygies per period and reaches 2.5e16 at the closest
+     sampled point, the contour count holds at 2 to 5.1e-15, the shifted
+     trace-log equals log(1+lambda_min)+log 2 to 2.2e-15, and the unshifted
+     ledger fails "and fails for the stated reason: its branch point is enclosed
+     by the contour".
+  9. "all major claims in this work are now theorems"
+     NARROWED. AUG section 12 lists what is claimed (the anatomy and the record)
+     and what is not (no solution of the three-body problem, no new integral of
+     motion), and section 13 lists six open items, among them the observed but
+     underived a1^2 + a2^2 = 1, the missing reduced monodromy, and the cusp
+     prediction of Proposition 8.
+
+What survives from JUNE
+  - the shape sphere as the setting and the 2x2 reduction to a Gram-type operator;
+  - the figure-eight as the test orbit (now measured, not "reconstructed");
+  - the rank-drop framing (now with the two loci separated and the N-body law);
+  - the equal-mass picture, now read as uniaxial, with unequal masses biaxial.
+
+What this means for the June draft
+  - it should not be submitted as it stands: three of its load-bearing claims
+    (the weighted tensor, the cos^4 law as a three-body fact, the diabolical
+    reading) are replaced in AUG, and two (the refraction law, the five-step
+    reconstruction) have no successor;
+  - if kept for the record, open it with one line: superseded by
+    10.5281/zenodo.22080702;
+  - salvageable: the reduction recipe (with the corrected operator), the
+    figure-eight numerics (as measurement), and the stratification language
+    (with the loci separated).
+
+Note on the other June file
+  MACPR_3BODY (5).pdf, 5 pp, created 19 June 2026, carries no author field: it
+  is headed "Research Collaborative, Department of Applied Mathematics and
+  Theoretical Physics". It has no Zenodo record (title search returns nothing).
+  If it came from an Overleaf project, the project history is the natural
+  provenance record; nothing inside the PDF identifies an author.

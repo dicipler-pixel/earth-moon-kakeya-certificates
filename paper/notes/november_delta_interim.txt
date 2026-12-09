@@ -1,0 +1,244 @@
+November 2026: what it adds, what it drops
+==========================================
+Interim report, 2026-11-23, from my own read while swarm smwtemxcc does the
+per-claim pass. Every item below quotes the record; nothing is inferred from
+silence unless it says "absent".
+
+THE EIGHT NOVEMBER RECORDS AND HOW THEY RELATE
+  23858157  1 Nov   When the Neutrinos Leave
+  23969285  5 Nov   Opened Matter / the boundary census
+  23972187  5 Nov   From Geometric Flux to Magnetic Charge
+  24040319  7 Nov   The Volume of the Knot Potential
+  24210039 14 Nov   What the Neutrino State Must Keep
+  24282998 16 Nov   Flock of Balls on the Field
+  24403983 20 Nov   Count Me as One (figure-eight knot)
+  24432624 22 Nov   Periodic Table of Elemental Peels v1.1
+
+Relations inside the month:
+  - 24210039 (14 Nov) repeats the opening sentence of 23858157 (1 Nov) verbatim
+    ("McCormick has shown that neutrinos which stream freely out of a collapsing
+    overdensity raise the threshold... This paper asks what sets that fading") and
+    extends it. The 1 Nov paper is therefore the earlier state of the same work,
+    not a separate one.
+  - 24040319 says in its abstract that "VOTKP began as the volume of the knot
+    potential... It then became the vector of traits kept under peeling" and joins
+    the two meanings. The October VOTKP line is re-read, not discarded.
+  - 24403983 is the figure-eight-knot paper that continues that knot strand with
+    Lean, and it inherits the Dirac-anchor programme explicitly.
+
+WHAT NOVEMBER ADDS
+ 1. External-work audits. Both neutrino papers analyse Stephen McCormick's
+    simulation rather than a self-built construction. McCormick's code is cited at
+    its own DOIs, 10.5281/zenodo.23808376 (v1.0, 30 October) and
+    10.5281/zenodo.24129915 (v1.1, 11 November), both by McCormick, not by the
+    author. This is the first strand in the corpus where the object of study
+    belongs to someone else.
+ 2. Preregistered kill conditions in the neutrino work: the script header reads
+    "# Kill conditions (written first): each identity must hold to 1e-10 relative,
+    else the statement is withdrawn" (23858157, appendix script).
+ 3. A sharp entanglement bound: X_A = C_AB C_BA is positive, bounded by 1/4,
+    two-sided, stable with a certified margin, and four times its trace bounds the
+    Gaussian mutual information below with a sharp constant (23969285, abstract).
+ 4. Curvature moved into Lean: a module proves the Pauli commutator, the
+    projector's exact affine increment, six direction-component derivatives, an
+    entrywise chain rule, both projector specialisations and the curvature from
+    those derivatives, giving Omega_theta_phi = sin theta / 2 (23972187, abstract).
+ 5. A knot programme with formal backing: "eighty Lean theorems" for the
+    figure-eight/trello quadratics (24403983, abstract), plus a bridge file proving
+    that every wall of the trefoil's Alexander polynomial on the unit circle solves
+    Thurston's edge equation.
+ 6. A five-grade evidence scheme: "Every claim is graded EXACT, DERIVED, MODEL,
+    ANALOGY or BROKEN" (24403983). This is new in November and it is the single
+    most consequential addition, because it makes analogy explicit as a grade
+    instead of letting it pass as a result.
+ 7. A VOTKP revision (v1.1 of the Periodic Table, 22 Nov) and a collective-dynamics
+    note (Flock, 16 Nov).
+
+WHAT NOVEMBER DROPS OR SOFTENS
+ 1. Twelve old claims "are shown false and replaced by canonical geometry"
+    (24403983, abstract). Largest single withdrawal in the corpus.
+ 2. Superseded counts are disclosed rather than silently updated: "the commit, the
+    theorem count and the false-control count in this paragraph are superseded by
+    the updates below: the pinned commit is now 3a4902cc, with 280 theorems and 25
+    of 25 false controls" against the v1 figure of 201 theorems and 16 of 16
+    (24403983).
+ 3. An explicit scope retraction inside the same paper: "The gluing formula of
+    DT-O5 is not proved here" (24403983).
+ 4. VOTKP's founding claim is reframed: the volume reading of the knot potential is
+    no longer the object, the vector of traits kept under peeling is (24040319).
+ 5. The 1 Nov neutrino paper's scope is subsumed by the 14 Nov revision.
+ 6. Nothing in November asserts the unrestricted "all major claims are theorems"
+    phrasing that the June three-body draft used; the November papers grade instead.
+
+WHAT IS ABSENT WITH NO STATEMENT EITHER WAY
+  - The Earth-Moon and arithmetic-Kakeya work does not appear in November at all:
+    no November record cites 22307184 or 22812168, and no November paper revisits
+    the Epoch targets. Recorded as absent, not as dropped; no reason is stated
+    anywhere in the corpus.
+
+WHERE THE OCTOBER-NOVEMBER BOUNDARY IS SHARPEST
+  October ends with method papers (non-normality, weight between, two trees,
+  offset speed limit, atlas cards). November turns to measurement of other people's
+  objects and to knots, and adds a grading discipline that would have caught the
+  vacuous declaration and the overbroad refraction law earlier if it had existed in
+  September.
+
+FOLDED IN: THE FLOCK RECORD (10.5281/zenodo.24282998, 16 Nov), audited by swarm
+smwtemxcc m2 and re-verified by me
+  Record shape: a ZIP of HTML, JavaScript, markdown reports, raw JSONL and film
+  tooling, not a PDF. Two HTML editions, v1 and v2, both dated 16 November.
+  ADDS: travelling-field dynamics (links have travel time, faces scatter in
+  transit, light booked between balls and gaps), two explicitly graded model
+  hypotheses (tunnelling by sech(kappa delta) and a per-ball clock 1/z), a
+  384-cell locking hunt, a Kuramoto positive control, shared-mode spectra, and a
+  retarded-push instability with an effective one-step delay. The face algebra is
+  moved from the October interface identity into a many-link stepper, and the
+  October theorems are reused, not replaced (VOTKP 8.1/15.1, Two Trees v4 4.7/5.3/
+  5.4, BH v10 step_matching/flux_balance/reciprocity, NN v15 H = D + A,
+  IQGT projector-crossing).
+  DROPS: the electron-sea projector and its census, offset-speed, energy-ledger and
+  bond-current readouts are replaced by the dynamical sea. No October theorem or
+  October number is retracted on their account.
+  INTERNAL CORRECTION (v1 -> v2, inside November): v1 says "Of 1,920 ball pairs
+  with different free rates"; v2 says 1,728 and names the 192 equal-rate
+  mirror-arm pairs it now excludes. I recounted from sweep2.jsonl: 1,920 pairs,
+  1,728 with different free rates, 0 agreeing in both windows, closest miss
+  0.020844, max book error 1.39e-11. So the correction is right and the
+  arithmetic closes. Also: an arm-arm face-sign defect was found and partly
+  repaired in v2, while the shipped mixer/white pages and the test clip still
+  use v1.
+  SCOPE LIMIT: the JavaScript and film were not rerun (no node in the VM).
+
+FOLDED IN: GEOMETRIC FLUX TO MAGNETIC CHARGE (10.5281/zenodo.23972187, 5 Nov),
+audited by smwtemxcc m3 and re-verified by me
+  Status: a named scientific continuation of October IQGT Appendix B, released as a
+  separate archival note. The release notes say "This paper is a separate research
+  note from IQGT" and ask that IQGT be cited as related work rather than depositing
+  this as an IQGT version. Both sentences verified in the zip.
+  UNCHANGED: the curvature coefficient Omega_theta_phi = sin(theta)/2 and the
+  normalized integer 1. October Appendix B already had them; November gives a new
+  proof route, not new mathematics. Not SUPERSEDED, not RETRACTED.
+  ADDED: a 17-theorem Monopole.lean that builds the curvature from Lean's actual
+  deriv operator through hasDerivAt_proj_comp and berry_curvature_from_derivatives;
+  exact normalized-flux theorems; north/south charts and a no-continuous-extension
+  result; a conditional physical bridge F_B = kappa f^* Omega with
+  Phi_B = 2 pi kappa deg f; and charge-record countermodels showing that geometric
+  nonzero charge implies neither the existence nor the absence of a magnetic charge
+  without the bridge.
+  ABSENT, no claim: October's random saturation tests, external measured maps,
+  Riesz-Kato/Grassmannian machinery, bath and heat-engine validations.
+  SCOPE STATED IN THE PAPER ITSELF: "The companion code does not construct that
+  bundle, its transition-function winding, or its Chern class."
+  COUNT DISCIPLINE: October's 90 declarations / 3 modules / 6 controls becomes
+  111 / 5 / 8 in the IQGT repository; the separate 24-declaration Lean 4.19.0
+  archive is not kernel-replayed and is not 24 extra claims.
+
+FOLDED IN: VOLUME OF THE KNOT POTENTIAL (10.5281/zenodo.24040319, 7 Nov),
+audited by smwtemxcc m1 (36 rows) with my own knot-invariant check added
+  Continuation of VOTKP v2.9, named in section 1. No October-level claim is
+  retracted or superseded; the only supersession is internal to the November
+  research notes (the archive's parity proposal replaced by a branching-order fix).
+  ADDS: the vacuum disk G(z) = (z-w)/(z-conj w) with its exact 120-degree rotation
+  law; the bowl series with an unfitted knot-volume law (median 0.076 percent on
+  12,954 knots, with the negative control at 1.3 percent); a nearest-the-vacuum
+  root-selection reading (31/31 knots, 136 solutions, orientation-aware Spearman
+  0.995); PARI integer flattenings with branching order giving exact CS in 454 of
+  454 runs against a 1-of-79 null control; a CKK potential read directly from a PD
+  drawing (all 64 placements tested, one rule survives); the decay-direction
+  polynomial P_K with 79/79 top-root agreement and 13/13 drawing independence;
+  torus knots as zero-decay rational directions; Jones climb/turn statistics; the
+  sl(N)-line HOMFLY regression; a crossing-admittance spanning-tree polynomial Q
+  with Q(1) = det on 1846 of 1846 alternating knots; and an imported surfaceology
+  reproduction used as a design method.
+  HONEST GRADES IN THE PAPER, RESPECTED BY THE AUDIT: several rows are marked
+  reproduction (torus-knot CS values, Vol = sum D(z_j)); prior art is flagged
+  unresolved for sl(N) volume conjectures; the threshold Gamma^2 = 1/2 is NOT new
+  in November, Two Trees v4 Theorem 5.3 has it, and only the optical classification
+  and the 41-element census are added.
+  KNOT NUMBERS I CHECKED MYSELF (KnotInfo, release 2026.11.2): 4_1 2.0298832128,
+  5_2 2.8281220883, 6_1 3.1639632288, 6_2 4.4008325161, 3_1 0 - all matching the
+  digits printed in section 6.
+  NOT CHECKED: the census-scale regressions need the archive data; snappy and
+  cypari are absent from the VM.
+
+FOLDED IN: THE TWO NEUTRINO PAPERS (1 Nov 23858157, 14 Nov 24210039),
+audited by smwtemxcc m5 with my own deposit check added
+  Relation: 14 November says of itself, in its own header, "version 10 of When the
+  Neutrinos Leave". It is the same work, revised, not a second paper: the abstract
+  opening sentence is repeated verbatim. Six within-November SUPERSEDED rows are
+  recorded so this is never mistaken for an October change.
+  NEW DEPARTURE: no October record mentions neutrinos or McCormick. November takes
+  October's cut/memory machinery to a primordial-black-hole problem, and the object
+  of study is Stephen McCormick's simulation, cited at his own DOIs
+  (23808376 v1.0, 24129915 v1.1).
+  ADDS: the density-flux and flux-shear connection energies (non-normality
+  18 ||[L,L*]||^2 = kappa^2 k^2/3 on the single kept link, and
+  k^2 kappa_1^2/3 + 4k(kappa_2 - kappa_1)^2 with split rates); the sound-speed cut
+  weight E_B = k/sqrt(3); five collapse runs of McCormick's own code with
+  predictions and kill lines written before the runs; the exact kappa > 2k/pi onset;
+  detected-horizon endpoint audits; eleven shear/flux thresholds giving an offset
+  nearly linear in link rapidity at 1.10 +- 0.01; readout-Gramian ranking;
+  reversed-history controls; full-GR hidden-state shifts up to 5.5e-3; and the
+  multigroup split-link identification.
+  NARROWED IN NOVEMBER ITSELF: "One reading survives every run" is narrowed when the
+  frozen memory form fails split collisions, and "closure ... exact" becomes a
+  quantified statement. Neither retracts an October theorem.
+  EVIDENCE GAP I CONFIRMED: the 1 November package ships seventeen Lean files
+  (eight Neutrinos modules plus nine FalseControls) with exactly 76 theorem/lemma
+  declarations and zero sorry, which matches the PDF's "all 76 theorems" and "all
+  nine false controls". But it ships no .olean, no build log and no kernel replay,
+  while the PDF asserts a build at commit 5b7b5cb that "compiles every module" and
+  "replays every proof in an independent kernel checker". Counts verified, build
+  evidence absent: a reader would have to rebuild that commit.
+
+FOLDED IN: COUNT ME AS ONE / THE FIGURE-EIGHT KNOT (10.5281/zenodo.24403983,
+20 Nov, 70 pages), audited by smwtemxcc m8, with the arithmetic rechecked by me
+  Page count correction to my own INDEX: it said 6, the PDF has 70. Fixed.
+  Provenance, from the paper itself: Part I was written with Claude and reproduced
+  in full; Part II "was assembled by Ink Between the Stars, a Grok Bot, from the
+  recovered old chats, the combined Lean project cmao_combined_lean and the
+  verification scripts".
+  ADDED: a Lean-checked map joining Thurston's two symmetric gluing branches,
+  Riley's defect, trefoil and figure-eight monodromies, Alexander polynomials and
+  A-polynomial ramification; the trefoil signature walls as solutions of the
+  figure-eight edge equation (Bridge.wall_*); chiral-eta results on the
+  finite-dimensional and flat-torus cases; and the BHL +-2 trefoil-surgery test.
+  ALREADY IN OCTOBER, not new here: the figure-eight volume, signature walls,
+  torus-knot rho windows, the golden/Alexander-root connection and the
+  Apery/Catalan factor.
+  THE TWELVE "BROKEN" CLAIMS ARE CHAT CLAIMS, not October DOI claims: the paper's
+  own provenance says Part II was assembled from recovered old chats, and the
+  audit's distinction - October-directed retractions: none - is the most important
+  line in it.
+  ARITHMETIC I RECHECKED: phi0 - M has positive coefficients for degrees 1..128;
+  gluing-factor residual 0; golden squared residual modulo z^2-z-1 is 0;
+  phi^10 + phi^-10 = 123 exactly.
+  WEAKER THAN OCTOBER: no independent rerun of the D25/CMaO builds, the combined
+  Lean project is not shipped whole, and there is no VOTKP-style preregistration.
+
+FOLDED IN: PERIODIC TABLE OF ELEMENTAL PEELS v1.1 (10.5281/zenodo.24432624,
+22 Nov), audited by smwtemxcc m7, with the census reproduced by me
+  THREE CONTINUITIES, graded UNCHANGED and correctly so:
+   - peel step z = IE(k+1)/IE(k) and reflection Gamma = (z-1)/(z+1): VOTKP v2.9
+     Theorem 8.1.
+   - the wall z > 3 + 2 sqrt2 iff Gamma^2 > 1/2: Two Trees v4 Theorem 5.3, which
+     called it the Schottky threshold. November gives it a name and an application,
+     not new algebra.
+   - the scalar connection-energy ratio: NN v15 section 4, already there.
+  THE NEW CENSUS, which I recomputed from the pinned archive myself: restricting to
+  Z <= 85 gives exactly 3,570 ordinary removal steps, exactly 8 outside the wall,
+  and the eight are Li, Be, B, C, Na, K, Rb, Cs - q = 0 for the five alkali and
+  q = 1,2,3 for Be, B, C, which is the first opening of the helium core after the
+  2s shell. Over all 118 elements the same computation gives 5,714 steps, so the
+  3,570 depends on the H-At restriction and that definition should travel with the
+  number.
+  ARCHIVE PROVENANCE: element_thresholds_20261011.json.gz is byte-identical between
+  the October VOTKP package and the November peel package, 37,020 bytes, SHA-256
+  75e67478...f62c.
+  LEAN: lean/LoopWall.lean compiles with core Lean (no Mathlib) here in 77 s, exit
+  0, one unused-variable warning; OpeningMap exceeds 300 s. The package is therefore
+  replayable, which the neutrino package was not.
+  ADDED beyond the census: the two-coordinate element address, the anion-rung
+  census (53 of 65 baseline rungs outside), noble-core strand crossings, the Ag-Si
+  cutoff window, two-face uniqueness, the optical/DFT/Russell readings, the
+  francium prediction and heavy-anion checks. No October claim is retracted.

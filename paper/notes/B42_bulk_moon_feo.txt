@@ -1,0 +1,115 @@
+B42  BULK-MOON FeO AGAINST EARTH'S MANTLE: THE PUBLISHED ESTIMATES DO NOT
+     OVERLAP.  THE PROVENANCE CLAIM FAILS BY 14-44 SIGMA ON THE CENTRAL VALUES,
+     AND ONE PHYSICAL MEASUREMENT (LUNAR CORE DENSITY) COULD STILL OVERTURN IT.
+25 November 2026.  Question asked: do the actual bulk-Moon FeO estimates overlap
+Earth's mantle?  Answer: no.  Arithmetic below is exact; every number is
+attributed.
+
+1. THE BENCHMARK.
+   Bulk silicate Earth: FeO = 8.1 wt %, Mg# = 89 (Palme & O'Neill 2014,
+   Treatise on Geochemistry, 3.1).  Upper-mantle peridotites give FeO = 8.1 +-
+   0.1 wt % (Murakami, Khan, Sossi & Ballmer 2024, Annu. Rev. Earth Planet.
+   Sci. 52, 605-638, "The Composition of Earth's Lower Mantle").
+   => Earth's mantle FeO at 1 sigma occupies 8.00-8.20 wt %.
+
+2. THE BULK-SILICATE-MOON ESTIMATES, as published.
+   estimate                                    FeO wt %      / Earth    method
+   Jones & Delano 1989                         8-17          1.54 x    three-component
+                                                                        magma-ocean model
+   Warren 1993                                 9-10          1.17 x    Mg-suite olivine
+                                                                        Fo 87-90
+   Taylor (petrological, after Longhi 2005)   10-11         1.30 x     petrological
+                                                                        mass balance
+   Elkins-Tanton et al. 2011                  12-13         1.54 x     magma-ocean
+                                                                        cumulate models
+   Kuskov & Kronrod, E and M models           11-13         1.48 x     joint seleno-
+                                                    (Mg# 79-81)         physical+seismic
+                                                                        +geochemical inversion
+   Kronrod et al., thermo-chemical            12-13         1.54 x     same, thermal
+                                                    (Mg# 80-81.5)       models varied
+   Schwinger & Breuer 2021, arXiv:2104.06847  9.4-10.9      1.25 x     magma-ocean
+              (lowermost 8.3, uppermost 11.9)                           crystallisation
+                                                                        + moment of inertia
+                                                                        + seismic
+   Span of all published estimates: 8.0-17.0 wt %.
+   MEDIAN of the central values: 12.0 wt % = 1.48 x Earth (+48 %).
+   Lowest CENTRAL value in the list: 9.5 wt % = 1.17 x Earth (+17 %).
+
+3. THE OVERLAP TEST, exactly.
+   Earth 1-sigma interval 8.00-8.20 wt %.
+   Lowest published LIMIT anywhere (Schwinger & Breuer's lowermost): 8.3 wt %.
+      8.3 > 8.2  ->  NO OVERLAP, by 0.10 wt %.
+   Every central estimate exceeds Earth's upper bound by 1.3 to 4.3 wt %, which
+   in units of Earth's own error bar is 14 sigma to 44 sigma.
+   So the answer is not "overlapping error bars": the two quantities are
+   disjoint, and the only thing that brings them close is choosing the single
+   most Earth-friendly limit from the single most Earth-friendly model.
+
+4. WHY THIS IS A MODEL SPREAD AND NOT A MEASUREMENT DISPUTE.
+   Earth's number is measured (+-0.1 wt %).  The Moon's spans a factor of two,
+   because every estimate is a MODEL: it depends on the assumed degree of
+   magma-ocean fractionation, on how much of the ilmenite-bearing cumulate
+   sank, on the assumed core radius, and on the assumed selenotherm.
+   Schwinger & Breuer say so directly: FeO "varies substantially depending on
+   the assumed degree of fractionation (Jones and Delano 1989), making it one
+   of the least well constrained aspects of the bulk silicate Moon composition".
+   Their own inversion needs only 20-60 % of the IBC layer to have sunk to fit
+   the moment of inertia - i.e. the free parameter that sets FeO is not pinned.
+
+5. THE SECOND AXIS, WHICH IS WORSE FOR PROVENANCE THAN FeO ALONE.
+   The lunar mantle models are not just ferroan, they are a different ROCK:
+   Si-rich (~50 wt % SiO2 against Earth's ~45), FeO-rich, MgO-poor - an olivine
+   pyroxenite, not a pyrolite.  Kuskov & Kronrod state the conclusion plainly:
+   a "SiO2- and FeO-enriched (olivine pyroxenite) lunar mantle, which has NO
+   GENETIC SIMILARITY with Earth's pyrolitic mantle".
+   No layer of a pyrolitic Earth has that composition.  So even if FeO were
+   reconciled by some mechanism, SiO2 and MgO would have to be reconciled too,
+   and in the opposite directions.
+
+6. THE ONE MEASUREMENT THAT COULD STILL OVERTURN ALL OF THIS.
+   Sossi, Nakajima & Khan 2024, arXiv:2408.16840, "Composition, Structure and
+   Origin of the Moon": a joint inversion of mass, moment of inertia and tidal
+   response requires a core of radius 300 +- 20 km (0.8-1.5 % of the Moon's
+   mass) in all cases, and then
+       Earth-like Mg# (0.89) in the lunar mantle  ->  core density
+           7800 +- 100 kg/m3  = Fe-Ni alloy (the natural answer)
+       FeO-rich compositions (Mg# 0.80-0.84)      ->  core density
+           6100 +- 800 kg/m3, i.e. a core carrying a large light-element load
+   So the lunar CORE DENSITY discriminates.  If the core can be shown to be
+   Fe-Ni-dominated at ~7800 kg/m3, the FeO-rich models are excluded and the
+   Moon is Earth-mantle-like after all.  That is an independent handle, it does
+   not go through the magma-ocean models, and it is the thing to look at next.
+   Note the trade: the same paper finds identical nucleosynthetic (O, Cr, Ti)
+   and radiogenic (W) isotopes and concludes "no unambiguous geochemical or
+   isotopic evidence for the role of an impactor" - and still does not claim
+   the Moon is Earth's upper mantle, because of this composition problem.
+
+7. CONSEQUENCE FOR THE PROVENANCE CLAIM (B41, Finding 4).
+   "The Moon is the target's upper mantle" is the cheap version of the claim and
+   it now fails on major elements, not on isotopes.  The three escapes are:
+     (i) the Moon came from deeper than the top ~45 km.  But a peridotitic
+         mantle does not get 50 % more ferroan with depth, so this does not work
+         on its own;
+     (ii) the Moon gained FeO after formation - evaporative loss of SiO2 would
+         raise FeO in the residue, but it would LOWER SiO2, and the lunar mantle
+         is Si-RICH.  So this fails in the wrong direction;
+     (iii) the FeO estimates are wrong, in which case the core-density test in
+         section 6 decides it.
+   The claim that survives all of this is weaker and should be stated as such:
+   the Moon is made of material from the TERRESTRIAL SILICATE RESERVOIR, but
+   not demonstrably from its upper mantle, and its major-element composition
+   differs from every Earth layer by amounts that no error bar currently covers.
+
+STATUS.  FeO estimates pulled and compared.  No overlap.  The verdict is
+one-sided in the sense that matters: the Moon is FeO-rich relative to Earth's
+mantle on every central estimate, by 17-58 %, and the lowest published limit
+misses Earth's 1-sigma bound by 0.1 wt %.  The escape hatch is the lunar core
+density (Sossi et al. 2024), and it is a measurement, not a model.
+
+SOURCES.  Palme & O'Neill 2014 (BSE 8.1 wt %, Mg# 89); Murakami et al. 2024
+(peridotites 8.1 +- 0.1); Jones & Delano 1989; Warren 1993; Longhi 2005;
+Elkins-Tanton et al. 2011; Kuskov & Kronrod (E/M models, 11-13 wt %, Mg# 79-81);
+Kronrod et al. (12-13 wt %, Mg# 80-81.5); Schwinger & Breuer 2021,
+arXiv:2104.06847 (9.4-10.9, lowermost 8.3, uppermost 11.9); Sossi, Nakajima &
+Khan 2024, arXiv:2408.16840 (core radius 300 +- 20 km; core density
+7800 +- 100 vs 6100 +- 800 kg/m3).

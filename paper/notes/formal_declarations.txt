@@ -1,0 +1,159 @@
+Theorem and lemma names in the Lean supplement (cloned at HEAD 9c78329)
+Names are self-describing and give the formal layer's method list.
+
+MixedIntake/AK_original.lean  (7)
+    granularity
+    granularity_sharp
+    five_thirds_attained
+    below_floor_excluded
+    density_adds
+    product_never_helps
+    density_of_power
+
+OperatorFirst/EarthMoon.lean  (13)
+    cycle_triangle_free
+    joins_triangle_free
+    join_edge_count
+    host_edge_count
+    two_layer_capacity
+    c7_no_capacity_cover
+    inflated_capacity_impossible
+    whole_graph_euler_passes
+    nine_classes_too_small
+    color_range
+    proper_ten_coloring
+    join_set_card
+    c7_no_two_euler_layers
+
+OperatorFirst/KakeyaAtlasFamily.lean  (18)
+    witness_is_generator_combination
+    label_admissible_iff
+    first_step_parameters
+    q_one_step_with_known_zero
+    q_one_reachable_subset
+    q_one_not_complete
+    reachable_nonempty_has_first
+    complete_only_at_two
+    q_two_first
+    q_two_second
+    q_two_third
+    q_two_fourth
+    q_two_complete
+    completion_iff_q_two
+    generic_family_cannot_start
+    q_one_first
+    fixed_family_score
+    fixed_family_misses_target
+
+OperatorFirst/KakeyaAtlasProjector.lean  (16)
+    dot_expansion
+    mode_norm_sq
+    target_is_dot
+    dot_mode_project
+    project_idempotent
+    project_symmetric
+    project_mode
+    mode_is_kernel
+    kernel_is_mode_line
+    projected_vector_is_kernel
+    projector_fixes_kernel
+    target_mode_nonzero
+    projector_target_value
+    projector_target_positive
+    exact_first_witness
+    kernel_line_iff
+
+OperatorFirst/KakeyaAuditControls.lean  (3)
+    rational_unit_without_integer_unit
+    same_range_different_kernels
+    different_forcing_with_equal_range
+
+OperatorFirst/KakeyaCut.lean  (9)
+    site_restriction
+    edge_restriction
+    internal_edge_cancels
+    exterior_edge_cancels
+    entering_edge_survives
+    restriction_of_integer_combination
+    first_vertex_restriction
+    forbidden_admissible_determinant
+    forbidden_not_rank_one
+
+OperatorFirst/KakeyaCutAssumptionControl.lean  (5)
+    forbidden_label_not_admissible
+    forbidden_singleton_can_force
+    forbidden_singleton_completes
+    forbidden_singleton_determinants_zero
+    forbidden_singleton_has_no_independent_labels
+
+OperatorFirst/KakeyaCutCompletion.lean  (12)
+    restriction_combination
+    first_forcing_restriction
+    first_forcing_escapes_line
+    line_cut_remains_unknown
+    completion_escapes_every_admissible_line
+    completion_has_independent_cut_rows
+    restriction_site
+    restriction_generator
+    admissible_zsmul
+    restriction_generator_admissible
+    determinant_zsmul
+    completion_has_independent_surviving_labels
+
+OperatorFirst/KakeyaDenominators.lean  (8)
+    finite_common_denominator
+    common_denominator
+    cast_integerRowCombination
+    clear_row_denominators
+    rational_integer_witness_iff
+    forcing_nonzero_multiple_iff
+    pair_row_sum_eq
+    stepQ_iff_stepZ
+
+OperatorFirst/KakeyaExtension.lean  (5)
+    powN_positive
+    power_density_exact
+    product_score_exclusion
+    positive_density_eventually_exceeds
+    zero_density_does_not_grow
+
+OperatorFirst/KakeyaForcingBridge.lean  (5)
+    combination_eq_coordinate_sums
+    extendCoefficients_apply
+    extended_combination_eq_coordinate_sums
+    canForce_iff_stepZ
+    canForce_iff_stepQ
+
+OperatorFirst/KakeyaForcingLinear.lean  (10)
+    forcing_iff_kernel_not_le
+    dual_certificate
+    presentation_invariant
+    nonzero_target_rescaling
+    shifted_operator_on_kernel
+    inverse_on_kernel
+    projector_detects_forcing
+    normalized_label_sum
+    normalized_difference
+    normalized_difference_nonzero
+
+OperatorFirst/KakeyaSeedingControl.lean  (11)
+    first_witness
+    first_step
+    second_step
+    third_step
+    fourth_step
+    distinct_initial_sites
+    first_vertex_has_no_generator
+    complete_forcing_sequence
+    seeding_claim_counterexample
+    labels_admissible
+    missing_distributed_pattern_counts
+
+OperatorFirst/RestrictionBridge.lean  (5)
+    internal_flux_zero
+    restriction_is_boundary_flux
+    restricted_cover_card
+    two_layer_restriction_bound
+    two_layer_restriction_obstruction
+
+total theorem/lemma declarations: 127

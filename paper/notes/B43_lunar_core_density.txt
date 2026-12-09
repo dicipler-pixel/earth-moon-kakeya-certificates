@@ -1,0 +1,120 @@
+B43  THE LUNAR CORE DENSITY TEST: Fe-Ni AT 7800 DOES NOT FIT AS A WHOLE-CORE
+     AVERAGE.  IT FITS THE INNER CORE.  SO THE TEST DOES NOT RESCUE THE
+     EARTH-LIKE Mg# BRANCH, AND IS NOT YET DECISIVE.
+25 November 2026.  Follows B42, whose section 6 proposed this test.
+
+1. THE TWO OBSERVATIONAL CONSTRAINTS, as published.
+   (a) MOMENT OF INERTIA.  Is/MR^2 = 0.393112 +- 0.000012 (Williams et al.
+       2014, JGR Planets, "Lunar interior properties from the GRAIL mission").
+       The LLR/spacecraft combination quoted elsewhere is C/MR^2 = 0.3932 +-
+       0.0002 and I/MR^2 = 0.3931 +- 0.0002 (Konopliv scaling; rescaled to
+       R = 1737.1 km these become 0.3936 and 0.3935 +- 0.0002).
+       The important thing: the Moon's moment is only 1.7 % below that of a
+       uniform sphere.  There is almost no central concentration to explain.
+       Mean density 3,344 kg/m3; R = 1,737.15 km; M = 7.342e22 kg.
+   (b) CORE RADIUS, two independent routes that disagree.
+       SEISMIC (Weber, Lin, Garnero, Williams & Lognonne 2011, Science 331,
+         309): outer-core top 330 +- 20 km, solid inner core 240 +- 10 km,
+         partial-melt layer above the CMB out to 480 +- 15 km.
+       GEOMETRIC (Viswanathan, Rambaux, Fienga, Laskar & Gastineau 2019,
+         GRL 46, 7295): the LLR-fitted CMB oblateness fc = (2.2 +- 0.6)e-4
+         matches the hydrostatic value only for R_CMB = 381 +- 12 km, and the
+         overlapping solution gives a core DENSITY of 5,560-6,070 kg/m3.
+       So the two routes differ by 51 km, which matters, as section 3 shows.
+
+2. MY OWN INVERSION OF THE MOI ALONE (two-layer, uniform mantle).
+   Solving rho_c f^3 + rho_m (1-f^3) = rho_bar with
+   rho_c f^5 + rho_m (1-f^5) = (5/2)(I/MR^2) rho_bar:
+       r_core (km)   vol %   rho_core demanded (kg/m3)   rho_mantle (kg/m3)
+           240       0.26              25,543                   3,285
+           300       0.52              14,807                   3,284
+           330       0.69              11,997                   3,284
+           381       1.06               9,016                   3,283
+           414       1.35               7,792                   3,283
+           450       1.74               6,832                   3,282
+           480       2.11               6,236                   3,281
+   Reversed: a whole-core density of 7,800 demands r_core = 414 km; 5,560
+   demands 526 km; 6,070 demands 490 km.
+   READ THIS CAREFULLY.  Even at 414 km, a UNIFORM mantle is enough only if the
+   core is pure Fe-Ni.  At the seismically preferred 330 km the MoI demands
+   11,997 kg/m3, which no metal achieves.  So the MoI cannot be satisfied by a
+   small metal core plus a uniform mantle AT ALL: the lunar mantle must be
+   denser with depth.  That is the ilmenite-bearing cumulate layer and the CMB
+   low-velocity zone, and it is exactly why Schwinger & Breuer (2021) need only
+   20-60 % of the IBC to have sunk.
+
+3. WHAT THE MoI LEAVES UNEXPLAINED, for each proposed core.
+       r_core  rho_core   rho_mantle   resulting I/MR^2   excess over 0.393112
+        240     7,800       3,332          0.39862          +0.00551 (1.38 %)
+        300     6,100       3,329          0.39834          +0.00523 (1.31 %)
+        300     7,800       3,321          0.39732          +0.00421 (1.05 %)
+        330     5,000       3,332          0.39868          +0.00557 (1.39 %)
+        381     5,560       3,320          0.39731          +0.00420 (1.05 %)
+        381     6,070       3,315          0.39669          +0.00358 (0.89 %)
+        400     7,800       3,289          0.39376          +0.00065 (0.16 %)
+   Every physically plausible metal core leaves the Moon 0.9-1.4 % too uniform,
+   i.e. the measured moment is LOWER than any of them predicts, so something
+   else must be concentrated at the centre.  Only a ~400 km Fe-Ni core nearly
+   closes it on its own.
+
+4. WHAT THE CORE DENSITY ACTUALLY IS, from the literature.
+   whole-core estimates:  5,000-7,000 kg/m3  (range quoted by the experimental
+       review, Front. Earth Sci. 2022); Weber et al. (2011) outer core ~5,000
+       with <= 6 wt % S; very preliminary reference Moon model ~5,200
+       throughout; Viswanathan et al. (2019) 5,560-6,070 at r = 381 +- 12 km;
+       Garcia et al. (2019) outer core 6,500-7,000 and INNER core 7,600-7,800.
+   So:  7800 IS a lunar core density - but for the SOLID INNER CORE, in the
+        Garcia et al. model, sitting under a 6,500-7,000 outer core.
+        7800 is NOT supported as the average over the whole core.
+   Note also: if carbon rather than sulfur were the dominant light element the
+   average could not be much below 7,000; with sulfur it can be 5,000-6,000.
+
+5. VERDICT ON THE TEST.
+   Fe-Ni at 7800 as a WHOLE-CORE average: DOES NOT FIT.
+     - it needs r_core ~ 414 km with a uniform mantle, against 330 +- 20 km
+       (seismic) and 381 +- 12 km (LLR oblateness);
+     - the observed whole-core range is 5,000-7,000, with the sharpest joint
+       constraint at 5,560-6,070;
+     - no inversion in the literature returns 7,800 for the whole core.
+   Fe-Ni at 7,600-7,800 as an INNER CORE: FITS (Garcia et al. 2019).
+   Sossi, Nakajima & Khan (2024) reach 7,800 +- 100 for an Earth-like Mg# with
+   a core of 300 +- 20 km.  Three problems with using that to close the FeO
+   question: (i) 300 km is 81 km below the seismic estimate and 81 km below the
+   LLR one; (ii) at 300 km the MoI demands ~14,800 for a uniform mantle, so
+   their solution leans heavily on mantle stratification; (iii) their own
+   FeO-rich branch gives 6,100 +- 800, which is squarely inside the observed
+   5,000-7,000 range while 7,800 is at its edge.
+   So the test currently points the OTHER WAY: the best-constrained core
+   densities are light, and a light core pairs naturally with a denser (more
+   FeO-rich) mantle, which is the branch B42 hoped to escape.
+
+6. WHY IT IS STILL NOT DECISIVE, stated so it is not over-read.
+   One equation (the MoI) plus three unknowns (r_core, rho_core, mantle
+   stratification).  The papers differ in which they fix.  Until the lunar core
+   radius is settled between 330 and 381 km - and that needs either better
+   seismic detection of core-reflected phases or a longer LLR baseline for the
+   fluid-core moment - the pair (r_core, rho_core) cannot be pinned, and the
+   FeO inference that rides on it cannot be either.
+
+WHAT WOULD SETTLE IT.  One of: (i) a seismic detection of a phase reflected off
+the inner-core boundary, fixing both radii; (ii) improved LLR determination of
+the fluid-core moment, which separates the core's moment from the mantle's;
+(iii) an independent light-element determination for the core (S from
+metal-silicate partitioning plus volatile budgeting), which fixes the density
+from the composition side.  None is a sample-return problem; all three are
+measurement-limited.
+
+STATUS.  Test run.  Fe-Ni at 7800 fits the inner core, not the whole core.  The
+escape route in B42 section 6 is therefore weaker than its abstract suggests,
+but not closed, because the core radius is not settled.
+
+SOURCES.  Williams et al. 2014, JGR Planets 119, doi 10.1002/2013JE004559
+(Is/MR^2 = 0.393112 +- 0.000012).  Weber et al. 2011, Science 331, 309-312
+(330 +- 20 / 240 +- 10 / 480 +- 15 km; outer core ~5,000 kg/m3, <=6 wt % S).
+Viswanathan et al. 2019, GRL 46, 7295-7303, doi 10.1029/2019GL082677
+(R_CMB = 381 +- 12 km; rho_core 5,560-6,070 kg/m3; fc = (2.2 +- 0.6)e-4).
+Garcia et al. 2019, "Lunar Seismology: An Update on Interior Structure Models"
+(outer core 6,500-7,000; inner core 7,600-7,800 kg/m3).  Sossi, Nakajima & Khan
+2024, arXiv:2408.16840 (core 300 +- 20 km; 7,800 +- 100 for Mg# 0.89 vs
+6,100 +- 800 for Mg# 0.80-0.84).  Schwinger & Breuer 2021, arXiv:2104.06847
+(IBC sinking 20-60 %).

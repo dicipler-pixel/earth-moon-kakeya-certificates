@@ -1,0 +1,84 @@
+Top salvageable methods, ranked
+===============================
+Prepared 2026-11-23 while swarm smwtdjt8u runs. My ranking; the swarm is
+instructed to test it and to add what I miss. Every citation below was opened and
+checked before it was written down.
+
+1. THE CENSUS-BINDING GATE  (highest: it is one edit from publishable)
+   Citation: J. Beasley, "The Price of a Direction", 10.5281/zenodo.21918464,
+   section 3 (Gates 1-2, the two census gates) and section 7, Open Problem 1.
+   The drop-in: census_closure_v5.tex + KAKEYA-CENSUS-03.py + gate6_out.json,
+   shipped as "Kakeya census.zip", dated 2026-08-17; the tex header says it is a
+   drop-in for v5 that was never inserted.
+   What it bought: a design in which two candidate caps cross, so a threshold
+   sweep decides which one binds: capacity equals the census at 3/3 thresholds in
+   cell 4 and 4/6 in cell 6, and the capacity moves with the threshold where an
+   aperture count would be flat. Reran here: 0.17 s, output byte-identical.
+   Why it is not in a paper: it was packaged, not integrated.
+   First action: insert the drop-in with the proposition restricted to the coarse
+   window (cell 6 has two exceptions, N = 10, 12), then run the longer ladder its
+   own replacement text for Open Problem 1 asks for, so equality becomes a slope.
+
+2. THE RECORD THAT SURVIVES THE METRIC
+   Citation: "The Three-Body Problem, Operator-First", 10.5281/zenodo.22080702,
+   section 7 and Theorem 10.
+   What it bought: along one period of the figure-eight, a contour count holding
+   at 2 to 5.1e-15 and a shifted trace-log matching to 2.2e-15 across six
+   syzygies, together with the diagnosis that the unshifted ledger fails because
+   its branch point is enclosed by the contour. A survivor invariant plus the
+   stated reason the naive one dies.
+   Why it is not developed: it is a measurement on one orbit, never generalised
+   and never given a second survivor to compare against.
+   First action: add the survivor I measured today - sin(psi) = 0.546 identical at
+   all six crossings, fitted exponent 0.004 against the distance to the locus -
+   from the rebuilt orbit (closure 5e-8). One figure, one table, no new theory.
+
+3. THE PROBE-DETERMINANT NUMERATOR RESIDUE
+   Citation: "Certified Obstructions and Exact Forcing", 10.5281/zenodo.22812168,
+   section 7 ("A probe-sensitive determinant criterion for exact forcing"), the
+   theorem labelled thm:proberesidue.
+   What it bought: exact target forceability read off a specified coefficient of a
+   probe-inserted determinant, target-sensitive rather than rank-sensitive, with
+   an explicit positive-Gram reading.
+   Why it is not used: the Lean layer proves the denominator bridge and the cut
+   obstruction instead, and the Paper 2 outline does not contain it at all.
+   First action: run the residue test against the 6,112 stored representative
+   duals and check it agrees with the dual test on every target; if it does, it
+   becomes the bridge in Paper 2 section 3 rather than a curiosity in an appendix.
+
+4. FALSE CONTROLS AS FIRST-CLASS THEOREMS
+   Citation: Lean supplement (github dicipler-pixel/arithmetic-kakeya-finite-
+   bridges) OperatorFirst/KakeyaAuditControls.lean, declarations
+   rational_unit_without_integer_unit, same_range_different_kernels,
+   different_forcing_with_equal_range; and FalseControls/*.lean. Python analogue:
+   repro/check_parametric_certificate.py, the corruptions_rejected list.
+   What it bought: proof that the checkers have teeth - a theorem that must fail
+   is shipped and does fail.
+   Why it is underused: the idea is applied per layer and never across layers; no
+   control tests a transferred label rather than a stored one.
+   First action: add the missing Python control that corrupts a transferred label
+   (the transport argument), so the control covers the step that carries the
+   theorem and not only the stored data.
+
+5. THE TWO-SPECIES SEPARATION
+   Citation: 10.5281/zenodo.22080702, section 4 (the equilateral degeneracy is not
+   diabolical) with Proposition 3 (rank drop at syzygy, gap maximal there).
+   What it bought: the separation of two loci that earlier drafts treated as one,
+   by an invariant - rank falls at syzygy while the gap widens, the gap closes at
+   the equilateral while the operator stays invertible.
+   Why it is not reused: it is stated for one problem and not turned into a habit.
+   First action: in Paper 1, label every exclusion by obstruction type - density,
+   minor, colouring - the way section 5 already contrasts density with a K9 minor.
+   A three-row table that makes the paper's logic auditable at a glance.
+
+6. THE CARD-PER-CLAIM ATLAS
+   Citation: "The Operator-First Relational Atlas", 10.5281/zenodo.21978567; and
+   the card set "Continuous edition v4, card set v7 (B1-B207)",
+   10.5281/zenodo.23590925.
+   What it bought: 207 claims kept straight with status labels and a
+   classification map, the one device that survived four inventories without being
+   mistaken for a proof.
+   Why it is not used: superseded by papers, and the cards are not a publication.
+   First action: use the format for this list - one card per method with citation,
+   fate and verdict - so the salvage catalogue is itself a card set and can be
+   extended by the swarm without rewriting prose.

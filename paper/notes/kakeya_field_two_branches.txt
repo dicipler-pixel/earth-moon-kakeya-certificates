@@ -1,0 +1,74 @@
+Two branches of the transport-field note, held side by side
+===========================================================
+Prepared 2026-11-23. The August deposit replaced the operator the field note is
+built on, so the note has two possible repairs. Rather than choose one, both are
+computed here, and a third appears only because they are compared.
+
+Setting. Shape sphere S^2, w = (sin v cos p, sin v sin p, cos v), orthonormal
+frame {e_v, e_p}, round metric. August operator M = dPhi^T dPhi has the exact
+spectrum {cos^2 v, 1} in this frame. June operator A(w) = J^T P_H T(w) J with
+T(w) = diag(w_1^2, w_2^2, w_3^2).
+
+BRANCH A - field on A(w) (June operator)
+  N, P, C and kappa are all non-trivial functions of both angles. The cost is the
+  one the August deposit already paid off: A is axis-dependent, its determinant on
+  the sphere vanishes on two great circles with no invariant meaning, and the
+  refraction law the note cites was dropped in August. It would be a paper about a
+  coordinate-dependent construction, and it would re-assert a withdrawn result.
+
+BRANCH B - field on M (August operator), dominant direction
+  Spectrum is exact, so the dominant eigenvector is e_p for every v in (0, pi):
+  numerically max |N - (+-e_p)| = 8.0e-11 over 2000 samples.
+  P = e_p e_p^T, independent of v: the projector field knows only the azimuth.
+  C(Delta) = cos^2(Delta p) exactly, independent of latitude; checked against the
+  closed form at dphi = 0.3, 1.0, 2.0 to six decimals. The field is blind to the
+  syzygy equator, which is where every three-body result lives.
+  kappa = |dp/ds| along a path, the azimuth rate, not an operator quantity;
+  measured mean 2.499984 against 2.5.
+  Verdict: true and empty. The dominant-direction construction degenerates on the
+  corrected operator.
+
+CORRECTIONS (found by referee m5, 2026-11-23, and verified here)
+  (i) The projector was wrongly said to degenerate. e_v e_v^T is smooth across the
+      equator: the singular value cos v vanishes there while the gap 1 - cos^2 v is
+      maximal, so the line continues (August, Proposition 3). What fails is the
+      singular value, not the projector.
+  (ii) The kappa formula below was described as the round-metric speed. The
+      coefficient cos^2 belongs to the derivative of the FIELD, |d_p e_v| = |cos v|;
+      the sphere's own metric coefficient is sin^2 v. Both numbers are recorded so
+      the two quantities cannot be confused again.
+
+BRANCH C - the soft direction (visible only from the comparison)
+  On M the direction that carries structure is the subdominant one, e_v, whose
+  singular value cos v vanishes on the equator. That is the fold the August paper
+  measures, and the direction a capacity bound limits.
+  P = e_v e_v^T, smooth across the equator; its singular value cos v vanishes
+  there while the gap is maximal, so the line continues.
+  C(Delta) = |cos v1 cos v2 cos dp + sin v1 sin v2|^2, matched to six decimals.
+  kappa: with N = e_v one has |d_v e_v| = 1 and |d_p e_v| = |cos v|, so the
+  parameter-derivative norm is ||dN/dt|| = sqrt(dv^2 + cos^2 v dp^2), measured
+  1.828123 against 1.828151. Differentiating with respect to ARC LENGTH instead
+  gives the ratio sqrt((dv^2 + cos^2 v dp^2)/(dv^2 + sin^2 v dp^2)); the
+  round-metric speed itself is sqrt(dv^2 + sin^2 v dp^2) = 2.329204. Three
+  quantities, and the note previously ran two of them together.
+  Verdict: non-trivial and consistent with the corrected operator.
+  Costs: it is no longer a "dominant transport direction", so the note's chain
+  N -> P -> C -> kappa -> refraction has to be re-derived. The gap restriction runs
+  the other way from what this note first said: the soft eigenvalue gap is
+  sin^2 v, MAXIMAL at the equator, so Davis-Kahan applies there and the soft line
+  is smooth; the gap closes at the poles, where M = identity and no soft direction
+  is distinguished at all. The equator carries the vanishing singular value, the
+  poles carry the undefined line, and mixing the two up is exactly the error the
+  August paper separates.
+
+What the comparison shows
+  The two offered repairs are not symmetric. B is cheap and empty; A is rich and
+  unsound. C is the only branch that is both non-trivial and consistent with the
+  corrected operator, and it was invisible until both were computed.
+
+Deliberately left open
+  - whether C becomes its own note or a section of the sequel to the August paper;
+  - whether the refraction law survives in C (it would need a fresh derivation for
+    a subdominant field; June's derivation used the dominant one);
+  - the QHE realisation: under C the measured vector is the soft direction, so the
+    reading of 14.22 degrees and DC = 8 changes.

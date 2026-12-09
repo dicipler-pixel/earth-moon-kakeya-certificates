@@ -1,0 +1,96 @@
+THE LUNAR ANOMALY SET, SORTED, AND WHAT PATTERN IT ACTUALLY SHOWS
+25 November 2026.  A stocktake, not a new result.  Each row is an established or
+debated observation; the last column says what it constrains.
+
+WHY SORT THIS WAY.  The usual argument lists "weird Moon facts" and then asks
+which origin story explains most of them.  That is the wrong sort, because the
+facts are not independent and they do not all constrain the same thing.  Sorting
+by HOW MUCH OF THE MOON IS INVOLVED separates facts about the whole body (which
+constrain what the Moon is made of) from facts about one hemisphere (which
+constrain what happened AFTER it formed) from facts frozen into its shape and
+magnetism (which constrain where it was and how fast it spun).
+
+A. WHOLE-BODY FACTS  -- constrain COMPOSITION
+ A1  Mass 1.23 % of Earth, radius 27.3 %; mass ratio 81.34:1, the largest of any
+     planet-satellite pair except Pluto-Charon.                    [established]
+ A2  Core radius < ~450 km, 1-3 % of mass, against Earth's 32 %.
+     The Moon is a silicate body.                                  [established]
+ A3  Density 3.34 against Earth's 5.51 g/cm3.                      [established]
+ A4  O, Ti, Si, Cr and W isotopic ratios indistinguishable from Earth's mantle
+     at current precision -- closer than any other solar-system body.
+                                                                   [established]
+ A5  Depleted in K, Na, Zn, Pb by 10-100x AND enriched in the heavy isotopes of
+     K and Zn: Rayleigh distillation, i.e. vapour lost to space.
+                                                       [established, decisive]
+ A6  Wholly molten after assembly: anorthositic flotation crust 30-50 km thick,
+     ferroan anorthosites 4.35-4.45 Ga.                            [established]
+ A7  Orbit nearly circular (e = 0.055) and close to the ecliptic (5.1 deg).
+
+B. HEMISPHERIC FACTS  -- constrain WHAT HAPPENED AFTER FORMATION
+ B1  Nearside crust ~30 km with the maria and the Procellarum KREEP Terrane;
+     farside crust ~50 km, highlands, almost no maria.             [established]
+ B2  KREEP (K, REE, P, Th, U) concentrated on the nearside, Th to 10-15 ppm.
+                                                                   [established]
+ B3  South Pole-Aitken basin, 2,500 km across, 8 km deep.          [established]
+ B4  Chang'e-6 (2025) farside samples: MANTLE cumulates are compositionally
+     similar on both sides, while the CRUST differs (more magnesian farside).
+     So the asymmetry is crustal and late, not accretional.         [2025, new]
+
+C. FROZEN-IN FACTS  -- constrain WHERE IT WAS AND HOW FAST IT SPUN
+ C1  Fossil bulge: the degree-2 shape and gravity exceed the present equilibrium
+     tide, so it froze in a closer, faster state.  The published inversions put
+     that state at a = 15-32 Earth radii (Keane & Matsuyama 2014; Garrick-Bethell
+     et al. 2014), i.e. much closer than today's 60 R_E but NOT near contact --
+     so this fact does not support formation at a few Earth radii.
+                                                                   [established]
+     See moon_anomaly_catalogue.txt, D9-D11, which supersedes this line.
+ C2  Palaeomagnetic records imply a core dynamo of order tens of microtesla,
+     possibly from ~4.25 Ga for hundreds of Myr -- hard for a 400-km core.
+                                                                  [debated]
+ C3  Small obliquity (1.54 deg), in Cassini state 2.               [established]
+ C4  Recession 3.82 cm/yr, from laser ranging.                     [established]
+ C5  Trace water in apatite and volcanic glass, and polar ice, in a body whose
+     bulk is 10-100x depleted in volatiles.                        [established]
+
+THE PATTERN, STATED PLAINLY.
+ 1. EVERY whole-body fact is a consequence of two statements: the Moon is made
+    of DIFFERENTIATED TERRESTRIAL SILICATE, and it was VAPORISED.  Metal-poor
+    (A2) follows from the iron having already sunk; Earth-identical isotopes
+    (A4) follow from it being Earth material; volatile loss with heavy-isotope
+    enrichment (A5) follows from vapour escaping; a global magma ocean (A6)
+    follows from the energy.  There is no whole-body fact that requires an
+    EXTRATERRESTRIAL source, and none that requires a gentle origin.
+ 2. The hemispheric facts do NOT support the splitting-an-impactor picture that
+    is usually invoked for them.  B4 is the important one: the mantle is
+    symmetric and the crust is not, so the asymmetry arose during or after
+    magma-ocean solidification -- most naturally from tidal heating after the
+    Moon locked to the Earth, at a much smaller distance.  That makes B1-B3
+    ORIGIN-NEUTRAL: they constrain the Moon's early tidal history, not how it
+    was made.
+ 3. The frozen-in facts (C1-C4) say the Moon was once much closer and spinning
+    faster, and had a stronger field than a 400-km core should manage.  Also
+    origin-neutral: every model puts the Moon close at birth.  C2 is the one
+    genuinely unexplained fact in the whole table.
+
+WHAT THE PATTERN DOES NOT DO.  It does not discriminate fission from impact.
+Both predict A1-A7.  The discrimination is not in the lunar record at all; it
+is in the ENERGY AND ANGULAR MOMENTUM BUDGET of the event, which is where the
+Edwards mechanism fails (see moon_fission_energy_check.txt).
+
+THE ONE FACT THAT BITES THE "TOP OF THE EARTH" READING.  A3 plus the bulk FeO
+estimate: the Moon is ~13 wt% FeO against ~8 wt% for Earth's bulk silicate
+mantle.  The top of the Earth is FeO-POORER than its mantle, because the crust
+is depleted in iron.  So a Moon made from the top 45 km should be iron-poorer
+than the mantle, and it is not -- it is iron-richer.  Either the Moon came from
+deeper than the top 45 km, or the bulk-Moon FeO is overestimated (it is
+model-dependent, and high-Ti mare basalts bias it upward), or the shell was
+mixed with something more ferroan.  This is the sharpest quantitative objection
+to "the Moon is the slag on top", and it is checkable: a better bulk-Moon FeO,
+from returned farside and polar samples, decides it.
+
+THE TWO FACTS WORTH CHASING.
+ (i) C2, the dynamo.  A long-lived field from a small core is the least
+     explained thing in the table, and it is a direct probe of the Moon's
+     thermal history.
+ (ii) Bulk FeO, above.  It is the one measurement that would tell us whether the
+     Moon is Earth's surface or Earth's interior.

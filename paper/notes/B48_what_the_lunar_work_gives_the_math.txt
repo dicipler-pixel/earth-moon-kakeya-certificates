@@ -1,0 +1,115 @@
+B48  WHAT THE LUNAR WORK DOES AND DOES NOT GIVE THE EARTH-MOON / KAKEYA WORK
+25 November 2026.  An honest accounting, written because the question deserves a
+negative answer before it gets a positive one.
+
+1. THE THING THAT DOES NOT TRANSFER, SAID FIRST.
+   The Earth-Moon problem in graph theory is a biplanar colouring question: each
+   country has a territory on Earth and a colony on the Moon, both maps planar,
+   what is the largest chromatic number needed.  It is named for the MAP ANALOGY.
+   It is not about the Moon.  Nothing in B41-B47 bears on it, and nothing in it
+   bears on arithmetic Kakeya.  There is no theorem here that moves a bound.
+   Anyone who presents the lunar-origin work as supporting either paper's
+   mathematics is overreaching, and a referee in either field would see it
+   immediately.
+
+2. THE ONE REAL STRUCTURAL RHYME, AND ITS LIMIT.
+   The author's own Lean theorem (arithmetic-kakeya-finite-bridges,
+   KakeyaCutCompletion.completion_has_independent_cut_rows) says: if a
+   configuration completes, then every nonempty cut keeps two surviving labels
+   with NONZERO DETERMINANT.  A cut that carries only one direction leaves a
+   rank deficiency that no forcing order can repair.
+   The seismic site argument in B46/B47 has exactly this shape: if a network is
+   to locate a hypocentre, its stations' BEARINGS must span two dimensions, and
+   the quantity that measures the failure is the largest azimuthal gap.  A
+   second station within 4 deg of the first (the pole, relative to FSS) is a cut
+   carrying one direction; a station 76 deg away is the second direction.
+   Both are spanning conditions across a partition, and both are quantified by a
+   2x2 determinant in one case and by an angular gap in the other.
+   THE LIMIT: this is a rhyme, not an instance.  The seismic design matrix is
+   not the Kakeya row system, and no theorem of one is a corollary of the other.
+   It is worth a paragraph in a methods section.  It is not worth a lemma.
+
+3. THE TRANSFERS THAT ARE REAL, ranked by how much they change behaviour.
+   (a) RIGHT CONCLUSION, BROKEN DERIVATION.  This happened twice in one week.
+       In the swarm round, ten independent members reached a TRUE statement (the
+       ladder does not complete) through an INVALID step: they compared only the
+       s-coefficients of a relation living in 2b coordinates.  In the Edwards
+       paper, a TRUE observation (the Moon is made of Earth's silicate) is
+       carried by an INVALID mechanism (a radial blast cannot supply the
+       tangential angular momentum, B41).  Same failure: the endpoints are right
+       and the bridge is missing.  The operational lesson transfers directly:
+       AUDIT THE BRIDGE, NOT THE ENDPOINTS, and do not let agreement on the
+       conclusion stand in for a check of the step.
+   (b) STATE THE ADMISSIBLE CLASS BEFORE THE THEOREM.  Almost every correction
+       in this record has been a scope correction:
+         - Farnamfar's theorems are stronger than ours INSIDE three labels
+           ({(1,0),(0,1),(1,1)}) and silent outside them; the ladder result is
+           the general-label statement.  Getting the class wrong made the record
+           call the ladder "not novel" and then, worse, "dead".
+         - Edwards' mechanism is one of a family; the family that survives is
+           the impact-triggered one, not the explosion-triggered one.
+       Both times, the class was the content, and the class was not written down
+       first.  For the papers: every theorem about labels, towers or scores
+       should open with the admissibility condition in the same sentence.
+   (c) A SHARP INVARIANT BEATS A SEARCH.  The ladder programme was heading for
+       enumeration (a 16-member swarm, 3,276 placements, 96 residual cases).
+       It ended with one line: r >= b+1, so every ladder scores >= 7/4 > 67/40.
+       The lunar work ends the same way: a factor-21 angular-momentum deficit
+       kills the mechanism without any simulation, and a factor-of-two FeO
+       mismatch kills the provenance claim without any modelling.
+       The transferable habit: before computing, ask which single inequality
+       would settle the whole class, and look for it first.
+   (d) MEASURED VERSUS MODELLED.  Earth's mantle FeO is 8.1 +- 0.1 wt % from
+       peridotites - measured.  The Moon's is 8.3-17 wt % across a factor of two,
+       because every estimate is a model (fractionation degree, IBC sinking, core
+       radius, selenotherm).  The record already has the identical trap in its
+       own numbers: 43,287 was a branch-visit count, not a configuration count;
+       the disjoint value is 29,598.  Two numbers, same authority claimed, one
+       measured and one produced by a procedure.  Rule: a number that came out
+       of a model gets a model's error bar, or it does not get quoted.
+   (e) THE DETECTOR'S CALIBRATION IS PART OF THE RESULT.  Apollo cannot decide
+       the core radius not because there is too little data but because two
+       teams disagree on whether the stacked peaks are phases or scattered
+       noise.  The same structure appears in the Kakeya computations: a modular
+       rank test is sound in ONE direction only, so a "no completion" it reports
+       must be replayed exactly before it means anything.  Both are cases where
+       the answer is only as good as the instrument's calibration, and the
+       calibration is not usually reported.
+
+4. THE STRATEGIC BENEFIT, IF IT IS STATED HONESTLY.
+   The author's programme is "certified obstructions and exact forcing".  A
+   second field in which the same discipline produces a sharp exclusion is
+   genuine evidence that the discipline is a METHOD rather than a collection of
+   results.  The lunar case is a better advertisement than another graph,
+   because it is a different science.
+   BUT: it is an ILLUSTRATION, not a certificate.  The lunar exclusion has a
+   factor-21 margin and a factor-of-three uncertainty in the location errors; it
+   has no formal certificate, no exact replay, no kernel check.  Calling it
+   "certified" would be exactly the overreach this record keeps having to
+   correct - the same error as calling a branch-visit count a configuration
+   count.  If it appears anywhere, it appears as "an application of the same
+   habit of mind", in a methods or outlook section, not as a result.
+
+5. A CAUTION ABOUT NAMES.
+   "Earth-Moon" now names two unrelated objects in this corpus: a biplanar
+   colouring problem and the physical Earth-Moon system.  This is the same trap
+   as "the weight between", which named two different objects across October and
+   November and had to be disambiguated by hand.  If both appear anywhere near
+   each other, one line must say which is which, in the first sentence, every
+   time.  A reader who knows the graph problem will otherwise assume the
+   astronomy is a metaphor, and a reader who knows the astronomy will assume the
+   graph is.
+
+6. WHAT I WOULD ACTUALLY WRITE.
+   Not a paper, and not a section in either manuscript.  A one-page methods note,
+   or a paragraph in the outlook of whichever paper next discusses method,
+   saying: the same pattern - admissibility class, one sharp invariant, an exact
+   exclusion, then a named measurement that would overturn it - was applied
+   outside mathematics, to the lunar core; it produced a factor-21 exclusion and
+   a specific observational proposal.  That is a true, modest, checkable claim,
+   and it is the most this material can honestly support.
+
+VERDICT.  The lunar work gives the mathematics: one structural rhyme (cut
+spanning), four transferable habits, and a caution about naming.  It gives the
+programme: a second field, as illustration only.  It gives the papers: nothing
+that belongs in a theorem.

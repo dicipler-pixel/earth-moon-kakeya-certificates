@@ -202,7 +202,9 @@ from $T_R$", and that the accepted derivation respects:
 2. **(★) has sharp falsifiable consequences, and they were re-tested here from an independent
    finite-section implementation** (`ladder_check.py`, written from the Fourier coefficients of $P$
    rather than from the paper's script). For $w=1$, blocks of 100 and 200 cells, and $\nu$ taken as
-   the biorthogonal Rayleigh quotient $r^*C_Rr$ on the cut-localised eigenvectors of $T_R$:
+   the quotient $r^*C_Rr$ on the cut-localised eigenvectors of $T_R$ — not the biorthogonal
+   quotient,which for a complex-symmetric block pairs with $r^{\mathsf T}$, so the value is used
+   only because the right-eigenpair residual $\|C_Rr-\nu r\|$ is checked with it:
 
    - $\Re\varepsilon_j/\Delta$ is an integer, to $10^{-4}$ — i.e. **no real offset**, which is the
      part of Statement 5.3 a wrong derivation would most easily miss;

@@ -1,0 +1,110 @@
+EDWARDS 2025, CHECKED AGAINST HIS FULL TEXT: I WAS WRONG ABOUT THE ENERGY,
+THE ANGULAR MOMENTUM OBJECTION SURVIVES AND IS A FACTOR 21
+25 November 2026.  Against the full text of Edwards, "Explosive lunar fission
+above a large low-velocity province", Acta Geochim (2026) 45:15-29, doi
+10.1007/s11631-025-00834-2, 15 pp, CC-BY.  Supersedes the abstract-only version
+of this note written earlier today.
+
+WHAT THE PAPER ACTUALLY SAYS.
+  Sec. 2: from Reuver et al. (2016), T_release = T_EM - T_tot + GMm/(a - r_EM)
+    with T_tot = L^2/2I the proto-Earth's ROTATIONAL energy.  So the quoted
+    1e29-1e30 J is a NET figure, not the gross energy to lift a lunar mass.
+    Table 1 (his) gives 2.83e29 J at L/L0 = 1, a/c = 1.25.
+  Sec. 2: the mechanism needs a steady 100 TW in the core for 100 Ma = 3e29 J.
+  Sec. 2: "the proto-lunar materials orbited the Earth at a distance
+    r_EM = 1 x 10^8 m, just beyond the Roche limit"; the proto-Earth's period
+    was ~5.8 h before separation and ~9.0 h after.  (Quoting de Meijer 2013 /
+    Reuver 2016.)
+  Sec. 5: the ejection is "focused into a vertical conduit-like flow"; the
+    eruption "produced an impulse sufficient to loft proto-lunar material past
+    the Roche limit".
+  Sec. 5.3: "the Moon-forming materials would have had no angular momentum
+    relative to the Earth."
+  Sec. 8: "Rotation would bring the proto-Earth to a near-critical state, while
+    the LLVP-triggered eruption provides the final push."
+
+1. WHERE I WAS WRONG.  I earlier computed 3.83e30 J as the gross energy to put
+   a lunar mass into a circular orbit at 3 Earth radii and said his 1e29-1e30 J
+   was 4-40x short.  That was the wrong comparison twice over:
+     (a) his figure is NET of the proto-Earth's rotational energy, T_tot = L^2/2I,
+         which at 5.8 h is 3.63e30 J.  He is not claiming 1e29 J lifts the Moon;
+         he is claiming rotation supplies most of it and the blast supplies the
+         difference.  That bookkeeping is legitimate.
+     (b) the rotation really does hold enough: 3.63e30 J at 5.8 h, 7.63e30 J at
+         4 h, against 3.39e30 J needed to reach the Roche limit tangentially.
+   So the ENERGY objection fails.  Withdrawn.
+
+2. WHAT ACTUALLY GOVERNS AVAILABILITY: omega^2 R / g, NOT THE TOTAL ENERGY.
+     T = 5.8 h   omega R = 1.92 km/s   omega^2 R/g = 0.059   E_rot = 3.63e30 J
+     T = 4.0 h   omega R = 2.78 km/s   omega^2 R/g = 0.124   E_rot = 7.63e30 J
+     T = 6.0 h   omega R = 1.85 km/s   omega^2 R/g = 0.055   E_rot = 3.39e30 J
+     breakup     omega R = 7.91 km/s   omega^2 R/g = 1.000   E_rot = 6.19e31 J
+                            (breakup period 84.3 minutes)
+   At a 4-6 h day the centrifugal support is 6-12 % of gravity.  So Sec. 8's
+   "Rotation would bring the proto-Earth to a near-critical state" is wrong by
+   an order of magnitude in the one parameter that decides whether rotation can
+   lift anything.  The rotation contributes essentially nothing MECHANICALLY:
+   its energy is locked in the bulk of the planet and cannot be transferred to
+   a surface layer that is not being lifted.
+
+3. THE SURVIVING OBJECTION: THE EJECTA NEED 21x THE SPECIFIC ANGULAR
+   MOMENTUM THAT CO-ROTATION GIVES.
+   Take his own numbers: Earth from 5.8 h to 9.0 h, total L = the present
+   3.437e34, the rest to the orbit.
+       spin L at 9.0 h            1.555e34
+       orbital L available        1.882e34   (55 % of the total)
+       => semimajor axis          1.69e8 m = 26.5 Earth radii
+       required specific L        2.595e11 m^2/s
+       co-rotation at 5.8 h       1.221e10 m^2/s   (omega R^2)
+       RATIO                           21.2
+   Equivalently, in tangential speed at the surface: 40.7 km/s needed, 364 % of
+   escape speed; co-rotation supplies 1.9 km/s, 17 %.
+   And co-rotation alone cannot support ANY orbit outside the planet: the
+   circular orbit it allows has r = (omega R^2)^2/(GM) = 3.7e5 m = 0.06 R_E,
+   inside the Earth.  Equivalently, a radial launch with that angular momentum
+   has a(1-e^2) = 3.7e5 m, which is less than R, so no trajectory with perigee
+   at or above the surface exists: it either falls straight back or escapes.
+   The paper's mechanism is a VERTICAL conduit, which delivers radial momentum
+   and zero angular momentum.  So the mechanism cannot supply what is missing,
+   and there is no directed mechanism anywhere in the paper: this answers the
+   question I set out to check, in the negative.
+
+4. HIS ANGULAR-MOMENTUM CLAIM IS TRUE BUT DOES NOT REACH THE PROBLEM.
+   Sec. 8: "Angular momentum conservation in the Earth-Moon system can also be
+   reconciled with the proto-Earth having a 4-6 h day."  That is a statement
+   about the TOTAL L, and it does close -- but only at 4.07 h, not 5.8 h (a
+   5.8 h Earth has L = 2.41e34, not 3.437e34).  It says nothing about the
+   SPECIFIC angular momentum of the ejected 1.2 % of the mass, which is where
+   the factor 21 lives.  Checking the total and not the specific is the gap.
+
+5. INTERNAL INCONSISTENCIES WORTH REPORTING.
+   (a) r_EM = 1e8 m is called "just beyond the Roche limit", but his own Roche
+       limit is 1-1.8e7 m; 1e8 m is 5.6-10x beyond it, and at 1e8 m the launch
+       speed is 97.0 % of escape speed -- a grazing-escape event, not a fission.
+   (b) Sec. 5.3 says the material "would have had no angular momentum relative
+       to the Earth".  Taken literally that is zero orbital L, and it would fall
+       straight down.  The synchronous-rotation consequence he draws does not
+       need zero L; tidal locking delivers it in any model.
+   (c) 5.8 h and L/L0 = 1 are not consistent: 5.8 h gives 2.41e34 against the
+       assumed 3.437e34.  The quoted chain closes at 4.07 h.
+
+6. WHAT THE PAPER CONCEDES ITSELF, and should be credited.
+   - Sec. 3.1, on the nuclear route: "concentrating it into a single reservoir
+     near the CMB, detonating all of it at once and converting the released
+     energy efficiently into the mechanical work of ejecting a lunar-mass
+     fragment is problematic."  That is my objection, in his words.  His 1e16 kg
+     of fissile U at 8.2e13 J/kg gives 8.2e29 J: enough for 1e29, not for 1e30.
+   - Sec. 5.1: kimberlites release 1e14-1e15 J against the 1e29-1e30 J needed,
+     and he says plainly this is "not a simple scaling-up".
+   - Sec. 3.3: the Lambda luminosity is his own framework; he notes there is
+     "little evidence that G changes at all".
+
+VERDICT.  My energy objection is withdrawn.  The angular-momentum objection
+stands, is untouched by anything in the paper, and is now quantitative: the
+ejecta need 21x the specific angular momentum co-rotation can give, which at
+the surface is 40.7 km/s of tangential speed, 364 % of escape speed.  A vertical
+conduit supplies none of it.  The paper's own "near-critical state" is false at
+4-6 h by an order of magnitude (omega^2 R/g = 0.06-0.12, not 1).  Net: the
+mechanism as written cannot work, and the repair is not an energy source but a
+TANGENTIAL impulse, which is what an oblique impact supplies and an explosion
+does not.

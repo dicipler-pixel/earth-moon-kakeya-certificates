@@ -1,0 +1,120 @@
+B44  WHICH SEISMIC PHASES WOULD PIN THE LUNAR CORE RADIUS, AND WHY APOLLO
+     CANNOT DO IT.  WHAT CHINA, RUSSIA AND NASA HAVE COMING.
+25 November 2026.  Settling test 1 from B43 section 6.
+
+1. THE PHASES, AND WHAT EACH ONE MEASURES.
+   PcP, ScS   reflection off the core-mantle boundary.  The arrival time at a
+              known epicentral distance Delta gives the REFLECTOR DEPTH; the
+              amplitude gives the impedance contrast and hence a bound on the
+              core density.  This is the direct measurement of r_core.
+   PKP        transmitted through the core.  Gives the core's P velocity, and
+              with it the core composition; the caustic and the shadow edge
+              also bracket the radius.
+   PKiKP      reflection off the inner-core boundary.  The only clean way to get
+              the INNER core radius, which is the other half of the degeneracy.
+   S shadow   the disappearance of direct S beyond Delta = 2 arcsin(r_c/R).
+              Brackets r_core only coarsely.
+   k2, free oscillations   give the core's MOMENT, not its radius.  Degenerate.
+
+2. THE ONE METHODOLOGICAL POINT THAT MATTERS.  t(PcP, Delta) depends on two
+   unknowns, r_core and the mantle velocity above it.  ONE distance cannot
+   separate them; you need two well-separated Delta (or PcP plus PKP).  A
+   single station with a single source type is structurally incapable of
+   pinning the radius, however good its timing.
+
+3. WHY APOLLO CANNOT DECIDE IT.  This is documented, not my inference.
+   - The two 2011 reanalyses disagree and the disagreement is METHODOLOGICAL:
+       Weber et al. 2011 (Science 331, 309): stacked four phase types
+         (PcP, PcS, ScP, ScS) -> r_core = 330 km.
+       Garcia et al. 2011: polarisation filtering of two phase types from three
+         moonquakes -> r_core = 365 km (elsewhere quoted 380 +- 40).
+       Garcia et al. argued that polarisation filtering enhances noise rather
+         than phases, and that the stacked energy peaks for PcP, ScP and PcS
+         come from SCATTERED WAVES AND NOISE, concluding that "the method of
+         combining results of four seismic phases ... to estimate the radius of
+         lunar core is unreliable".
+       The Garcia et al. (2019) review then states of PcP that its amplitude is
+         "too small to be identified with stacking" and that it "will remain
+         challenging, even for the next generation of lunar seismometers".
+       Yamada et al. (2013) add that core phases on SINGLE seismograms "have
+         not been so far identified" at all.
+       Yuan et al. (2023, Front. Astron. Space Sci.) find that with double
+         array stacking ScS, ScP, sScS and sScP stand out, while PcP and PcS
+         are masked by coda.
+   - The network was four nearside stations (A12, A14, A15, A16) plus a
+     short-lived A11, 1969-1977; the deep moonquakes sit in ~38 nests at
+     700-1200 km depth and almost all on the nearside.  So the Delta coverage
+     is narrow and one-sided.
+   - The Apollo PSE was narrow-band by modern standards; the coda from the
+     impact-shattered megaregolith is the dominant noise.
+
+4. HOW BIG IS THE SIGNAL APOLLO IS MISSING?  Large, which is the frustrating part.
+   Straight-ray estimates with a mean deep-mantle vp of 7.8 km/s:
+       r_core = 330 km  ->  t(PcP) = 360.8 s   shadow edge at 21.9 deg
+       r_core = 365 km  ->  t(PcP) = 351.8 s   shadow edge at 24.3 deg
+       r_core = 381 km  ->  t(PcP) = 347.7 s   shadow edge at 25.3 deg
+       r_core = 414 km  ->  t(PcP) = 339.3 s   shadow edge at 27.6 deg
+   The full disputed range 330-414 km moves PcP by 21.5 s (8.5 s for 381->414).
+   Twenty seconds is trivially measurable.  THE PROBLEM IS DETECTION, NOT
+   TIMING -- and the reason is geometric: a core of 330-414 km subtends only
+   0.11-0.18 sr, i.e. 0.9-1.4 % of the sphere, so the reflection is faint and
+   its Fresnel zone small.  By contrast the whole 330-414 range moves the
+   SHADOW EDGE by only 5.7 deg, so that route is not sharp enough either.
+
+   CONCLUSION: existing Apollo data cannot pin the radius.  The 330 vs 365-381
+   spread is exactly the range that decides the FeO question, and it is not
+   resolvable from the data in hand.
+
+5. THE DECIDING CONFIGURATION.
+   At least two stations at very different Delta, ideally one farside, with
+   LOCATED sources.  Impacts are better than moonquakes: their time and place
+   are known, and with simultaneous Earth-based flash monitoring (TILT,
+   LISTEN-FLASH) the location is independent.  Yamada et al. (2013) modelled
+   exactly this and concluded that a very broadband (VBB) sensor could detect
+   ScS on the NEARSIDE and PKP on parts of the FARSIDE.
+
+6. WHAT IS COMING, by country.
+   CHINA
+     Chang'e-4, Lunar Seismic Monitoring (LSM) on Yutu-2, landed Jan 2019 in
+       Von Karman crater - the FIRST farside seismometer, data already returned.
+     Chang'e-7, launch ~2026, carries a seismograph (Wang et al. 2023, Natl.
+       Sci. Rev. 11, nwad329) to the south polar region, with a hopper.
+     Chang'e-8, ~2028, also carries a seismometer.
+     So China plans two seismometers in the 2026-2028 window.
+   RUSSIA
+     Luna 25 crashed in 2023, so nothing in hand.
+     Luna 27 (Luna-Resurs 1): 15 science instruments "including ... seismic
+       activity", target the South Pole-Aitken basin.  Launch has slipped from
+       2027-2028 to 2028-2030; some 2026 reporting splits it into Luna 27A
+       (2029, south pole) and 27B (2030, north pole).  Real but late, and
+       Europe withdrew in April 2022, so the instrument complement is uncertain.
+   UNITED STATES
+     Farside Seismic Suite (FSS) on CLPS task order CP-12: a single VERTICAL
+       component VBB (the InSight spare), ~4.5 months of continuous farside
+       data.  Quoted as 2026 by some sources and late 2027 by others.
+     LEMS (Lunar Environment Monitoring Station) on Artemis III; SPSS (South
+       Pole Seismic Station) on Artemis IV.
+   INDIA   ILSA on Chandrayaan-3 (2023), short-lived; LUPEX planned.
+
+7. VERDICT AND WHAT TO ASK FOR.
+   Apollo cannot decide it.  The fleet now funded - Chang'e-7 (south polar),
+   Chang'e-8, FSS (farside), Luna 27 (SPA) - CAN, but only if the stations are
+   SPREAD rather than clustered, because the whole problem is that one station
+   at one distance cannot separate core radius from mantle velocity.  Three
+   stations at roughly 0 deg, 90 deg and 180 deg of Delta, recording PcP and
+   ScS from flash-located impacts, would pin r_core to a few km and settle
+   B42's FeO question as a by-product.
+   The specific measurement to advocate: PcP/ScS travel times from
+   impact-flash events with independently known locations, at Delta spanning
+   more than 90 deg.  Everything else - free oscillations, k2, the shadow edge
+   - is either degenerate or too blunt by an order of magnitude.
+
+SOURCES.  Weber et al. 2011, Science 331, 309-312.  Garcia et al. 2011 (AGU and
+following); Garcia et al. 2019, "Lunar Seismology: An Update on Interior
+Structure Models" (PcP too small to identify; core-phase detection modelling).
+Yuan et al. 2023, Front. Astron. Space Sci. 10, 1217990 (double array stacking;
+ScS/ScP more reliable than PcP/PcS).  Yamada et al. 2013, Planet. Space Sci.
+(single-seismogram core phases not identified; VBB detection forecasts:
+ScS nearside, PKP farside).  Wang et al. 2023, Natl. Sci. Rev. 11, nwad329
+(Chang'e-7 payload).  Panning et al. 2024 (Farside Seismic Suite status).
+Viswanathan et al. 2019, GRL 46, 7295 (R_CMB = 381 +- 12 km).

@@ -1,0 +1,73 @@
+June refraction against the August fold, both kept, plus a measurement
+=====================================================================
+Started 2026-11-23, extended the same day. Both claims stay on record. This
+version also keeps a claim of my own that was wrong, with the reason.
+
+The two claims
+  JUNE (sections 5.1-5.4). Across an interface between rigidities R1 and R2 the
+  tangential momentum R*sdot and the energy are conserved, so
+        sqrt(R1) sin psi1 = sqrt(R2) sin psi2 .
+  AUGUST (Proposition 8). The cos^4 law is a fold: dPhi has a simple zero at
+  syzygy, the Gram operator squares it, R = lambda^-2 squares again; the exponent
+  4 is two squarings of a simple zero, and the invariant content is the simple
+  zero on a codimension-one locus.
+
+Fact 1 - the June law is exact for a jump between finite rigidities
+  Travel-time minimisation across a straight interface with speeds R^-1/2
+  reproduces sqrt(R1) sin psi1 = sqrt(R2) sin psi2 to six decimals in three
+  configurations, including a fall in rigidity (R1 = 2, R2 = 1: product 0.593579
+  on both sides).
+
+Fact 2 - for the fold weight the Snell product is conserved, up to one explicit
+factor, and the tangency exponent is k, not k-1
+  Round metric g = dv^2 + sin^2 v dp^2, equator at v = pi/2, weight R = sec^{2k} v
+  (k = 2 for the three-body case). Geodesic of G = R g, run with 1e-12 tolerances,
+  closest approach eps = 2.5e-3:
+     sqrt(R) sin psi              : relative spread 0.188   (not conserved)
+     sqrt(R) sin psi sin v        : constant to 7e-12, equal to p_phi/sqrt(2E)
+     fitted exponent of sin psi vs eps : 2.01   (= k)
+  So June's product is conserved modulo the factor sin v, and the tangency rate is
+  k. The refraction law and the fold are consistent: the law is the first integral
+  p_phi/sqrt(2E) rewritten, and the exponent 4 enters only through k.
+
+RETRACTED, and kept because it was asserted
+  An earlier version of this file claimed that the Snell product fails at the fold
+  and that the true tangency exponent is k-1, with the missing power identified as
+  the simple zero of dPhi. That was wrong. The computation behind it used
+  g = dv^2 + cos^2 v dp^2, which puts the coordinate pole at v = pi/2: it measured
+  approach to a pole, not approach to the equator. With the correct metric the
+  numbers are the ones in Fact 2, and no power is missing. The retraction matters
+  for the record because the wrong version was reported as a finding.
+
+Fact 3 - the orbit, measured
+  The Zenodo three-body deposit (10.5281/zenodo.22080702) carries no orbit data:
+  its zip holds the paper, biaxial.py, conical_ray.py and the tex. The orbit was
+  therefore rebuilt from the standard Chenciner-Montgomery data and integrated at
+  rtol 1e-12 over one period T = 6.32591398; closure |q(T)-q(0)| = 5.0e-8.
+  Measured on the shape sphere with w3 the signed area:
+     - six syzygies per period, at t/T = 0, 1/6, 2/6, 3/6, 4/6, 5/6, exactly as
+       the August paper states;
+     - R = sec^4 v, from 1 up through 1e15+ near the closest sampled crossing;
+     - sin psi at the crossings: 0.546, 0.546, 0.546, 0.546, 0.546. Every crossing
+       is transversal, at the same angle, and the fitted exponent of sin psi
+       against eps near each crossing is 0.004.
+  So the orbit is not tangent to the equator and does not follow the weighted
+  geodesic flow. The refraction law has nothing to say about these crossings, and
+  no tangency prediction survives contact with the orbit.
+
+What the comparison now shows
+  The fold is a statement about the map dPhi: verified on the orbit, six crossings,
+  exponent 4 in R.
+  The June law is a statement about a jump between finite rigidities: exact there,
+  and for the continuous fold weight it reduces to a first integral, with exponent
+  k rather than a law about crossings.
+  Neither describes the orbit's crossing angle, which is transversal and equal at
+  every crossing - a symmetry of the figure-eight, not a refraction.
+  The two languages are compatible; the earlier claim that they were one power
+  apart is withdrawn.
+
+Open, unchanged
+  - whether the refraction law belongs in the record at all, given that the object
+    it governs (the weighted geodesic flow) is not the three-body flow;
+  - whether the constancy of sin psi = 0.546 across crossings is a symmetry one can
+    state and prove for the figure-eight.

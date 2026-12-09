@@ -18,7 +18,7 @@
 \newtheorem*{lemma*}{Lemma}
 \theoremstyle{definition}
 \newtheorem{definition}[theorem]{Definition}
-\newtheorem{statement}[theorem]{Measured statement}
+\newtheorem{statement}[theorem]{Statement}
 \newcommand{\grade}[1]{\textsf{\small[#1]}}
 \newcommand{\Tr}{\operatorname{Tr}}
 \newcommand{\Rea}{\operatorname{Re}}
@@ -27,7 +27,7 @@
 \newcommand{\sn}{\operatorname{sn}}
 \title{The Weight Between and the Exit Line\\[4pt]\large Cross-block bounds for the boundary census, and where opened matter leaves the disk}
 \author{Jeromie Beasley}
-\date{4 November 2026; revised 30 November 2026}
+\date{4 November 2026; revised 1 December 2026}
 \begin{document}
 \maketitle
 
@@ -38,7 +38,7 @@ Cut a fermionic system into a region $A$ and its complement $B$. The one-body co
 
 On the PT-symmetric Su--Schrieffer--Heeger chain the correlation matrix is a biorthogonal idempotent. There the radial census survives and positivity does not. The band-averaged Petermann factor equals $2$ exactly on the line $E(0)E(\pi)=u^2$, equivalently $(w^2-v^2)^2=2u^2(w^2+v^2)$.
 
-We construct a linearly weighted operator $T_R=\tfrac12\{X+\tfrac12,H\}_R$ that commutes entrywise with the half-chain correlation block. The proof uses only $H(k)^2=E(k)^2I$, so it holds without Hermiticity. Its cut-edge eigenvectors carry an equally spaced entanglement ladder $\varepsilon_j=j\Delta+i\theta$ with one shared phase, and we derive it analytically. The spacing is $\Delta=2\pi K'(k)/K(k)$, with modulus $k=v'/w'$ taken from the Hermitian band hidden in the opened one. The phase is $\theta=\pi F(\arcsin s\,|\,k)/K(k)$, with $s=uw/(w^2-v'^2)$. As a check at 200 sampled gapped points, the eigenvector residual is below $8\times10^{-12}$, the spacing agrees to $2\times10^{-8}$, the phase to $7\times10^{-7}$, and the inside/outside verdict holds at 200 of 200 points. For this ladder we prove simultaneous crossing of the Cayley unit circle and show that its phase reaches $\pi/2$ exactly on the band-averaged Petermann line $\langle K\rangle=2$, in both directions, the converse through an explicit factorisation. The dimer limit is proved exactly. The ladder is derived for the cut-edge family, from the Schwarz--Christoffel rectangle of the hidden band and a third-kind period identity; completeness of that family inside the spectrum of $T_R$ is not claimed.
+We construct a linearly weighted operator $T_R=\tfrac12\{X+\tfrac12,H\}_R$ that commutes entrywise with the half-chain correlation block. The proof uses only $H(k)^2=E(k)^2I$, so it holds without Hermiticity. Its cut-edge eigenvectors carry an equally spaced entanglement ladder $\varepsilon_j=j\Delta+i\theta$ with one shared phase, and we derive it analytically. The spacing is $\Delta=2\pi K'(k)/K(k)$, with modulus $k=v'/w'$ taken from the Hermitian band hidden in the opened one. The phase is $\theta=\pi F(\arcsin s\,|\,k)/K(k)$, with $s=uw/(w^2-v'^2)$. As a check at 200 sampled gapped points, the eigenvector residual is below $8.4\times10^{-12}$, the spacing agrees to $2.3\times10^{-8}$, the phase to $7\times10^{-7}$, and the inside/outside verdict holds at 200 of 200 points. For this ladder we prove simultaneous crossing of the Cayley unit circle and show that its phase reaches $\pi/2$ exactly on the band-averaged Petermann line $\langle K\rangle=2$, in both directions, the converse through an explicit factorisation. The dimer limit is proved exactly. The ladder is derived for the cut-edge family, from the Schwarz--Christoffel rectangle of the hidden band and a third-kind period identity; completeness of that family inside the spectrum of $T_R$ is not claimed. The derivation answers, for this family, the question left open in the companion VOTKP manuscript (Statement~26.1 and \S29.1). It does not identify these levels with the peel ladders of the table of elements, and that manuscript does not make that identification either: what it supplies is the identification of this chain with the loop of its \S25.1 at one momentum, which is a different statement, and neither is proved here.
 \end{abstract}
 
 \paragraph{Grades.} \grade{T} proved here; \grade{L} also checked in Lean in the author's formal suite; \grade{V} verified numerically with the stated controls; \grade{R} a known result in this coordinate; \grade{C} open.
@@ -52,11 +52,11 @@ for an occupation $\nu$ of the region's correlation matrix. The census is the ga
 
 The first is about the \emph{weight between} the two sides of a cut, the cross block $X_A=C_{AB}C_{BA}$. Section~\ref{sec:weight} proves its order, size, symmetry, stability and information bounds. It also gives exact examples marking where the one-body record stops speaking, and proves the speed limit of the signed offset.
 
-The second is about where \emph{opened} matter leaves the disk. Opening means a non-Hermitian generator. On the PT-symmetric dimerized chain the levels leave $|\Gamma|<1$ inside the gapped phase, before the critical point. Measured on finite blocks, that exit sits on the line $E(0)E(\pi)=u^2$, where the band-averaged Petermann factor equals $2$ (Section~\ref{sec:opened}), and the question is why it happens there. Section~\ref{sec:ladder} gives the mechanism. An operator commutes exactly with the half-chain block, and numerically, the tested edge levels follow a ladder with one shared phase. A ladder with one phase crosses the rim all at once, and its phase reaches a quarter turn exactly on the Petermann line. The exact commutation, the simultaneous crossing, the location of the crossing and a closed dimer case are proved. The ladder form and the elliptic phase formula are measured at 200 random points. Deriving them analytically is the remaining step.
+The second is about where \emph{opened} matter leaves the disk. Opening means a non-Hermitian generator. On the PT-symmetric dimerized chain the levels leave $|\Gamma|<1$ inside the gapped phase, before the critical point. Measured on finite blocks, that exit sits on the line $E(0)E(\pi)=u^2$, where the band-averaged Petermann factor equals $2$ (Section~\ref{sec:opened}), and the question is why it happens there. Section~\ref{sec:ladder} gives the mechanism. An operator commutes exactly with the half-chain block, and the cut-edge levels follow a ladder with one shared phase. A ladder with one phase crosses the rim all at once, and its phase reaches a quarter turn exactly on the Petermann line. The exact commutation, the simultaneous crossing, the location of the crossing, a closed dimer case and the derivation of the ladder for the cut-edge family are proved; completeness of that family inside the spectrum of $T_R$ is not claimed. The same ladder is measured independently at 200 random points.
 
 \section{The chart}\label{sec:chart}
 \begin{proposition}[the bridge]\label{prop:bridge}
-$\Gamma=\tanh(\varepsilon/2)=1-2\nu$, and $\nu(1-\nu)=(1-\Gamma^2)/4$. For real $\nu$ the window $\nu\in[\delta,1-\delta]$ maps to the real diameter segment $[-1+2\delta,1-2\delta]$, equivalently $|\Gamma|\le1-2\delta$ for real $\nu$. \grade{T}\grade{L}
+$\Gamma=\tanh(\varepsilon/2)=1-2\nu$, and $\nu(1-\nu)=(1-\Gamma^2)/4$. For real $\nu$ the window $\nu\in[\delta,1-\delta]$ maps to the real diameter segment $[-1+2\delta,1-2\delta]$, equivalently $|\Gamma|\le1-2\delta$ for real $\nu$. \grade{T}\grade{L} (Lean: the algebraic identity $\Gamma=1-2\nu$, not its $\tanh$ form)
 \end{proposition}
 \begin{proof}
 $z-1=(1-2\nu)/\nu$ and $z+1=1/\nu$; $(e^\varepsilon-1)/(e^\varepsilon+1)=\tanh(\varepsilon/2)$; $1-(1-2\nu)^2=4\nu(1-\nu)$.
@@ -73,7 +73,7 @@ For $z\ne-1$, $|z+1|^2-|z-1|^2=4\Rea z$, so $|\Gamma|<1\iff\Rea z>0$ and $|\Gamm
 \begin{proof}
 Expand the moduli; $\Rea e^W=e^{\Rea W}\cos\Ima W$.
 \end{proof}
-The real cases are checked in Lean: a positive ratio lands strictly inside, a negative ratio $S/(-s)$ with $S>s>0$ lands outside at rim distance $2s/(S-s)$, and $z=-1$ is the pole. A complex ratio does not by itself leave the disk: $z=1-i\gamma$ has $|\Gamma|^2=\gamma^2/(4+\gamma^2)<1$. Leaving needs the real part of the ratio to change sign. In the rapidity this is a quarter turn of the phase.
+The real cases are checked in Lean as identities: $g(S/(-s))=(S+s)/(S-s)$ and $g(S/(-s))-1=2s/(S-s)$ for $S>s>0$, from which a negative ratio lands outside at rim distance $2s/(S-s)$, and $z=-1$ is the pole (the inequality itself is not formalised; it is one step from $s>0$). A complex ratio does not by itself leave the disk: $z=1-i\gamma$ has $|\Gamma|^2=\gamma^2/(4+\gamma^2)<1$. Leaving needs the real part of the ratio to change sign. In the rapidity this is a quarter turn of the phase.
 
 \section{The weight between}\label{sec:weight}
 Let $C=C^*$ with $0\le C\le I$ on $\mathcal H_A\oplus\mathcal H_B$, of dimensions $a,b$, and write
@@ -107,7 +107,7 @@ For every such $C$:
 (6) Block multiplication.
 \end{proof}
 
-\paragraph{The boundary coordinate.} Each eigenvalue $\lambda\in[0,\tfrac14]$ of $X_A$ has the radius $\Gamma_b=\sqrt{1-4\lambda}\in[0,1]$. For a pure Gaussian (Slater) state, $C$ is an orthogonal projector, $X_A=A_C-A_C^2$ and $\lambda=\nu(1-\nu)$, so $\Gamma_b=|1-2\nu|$: the boundary coordinate is the modulus of the census point and forgets its sign \grade{T}\grade{L}. For mixed states $X_A$ need not commute with $A_C$, and only the order comparisons remain.
+\paragraph{The boundary coordinate.} Each eigenvalue $\lambda\in[0,\tfrac14]$ of $X_A$ has the radius $\Gamma_b=\sqrt{1-4\lambda}\in[0,1]$. For a pure Gaussian (Slater) state, $C$ is an orthogonal projector, $X_A=A_C-A_C^2$ and $\lambda=\nu(1-\nu)$, so $\Gamma_b=|1-2\nu|$: the boundary coordinate is the modulus of the census point and forgets its sign \grade{T}\grade{L} (Lean: the algebraic identity, not the square root or the eigenvalue conclusion). For mixed states $X_A$ need not commute with $A_C$, and only the order comparisons remain.
 
 \begin{theorem}[stability with a certified count]\label{thm:stab}
 Let $C,\tilde C$ be positive contractions on the same partition, with $\delta=\|C-\tilde C\|$. Then $\|X_A(C)-X_A(\tilde C)\|\le\delta$. With $\mathcal N_Y(s)=\rank\mathbf 1_{[s,\infty)}(Y)$, for $\delta<\vartheta$,
@@ -175,7 +175,7 @@ Sharpness: $C=\tfrac12I+r\sigma_x$ has $I_G=4r^2+O(r^4)$ and $\Tr X_A=r^2$. For 
 Let $P(t)$ be a smooth family of orthogonal projectors and $E$ an isometry onto the region. Set $C=E^\dagger PE$ with $0<C<I$, $g=\tfrac12\|\dot P\|_F^2$ and $S=\Tr[(C(I-C))^{-1}]$. Then $\dot\tau^2\le4gS$, with equality iff $\dot P\propto[P,[P,F]]$, where $F=EWE^\dagger$ and $W=-(C(I-C))^{-1}$. For $\dot P=-i[H,P]$, $g=\|PH(1-P)\|_F^2$. \grade{T}
 \end{theorem}
 \begin{proof}
-$\dot\tau=\Tr[W\dot C]=\Tr[F\dot P]$. Differentiating $P^2=P$ shows that $\dot P$ is block off-diagonal, so only $T=[P,[P,F]]$ pairs with it. Cauchy--Schwarz gives $\dot\tau^2\le\|T\|_F^2\|\dot P\|_F^2$. Finally, $\|T\|_F^2=2\Tr[W(I-C)WC]=2S$, because $W$ and $C$ commute. For the corollary, $[H,P]$ has two adjoint blocks.
+$\dot\tau=\Tr[W\dot C]=\Tr[F\dot P]$. Differentiating $P^2=P$ shows that $\dot P$ is block off-diagonal, so only $T=[P,[P,F]]$ pairs with it. Cauchy--Schwarz gives $\dot\tau^2\le\|T\|_F^2\|\dot P\|_F^2$. Finally, $\|T\|_F^2=2\Tr[W(I-C)WC]=2S$, because $W$ and $C$ commute. For the corollary, $[H,P]$ is skew-Hermitian, so its two off-diagonal blocks satisfy $X_{BA}=-X_{AB}^\dagger$; it is $-i[H,P]$ that has two adjoint blocks.
 \end{proof}
 
 \begin{proposition}[the speed budget does not choose the future]\label{prop:joint}
@@ -281,12 +281,14 @@ Equivalently, $\sn(\theta K/\pi\,|\,k)=s$. Then the levels of $C_R$ on the eigen
 \varepsilon_j=\log\frac{1-\nu_j}{\nu_j}=j\Delta+i\theta,\qquad j\in\mathbb Z.
 \]
 All levels share one phase, and there is no real offset. \grade{T}
+
+\noindent Derived in Theorem~\ref{thm:ladder} for the cut-edge family constructed there; completeness of that family inside the spectrum of $T_R$ is not claimed.
 \end{statement}
 \noindent\emph{Corroboration} (script \texttt{s15\_exit\_ladder\_v2}). The test uses 200 random points with $w=1$, $v\in(0.02,0.7)$, $u\in(0.02,0.9)$ and gap $E_\pi\ge0.2$, of which 16 lie past the exit line. The block has 90 cells, inside a $6000$-momentum chain. Results:
 \begin{itemize}
 \item the eigenvector residual $\|C_Rr-\nu r\|$ is at most $8.4\times10^{-12}$ over 600 selected levels, three per point ($j=0,\pm1$); every point contributes all three, and the residual filter removes none. This is a residual on selected eigenvectors, not an operator norm of $[C_R,T_R]$;
 \item the relative spacing error is at most $1.7\times10^{-8}$ over 400 spacing pairs, none skipped by the script's $\Delta\ge40$ rule;
-\item the phase error is at most $4.2\times10^{-7}$ on the levels $j=0,\pm1$;
+\item the phase error is at most $4.3\times10^{-7}$ on the levels $j=0,\pm1$;
 \item the domain condition $0<s<1$ holds on the whole gapped region by the domain lemma; at the test points the maximum is $0.913$.
 \end{itemize}
 Deeper levels have $\nu$ within $10^{-10}$ of $0$ or $1$. There the nonnormal eigenproblem is
@@ -348,7 +350,11 @@ Sympy confirms that $\mathcal F$ vanishes on the line, and that the product redu
 \subsection{The ladder from $T_R$}
 \label{subsec:ladder-proof}
 Throughout, $z=e^{ik}$, $f=v+wz$, $p=v+wz^{-1}$, so $E(k)^2=fp-u^2$, and $\mathcal C$ is the elliptic
-curve $y^2=-z(v'+w'z)(v'z+w')$ of Lemma~\ref{lem:band}.
+curve $y^2=-z(v'+w'z)(v'z+w')$ of Lemma~\ref{lem:band}. Two of the steps below were asserted without
+proof in the first version of this argument: that the boundary term vanishes at the quantised
+$\lambda$ (Lemma~\ref{lem:quant}) and that the half-chain Cauchy sum returns $\psi_\lambda$ with a
+level $1/(1+R_\lambda)$ (Lemma~\ref{lem:level}). They are displayed here for that reason, and they are
+where a referee should look hardest.
 
 \begin{lemma}[the rectangle of the hidden band]\label{lem:rect}
 The finite branch points of $\mathcal C$ are $A=-w'/v'$ and $B=-v'/w'$, with $A<B<0$. Put
@@ -358,7 +364,7 @@ The finite branch points of $\mathcal C$ are $A=-w'/v'$ and $B=-v'/w'$, with $A<
 \]
 Then $\xi(B)=0$, $\xi(0)=1$ and $\xi$ has its only pole at $z=A$; identically
 \begin{equation}\label{eq:legendre}
-  \Bigl(\frac{dz}{y}\Bigr)^{2}=\frac{1}{w'^2}\,\frac{1}{\xi(1-\xi)(1-k^2\xi)}
+  \Bigl(\frac{dz}{y}\Bigr)^{2}=\frac{1}{w'^2}\,\frac{(d\xi)^2}{\xi(1-\xi)(1-k^2\xi)}
 \end{equation}
 on the sheet on which $y>0$ for $z\in(B,0)$; and for $z\in[B,0]$
 \begin{equation}\label{eq:halfperiods}
@@ -433,7 +439,11 @@ hidden-band substitution.
 \end{proof}
 
 \begin{lemma}[the level of $C_R$]\label{lem:level}
-For $\Rea\lambda>0$, and by continuation in $\lambda$ otherwise,
+Let $\psi_\lambda$ be the half-chain vector whose Fourier kernel is $F_\lambda$ of Lemma~\ref{lem:mode},
+\[
+  \psi_\lambda(c,\alpha)=\frac{1}{2\pi}\int_{-\pi}^{\pi}e^{ik(c+1/2)}F_{\lambda,\alpha}(k)\,dk,
+\]
+taken at the quantised $\lambda=\lambda_j$ of Lemma~\ref{lem:quant}, where the boundary term vanishes and $\psi_\lambda$ is an eigenvector of $T_R$. For $\Rea\lambda>0$, and by continuation in $\lambda$ otherwise,
 \[
   C_R\psi_\lambda=\frac{1}{1+R_\lambda}\,\psi_\lambda,\qquad
   R_\lambda=-e^{\Psi\lambda-\beta},\qquad
@@ -515,6 +525,33 @@ $\alpha\Psi/\Phi$, and $\log R_{\lambda_j}=\Psi\lambda_j-\beta+i\pi$ gives
 $\varepsilon_j=j\Delta+i(\pi+\alpha\Psi/\Phi-b)=j\Delta+i\theta$ by \eqref{eq:period-identity}.
 \end{proof}
 
+\subsection{What this closes, and what it does not}\label{subsec:closes}
+\begin{enumerate}
+\item \emph{The question.} The companion VOTKP manuscript \cite{votkp} states the edge ladder as
+Statement~26.1, conditional on the levels forming $\varepsilon_j=j\Delta+i\theta$ with the $\Delta$
+and $\theta$ above, and records that ``the derivation of the ladder itself is open''; its \S29.1
+lists ``Can the ladder of Statement~26.1 be derived?'' among the open questions. Statement~\ref{st:ladder}
+and Theorem~\ref{thm:ladder} here supply that derivation for the cut-edge family constructed in
+\S\ref{subsec:ladder-proof}.
+\item \emph{What the closure does not cover.} Three qualifications travel with it. First, the levels
+derived here are those of the half-chain block $C_R$ of the opened dimerized chain. Nothing here
+identifies them with the peel ladders of the table of elements, and the companion manuscript does not
+make that identification either: its \S26.1 identifies this chain with the loop of its \S25.1 at one
+momentum, through $K_h=K_W$ checked at thirteen ratios, which is a statement about a matrix and not
+about a measured ladder. Second, that chain-to-loop identification is the companion's and is not
+proved here. Third, completeness of the cut-edge family in the spectrum of $T_R$ is not claimed, so
+the derivation covers the family it constructs and not every cut-localised level.
+\item \emph{The pairing across the wall is a relation in the chart, not a regularity of the data.} For
+$\Gamma=\tanh(\varepsilon/2)$ the map $\Gamma\mapsto1/(2\Gamma)$ is an involution whose fixed set is
+the wall $\Gamma^2=\tfrac12$; in step ratios it is $z\mapsto(3z-1)/(z-3)$, with fixed points
+$z=3\pm2\sqrt2$. Across the wall it exchanges the two branches at fixed $K=\cosh^2\eta$ and fixed
+angle, so that $\Gamma\Gamma'=\tfrac12\iff PP'=1$: this is \S25.1 of the companion manuscript, which
+gives the steps of ratio $5$ and $7$ as its example. The measured peel archive does not realise such
+pairs. Of its 3,570 steps (elements to $Z=85$; the deposited table records that over all 118 elements
+the count is 5,714), the eight that lie outside the wall have no partner step in their own element,
+the closest miss being $8.4\%$ against ratios quoted to $10^{-6}$ (script \texttt{mirror\_test.py}).
+\end{enumerate}
+
 \noindent\emph{Scope.} Lemmas~\ref{lem:mode}--\ref{lem:level} and Theorem~\ref{thm:ladder} construct the
 cut-edge family and its ladder; they are not a completeness theorem for the whole spectrum of $T_R$,
 just as Theorem~\ref{thm:commute} does not assert one. The numerical evidence of this section remains
@@ -527,7 +564,7 @@ the position of $z_0$ on the rectangle of $\mathcal C$.
 \begin{center}\small
 \begin{tabular}{p{0.62\textwidth}l}\toprule
 Result & Grade\\\midrule
-Bridge & \grade{T}\grade{L}\\
+Bridge & \grade{T}\grade{L} (Lean: the algebraic identity only)\\
 Cayley domain (real cases also in Lean) & \grade{T}\\
 Weight between: split, order, two-sidedness, comparison, trace, local unitaries & \grade{T}\grade{L} (Lean: algebraic subclaim)\\
 Operator-norm stability, near-projector comparison, Hölder radius & \grade{T}\\
@@ -543,11 +580,21 @@ Ladder form $\varepsilon_j=j\Delta+i\theta$, elliptic spacing and Abel phase (co
 Finite-block census exit on the line, about $5\times10^{-8}$ in these runs; filter audit & \grade{V}\\
 Census rotation of plain blocks equals the Abel phase, to $7.2\times10^{-7}$ & \grade{V}\\
 Analytic derivation of the ladder from $T_R$, cut-edge family & \grade{T}\\
+Derivation of the companion manuscript's Statement 26.1 ladder, with its scope & \grade{T}\\
+Branch-exchange identity $\Gamma\Gamma'=\tfrac12$ across the wall & \grade{R}\\
+Its absence from the measured peel archive (eight outside-wall steps, 3,570 steps to $Z=85$) & \grade{V}\\
 Schwarz--Christoffel rectangle of $\mathcal C$; position of $z_0=-v/w$ on it & \grade{T}\\\bottomrule
 \end{tabular}
 \end{center}
 
 \begin{thebibliography}{9}
+\bibitem{votkp} J.~Beasley, \emph{VOTKP: The Vector of Traits Kept under Peeling}, manuscript,
+version 3.4, 27 November 2026. The manuscript text of the deposited version 2.9 (Zenodo, doi:10.5281/zenodo.23340757)
+contains neither the exit line nor the Petermann factor; its accompanying code and data archive does
+use a Petermann factor, in the record B23-GATE-02, so the absence is a fact about the manuscript and
+not about the deposit. The statements and section numbers cited here were checked against version 3.4, where \S25.1 carries the pairing sentence, \S26.1 Statement
+26.1 and the sentence that its derivation is open, and \S29.1 the question that the ladder be
+derived.
 \bibitem{peschel03} I.~Peschel, Calculation of reduced density matrices from correlation functions, \emph{J. Phys. A} \textbf{36} (2003) L205.
 \bibitem{peschel04} I.~Peschel, On the reduced density matrix for a chain of free electrons, \emph{J. Stat. Mech.} (2004) P06004.
 \bibitem{peschelEisler09} I.~Peschel and V.~Eisler, Reduced density matrices and entanglement entropy in free lattice models, \emph{J. Phys. A} \textbf{42} (2009) 504003.
@@ -600,4 +647,10 @@ Evaluates $\Phi$, $\Psi$, $\alpha$, $b$ and $\mathrm{Ab}(z_0)$ by direct quadrat
 forms of \eqref{eq:period-identity} at six gapped points, three on each side of the exit line.
 \lstinputlisting[language=Python]{../scripts/s19_period_identity.py}
 \lstinputlisting{../outputs/s19_period_identity.txt}
+\subsection*{B.11 \texttt{mirror\_test.py}}
+The branch-exchange test of \S\ref{subsec:closes}: the involution $z\mapsto(3z-1)/(z-3)$ and its fixed
+points, the identity $\Gamma\Gamma'=\tfrac12$, and the scan of the peel table's 3,570 steps. It runs
+on \texttt{peel\_v1\_1.json}, the element table of the deposited peel paper v1.1
+(doi:10.5281/zenodo.24432624) extracted verbatim from its embedded JSON.
+\lstinputlisting[language=Python]{../notes/mirror_test.py}
 \end{document}

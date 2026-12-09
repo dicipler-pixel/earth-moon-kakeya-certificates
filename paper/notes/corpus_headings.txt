@@ -1,0 +1,518 @@
+Section structure of the 42 Zenodo records (extracted 2026-11-23)
+One block per DOI: title line, then the numbered headings found.
+
+20818169  The 5D Spectral Anatomy of Four-Body Obstructions:
+
+20834719  Spectral Stability Across Obstruction Interfaces in
+    Abstract
+    1 Introduction                                                                                      
+    1.1 Structural Overview . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         
+    2 The Discrete Non-Normal Operator HN (ε) = A + D0 + εE                                             
+    3 Hilbert Space and Operator Domains                                                                
+    4 Pseudospectral Stability Analysis                                                                 
+    5 Numerical Validation                                                                              
+    6 Exact Spectral Derivation via Symplectic Fourier Modes                                            
+    7 The Core Commutator                                                                           10
+    7.1 Derivation of the Coupling Operator E . . . . . . . . . . . . . . . . . . . . . . . .     11
+    8 Pseudospectral Structure and Kreiss Bounds under Gluing                                       12
+    8.1 Resolvent and Kreiss Bounds under Gluing . . . . . . . . . . . . . . . . . . . . .        13
+    8.2 Connection to the Gluing Functional . . . . . . . . . . . . . . . . . . . . . . . . .     14
+    9 Resolvent Norm Scaling, Pseudospectral Contour Integrals, and Kreiss Con-
+
+21089304  Directional Transport Geometry of Admissible
+    1 Introduction                                                                                     6
+    2 Framework Construction and Validation Strategy                                                    
+    2.1 Operator-First Construction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+    2.2 Two-Phase Analysis Protocol . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+    2.3 Primary Testbed and Corroboration Strategy . . . . . . . . . . . . . . . . . . . . . . 9
+    2.4 Unification Across Realizations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+    2.5 Current Status . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+    3 The Jacobi-Driven Stability Spine and Self-Consistent Geometric Field Theory 10
+    3.1 The Linearized Reduced Jacobi System . . . . . . . . . . . . . . . . . . . . . . . . . 10
+    3.2 Reduction to the Five-Dimensional Shape Space . . . . . . . . . . . . . . . . . . . . 11
+    3.3 Explicit Block Structure of the Geometric Stiffness Matrix . . . . . . . . . . . . . . . 11
+    3.3.1 Pure Shape Block . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+    3.3.2 Pure Shear Block . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+    3.3.3 Shear Coupling Block (Refraction Terms) . . . . . . . . . . . . . . . . . . . . 12
+
+21799194  The Companion-Matrix Projector Diagnostic:
+    Abstract
+    1    Setup
+    2    The order-2 theorem
+    3    Four independent confirmations
+    4     Order 3 with a tied pair: the phase rate and what it measures
+    5     Order 3, real-eigenvalue case: non-normality and the limits of
+    5.1   Non-normality, and a caveat on what it measures
+    5.2   Correcting the gauge-matching result
+    5.3   What the “0.14% residual” actually was
+    6    An intrinsic invariant: the Casoratian pairing
+    7    Conservative Matrix Field flatness and projector holonomy
+    7.2    The lattice is not uniform: singular lines and a regime boundary
+    7.3   Why the standard lattice test cannot detect anything here
+    7.4   The biorthogonal curvature, and it is not zero
+
+21855591  Gram Reduction and Spectral Transport for N = d + 1 Bodies
+    Abstract
+    1    Introduction
+    2     The square case and the Gram reduction
+    2.1    Setup
+    2.2   Orientation and the branched double cover
+    2.4   Two metrics, and which one is which
+    3     Stratification
+    3.1   Rank strata
+    3.2   Collision loci have codimension d
+    4    The canonical tangent splitting
+    5    The transport operator
+    5.1    The operator uses no metric
+    5.2    The operator is diagonally similar to a symmetric one
+    6     The spectrum
+
+21855787  Spectral Stress on a Conservative Matrix Field
+    Abstract
+    0    What is claimed, and what is not
+    1    Setting
+    Appendix A.)
+    10                                                                                        Fact 11 st
+    2     The
+    2.1    The amplitude at high precision
+    2.2    One operator relation generates the whole structure
+    Appendix A.
+    3    The exceptional point
+    0.0552  Centre:
+    3.1    The null space is what actually moves
+    3.2    Curvature accumulation: finite for the lattice, non-integrable for the con-
+    4     The recessive band is protected
+
+21860370  Foundational Operator Field Theory on Stratified Manifolds:
+    Abstract
+    1    Introduction and the Master Equation
+    2     The Vacuum as an Operator Equilibrium State
+    2.1   The emergent pullback map
+    3     Back-Reaction Tensor for Photonic Drive
+    4     The Baseline Operator Theorem
+    4.1   Standard Model gauge structure in the transport sector
+    5     Suppression of Singularities via Loss of Projector Trackability
+    6    Regularization of the Zeta Memory Ledger
+    6.1   Chiral parity collapse and the exact continuum value
+    7     Projector Persistence: the Lipschitz Stability Bound
+    8    The Operator Relaxation Architecture
+    8.1     What relaxes: co-vector/vector alignment
+    9      Spectral Stress and Generational Structure
+
+21918464  The Price of a Direction:
+    Abstract
+    1    Introduction: what a direction costs
+    2    The dictionary
+    3    Directional capacity, measured
+    4    The overflow bound
+    5    The dichotomy
+    6    The interior wall
+    7     Open problems
+    References
+
+21978567  O P E R ATO R - F I R S T P R O G R A M M E     ·   ONE VOLUME
+    2 Im Li₂(e^)        Gaussian
+
+22013524  Transient Structure at Solar Rigidity Interfaces and the
+    Abstract
+    1     Introduction: the sun as the observable panel
+    2     The wall operator: SHEAR-LANE-01
+    2.1    Setup and predictions
+    2.2   Results
+    3     Comparison with the resolved vortices
+    3.1   The growth rate
+    3.2          The layer width
+    3.3          The inclination curve
+    4     The hair-rate ladder
+    5     The dynamo operator: BH-DYNAMO-01
+    5.1    Setup and predictions
+    5.2    Results
+    5.3    SUN-N-01: the integer record at the exceptional point
+
+22019893  Zero, Span, and the Logarithm Between Them
+    Abstract
+    1   Introduction
+    2    The strongest version of shrinking matter
+    2.1    The dictionary must close, and it closes uniquely
+    2.2   The rigid rod
+    2.3   The fork: reframing or environment
+    2.4   The mechanism does not close, and does not need to
+    2.5    What the observations actually close
+    3     Matter at a scale as a theorem
+    3.1    Zero
+    3.2    Span
+    3.3    The anomaly
+    3.4    The coefficient carries the central charge: the Ising test
+    3.5    The law on further axes
+
+22080702  The Three-Body Problem, Operator-First
+    Abstract
+    1    What is and is not being solved
+    2    The operator, and why this one
+    3    Two degeneracies, of different species
+    4    The equilateral degeneracy is not diabolical
+    5    The cos4 law is a fold, not a three-body fact
+    6    The transport form is pinched, and by two independent mech-
+    7    The record along the figure-eight
+    8       The symmetry broken: a genuine conical intersection
+    9    The shape manifold is a birefringent crystal
+    10     The rank drop is the smallest member of a family
+    11     Transient amplification under the chosen compression
+    12     What is claimed
+    13     Open
+
+22307184  A subgraph density obstruction to biplanarity,
+    Abstract
+    1    Background
+    2    The obstruction
+    3    Verification
+    4    Two consequences
+    Prior art
+    References
+
+22543487  S UBSPACES B EFORE S PACE
+    6 September 2026 · Follow-up research edition 3
+    Abstract. We formulate a normalized-Gram criterion for convergence of the dominant right singular pr
+    Appendix B supplies all six expansion matrices, the projector corrections and the coefficient formul
+    Appendix A. Exact certificates and reproducibility
+    Appendix B. Exact proof of the band expansion
+    Appendix C. Trajectory arithmetic and reproducibility [V]
+    References
+
+22555919  The Offset Belongs to the Boundary
+    Abstract
+    2.1    State, covariance, and the strict spectral domain . . . . . . . . . . . . . . . . . . . . . .
+    2.2    From Gaussian modes to empty and full probabilities . . . . . . . . . . . . . . . . . . . . .
+    2.4    One-particle scalar, Fock scalar, and normalization . . . . . . . . . . . . . . . . . . . . .
+    2.5    Entropy variation and the information removed by fixing number . . . . . . . . . . . . . . . 
+    1 The cosmological question: what fixes the scalar sector?
+    1.1 Why the offset is the subject
+    1.2 The trace-free equation and its integration constant
+    1.4 Four questions that remain distinct
+    2 The finite Gaussian object
+    2.1 State, covariance, and the strict spectral domain
+    2.2 From Gaussian modes to empty and full probabilities
+    2.3 The correct spectral dictionary
+    2.4 One-particle scalar, Fock scalar, and normalization
+
+22959175  A Five-Dimensional Non-Normal Stability Operator
+    Abstract
+    1    Observational motivation and its boundary
+    2    An explicit five-dimensional operator and a justified reduced block
+    3    Resolvent and exact pseudospectrum of the reduced block
+    4    Exact transient growth and the specified initial state
+    5                    Eigenvector coalescence: two distinct scaling paths
+    7    Riesz subspaces and the Grassmannian lift
+    9    Conditional heat trace and spectral ledger
+    10     The color-shift analogy as a hypothesis
+    11     What the Snake application can actually decide
+    12     Conclusion and remaining mathematical work
+    References
+
+22959910  The Ledger Outlives the Metric
+    24 September 2026 · full research edition 6 · all finite proofs and companion-paper lineage
+    Abstract
+    7.1 Fixed operator, variable tangent probes
+    7.2 An explicit moving projector and moving spectrum
+    7.2.1 Exact finite-step overlap and the local cap
+    7.2.2 The proxy wall is different from this metric wall
+    7.3 Multiple blocks and exterior spectral data
+    2 Tr(𝑉 𝑊 ) and the curvature/metric inequality follows from Gram positivity. The full projector and 
+    References
+
+22979186  The Dirac Time of the Gigantefermion
+    25 September 2026 — Full Research Manuscript, Long Form v3.0.1
+    Abstract                                                                                            
+    1.1 The originating statement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+    1.2 Memory as predictive distinguishability . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+    2.1 Predictive equivalence [T] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  
+    2.2 Autonomous predictive state [T] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     
+    2.3 Finite closure [T] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+    2.4 When the present observation closes [T] . . . . . . . . . . . . . . . . . . . . . . . . . .     
+    3.1 Structural memory filtration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+    5.1 Projector orientation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+    5.2 Loop holonomy without scalar motion . . . . . . . . . . . . . . . . . . . . . . . . . . .       
+    5.3 One law, stated once [T] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  
+    6.1 Pullback geometry . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+    6.2 Gap-weighted response . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+
+22986657  WALTER RUSSELL · THE UNIVERSAL ONE (1926) · THE GENERO-RADIATIVE CONCEPT (1930)
+    26 September 2026
+    Abstract. Walter Russell (1871–1963), a painter and sculptor, printed a complete cosmology in The
+    0.00    Earth
+    317.9 Earth masses and Mercury 0.055, the textbook figures he printed and then overruled.
+    10                                                  Saturn
+    100        Russell: v ∝ a−1
+    Appendix A. Derivations
+    Appendix B. Lean certificates
+    Appendix C. The ledger
+    Appendix D. Reproducibility and sources
+    References
+
+23002919  Universal Projector Geometry from Electrical Measurements:
+    Abstract
+    0    What is claimed, and at what grade
+    1    Framework Overview: the Redistribution Operator
+    2    The Dirac Foundation of the Electric Side
+    3     Global Admissibility and Axiomatic Bulk Structure
+    4     Module I: Twisted Boundary Transport and Continuation Ob-
+    4.1   The torus anchor and phase-transport calculus
+    4.2   Local neutrality and global obstruction lower bounds
+    4.3   Interface gluing anomalies
+    4.4   The noncommutative torus anchor
+    5     Module II: Character-Variety Substrates and Topological Con-
+    5.1   The continuation laboratory
+    5.2   Tangent Jacobians and kinematic coupling
+    5.3    Chirality forcing
+
+23028785  His laws, his numbers, and what they fix: the Colorado Springs Notes, all 112 of his US
+    3 July: the mile of wire. With 15 jars a side, the secondary resonated at “n = 20,700 per sec. appro
+    23 Oct (worked out 28     18 in (free capacity         9 ft 5 in / 33 ft 9 in /      7.90 cm lowest;
+    11 Nov (1,314-turn        30 in (free capacity         10 ft 3 in / 34 ft / 57 ft    18.13 / 20.1 / 
+    26 November: his own doubt. “It now seems that the tuning in all previous cases when structure
+    2 January 1900: lamps lit through the ground. “when the oscillations passing through the ground
+    3 Jul 1899                1 mile of secondary            20,700               82,800 miles per
+    2 Jan 1900                2,750 ft, extra coil and       93,110               193,900 miles per
+    3 Jun 1899, storing feeble        685,953 (685,954, 685,955,         24 Jun 1899 (then 1 Aug, 8 Sep,
+    31 Aug 1899, stationary waves     787,412                            16 May 1900
+    27 Jun and Nov 1899, two or       725,605 and 723,188                16 Jul 1900 and 14 Jun 1901
+    9 Jul                              He multiplied a period ratio by    Yes. His page sets the new
+    9 Jul                              A factor 38 dropped from           Not rerun
+    9 Oct                              A slip in the coil’s own           Not rerun
+    15 Oct it reverses his
+
+23043570  Light Keeps the Ledger
+    Abstract
+    2.1 Symmetric and skew parts
+    2.2 Rigidity is not a metric eigenvalue
+    2.3 Resolvent representation and stability of rigidity
+    3.1 The tangent constraint, metric, and curvature
+    3.2 Redistribution and the interaction probe
+    3.3 The noncommutative anchor
+    3.5 Matter’s boundary count and a conditional scale
+    3.6 What the discrete continuum check establishes
+    3.7 The subspace is the vehicle; orthogonal range
+    4.1 No rest frame does not mean no state geometry
+    4.2 Complementarity and two different Gram matrices
+    4.3 An integer through an interaction
+    4.4 Limits on dispersion and mass
+
+23245792  The permutation coboundary constant of the
+    Abstract
+    1    Setting and conventions
+    2    The bound
+    3    The bound is attained at k = 4, . . . , 8: computed witnesses
+    3.1   The four-vertex seed has a hand proof
+    3.2   The other computed witnesses
+    3.3   What the search is and is not
+    4     The bound is attained for every k ≥ 4
+    4.1   The cross-degree convention
+    5    Four readings of the same metric that do not obstruct
+    5.1    The regularised torsion is Lipschitz on the padded family
+    5.2    The displacement Gram is the cycle Laplacian
+    5.3   The Hamming metric is a squared distance between graph projectors
+    6    Formal verification
+
+23340757  Structure, transformation, and what survives
+    Abstract
+    5.1 Positive-channel peel. If                            with                    , then             
+    5.2 Form tomography. A real form is recovered from basis and pair-sum readings,
+    5.3 Schur boundary memory. For                            , the retained resolvent is         with
+    5.4 Memory kernel. A peeled layer leaves a memory kernel and a forcing term [Theorem]:
+    5.7 Phase reference. With a known real reference , four intensity readings recover , with error at m
+    6.1 Inside, surface, outside
+    6.2 Receiver geometry and the gold metamer
+    6.3 The reflection coordinate
+    6.4 The thinning peel and its back-surface echo
+    Appendix A.15.
+    8.1 The identity
+    8.2 Run 01: the peel shape carries the family
+    8.3 The depth ladder
+
+23351266  Intrinsic Quantum Geometric Tensor
+    1    Introduction and Foundational Underpinnings
+    2      Mathematical Framework and Intrinsic Geometric Structures
+    2.1 The tangent space
+    2.2 The Intrinsic Quantum Geometric Tensor
+    2.3 Riesz–Kato Spectral Projectors
+    3     Spectral Realization of Tangent Deformations
+    4     Parametric Realization (Pullback Structure)
+    4.1 Pullback of the metric and the curvature
+    4.2 Structural statement
+    4.3 Second-order response
+    4.4 The redistribution operator and its flow
+    5     Spectral Lower Bounds on Dissipation
+    5.1 The quantum Fisher information of a moving subspace
+    5.2 The gap limits the driving speed
+
+23351688  Band-Edge Rectification Test
+    Prior art, different mechanism (second-harmonic generation then absorption): On-chip
+
+23493466  Beyond the Event Horizon:
+    20 October 2026
+    Abstract
+    1     Introduction
+    What is claimed, and what is not. The premise that horizon physics involves non-normal operator
+    2      The shape space and its wall
+    2.1     Shape space and its kinetic metric
+    2.2     The wall is a fold
+    3     The transport operator
+    3.1   Definition and block structure
+    3.2   The operator is self-adjoint in its own metric
+    3.3   Real spectrum in the interior
+    3.4   The wall as the Gram observer sees it
+    3.5   The fold unfolds the exceptional point
+    3.6   The operator on the cover: a plain double point
+
+23590925  E D I T I O N V 7 · 2 3 O C T O B E R 2 0 2 6 · PA R T 1 O F 2 · B 1 – B 1 0 0
+    57                 SU
+    70                 BS
+
+23689131  The Offset Speed Limit
+    Abstract
+    1 Rate is weight
+    2 Friction: the price of moving a record
+    3 Where this meets colour, sound and memory
+    References
+
+23690415  What the present must keep, and what it costs to move it
+    Abstract
+    1 Memory: what the present must keep
+    2 The weight between
+    2.1 Every motion of what is kept is a crossing
+    2.2 Metric and curvature from one Hermitian form
+    2.3 Non-normality is connection energy
+    2.4 The gap-power ladder
+    3 Light: the weight read at gap power −1
+    2 Tr( Q − P ) , so along a differentiable path the overlap with the start is k − gt + o ( t ) with
+    4 Knots and loops: order a count forgets
+    5 Where this meets colour, sound, music and time
+    References
+
+23698438  Colour Selects the Leader
+    Abstract
+    Introduction
+    21 Oct 2026, cited not re-run] The trefoil carries the same lesson in a loop:                       
+    Prior art still to settle.
+    Appendix [app:scripts].
+
+23726273  Electron Screening in Metal Deuterides
+    Abstract
+    1    Contribution
+    2    Scope and commensurability
+    3     The electrolysis record as a systematics precedent
+    4     Measurement record and response model
+    4.1   Screening dependence
+    4.2     Selected reported parameters
+    4.3     Systematics and independent characterisation
+    5     Quantitative structure and thermal interpretation
+    5.1     Thermal penetration-factor leverage
+    5.2   Mobilisation and energy accounting
+    5.3   Density powers and the cross-host comparison
+    5.4   Titanium and the plateau
+    6     Measurement of an evolving state
+
+23787997  Non-normality is connection energy,
+    21 October 2026
+    Abstract
+    1   The operator and its two energies
+    2   One product, two halves
+    3    The zero sets, and why odd loops frustrate
+    4    One edge
+    5   The constant
+    6    The scalar shore
+    8     Graph primes between the two books
+    1          Pn      Un (c/2)             Z
+    1        Qn     Un−1 (c/2)            Z0
+    9   Arithmetic primes as connection edges
+    10    The wall
+    11     Records the two books do not keep
+
+23847114  Two Trees in One Ball
+    Abstract
+    4.1 Each step is a boost, and the step back is its inverse
+    4.2 Straight paths add, turns shorten
+    4.3 Garrett's caption, exactly
+    4.4 The turn leaves a rotation: Thomas rotation in the peel coordinate
+    5.1 Freeness from residues, for every length
+    5.2 The Schottky threshold is Γ² > 1/2
+    5.3 Below the line: free, but not discrete
+    7.1 What turns around a knot's loop
+    8.1 Peel ratios that are powers of 2
+    8.2 The boost group is not conjugate to the LPS group
+    8.3 The constants at ln 7, and the ping-pong in Lean
+    8.4 Why the relator polygon has zero area at the axis foot
+    8.5 Which knot commutators turn
+
+23858157  When the Neutrinos Leave:
+    31 October 2026         (version 3.1)
+    Abstract
+    1    The question
+    2    The collision operator as a cut
+    3    New runs of McCormick’s code
+    4     What does not set the threshold
+    5     What survives: the memory of the kept sector
+    6    Where the memory sits
+    Appendix B.14].
+    7     Tests for McCormick’s code
+    8     Relation to other work
+    9    Summary
+    References
+
+23969285  The Weight Between and the Exit Line
+    4 November 2026
+    Abstract
+    1     Introduction
+    2    The chart
+    3     The weight between
+    4 Tr XA ≤ IG (A : B),
+    2 Tr[W (I − C)W C] = 2S, because W and C commute. For the corollary, [H, P ] has two adjoint
+    2 Tr X · S = 2 while |τ̇ | = 4ω. Script s16_weight_between_checks_v2 checks the saturation to
+    4    Opened matter
+    5        The exit ladder
+    5.1      The Hermitian band inside the opened one
+    5.2      An operator that commutes with the half-chain block
+    5.3    The ladder
+    5.4    The exit theorem
+
+23972187  From Geometric Flux to Magnetic Charge
+    Abstract
+    1    From a projector to a physical question
+    2    Conventions and domains
+    3    Projector algebra and derived curvature
+    4    Two charts and the meaning of the integer
+    5    An extension obstruction at the degeneracy
+    6      The electromagnetic bridge
+    6.2   An explicit exterior field
+    7     Charge transfer with an explicit bridge
+    8    The limits of a no-flux argument
+    9     Relation to projector transport and retained information
+    10      Formal verification and reproducibility
+    11     What the checked calculation adds
+    References
+
+24040319  The Volume of the Knot Potential: Decay and Direction on the
+    7 November 2026 (v1)
+    Abstract
+    Prior art: the Mahler measure of Jones against volume is known (Champanerkar–Kofman), as is the dete
+    Prior art to check: sl(N) volume conjectures.
+    References
+    Appendix C. Code
+    Appendix D. Full script list (in the archive)
+
+24210039  What the Neutrino State Must Keep:
+    13 November 2026            (version 10 of When the Neutrinos Leave)
+    Abstract
+    1    The question
+    2    The collision operator as a cut
+    3    New runs of McCormick’s code
+    4     What does not set the threshold
+    5     What survives: the memory of the kept sector
+    6    Where the memory sits
+    Appendix B.14].
+    7    The shear sets the threshold
+    Appendix B.27]. The third-level rate is 1.1013, range [1.0938, 1.1088] over the corners of the two
+    8    Which hidden directions the future reads
+    9    The door in the full collapse
+    2     Gramian direction   0.5134352   0.5079300   +5.505 × 10−3
+

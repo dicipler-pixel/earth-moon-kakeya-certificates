@@ -1,0 +1,124 @@
+THE HYBRID: IMPACT-TRIGGERED FISSION OF A DIFFERENTIATED SHELL
+25 November 2026.  A sketch, with the numbers that make it either work or fail,
+and the observations that would decide it.  Follows B41.
+
+1. THE MODEL IN FIVE STEPS.
+ (1) TARGET.  A differentiated proto-Earth - iron core already separated,
+     silicate mantle above it - rotating with a day somewhere in 2-5 h.  Fast
+     rotation is expected anyway from the last few accretionary impacts.
+ (2) TRIGGER.  An oblique impact: impactor 0.02-0.15 Earth masses at 10-20 km/s,
+     impact parameter of order the Earth's radius.  It delivers BOTH quantities
+     the CMB explosion could not:
+         angular momentum   L ~ m_i v b = 3.8e34 to 1.2e35 (1.1 to 3.3 x present)
+         energy             0.5 m_i v^2 = 3.0e31 to 1.4e32 J
+                            (9 to 40 x the 3.39e30 J needed to reach the Roche limit)
+       Note what this does and does not buy.  Spinning the Earth to a 2 h day
+       needs L = 7.0e34, 2.0x the present total, and gives omega^2 R/g = 0.49.
+       But even at 2 h, co-rotation supports a circular orbit only to 0.49 Earth
+       radii - STILL INSIDE THE PLANET.  At 2.65 h it is 0.28 R_E.  So rotation
+       alone never puts anything in orbit; the orbital angular momentum has to
+       come from the TANGENTIAL IMPULSE OF THE IMPACT ITSELF.  That is the whole
+       point of the hybrid, and it is why no explosion-based version can work.
+ (3) LAUNCH.  Downrange target silicate is thrown out at ~10 km/s tangential.
+       Calibrate: reaching an apogee at the Roche limit (2.8 R_E) needs 9.6 km/s
+       = 86 % of escape; 15.7 R_E needs 10.8 km/s = 97 %; escape is 11.2 km/s.
+       So the ejecta are launched at 86-97 % of escape speed and the Moon forms
+       from the fraction that is a little slow.  That is natural selection for a
+       bound orbit rather than a fine-tuned requirement.
+ (4) ASSEMBLY AND VOLATILES.  The vapour-rich ejecta lose K, Na, Zn, Pb by
+       Rayleigh distillation (this is what the heavy-isotope enrichment of K and
+       Zn requires: 10-100x depletion WITH delta-41K ~ +0.4 permil and delta-66Zn
+       ~ +0.8 permil).  The Moon accretes from TARGET silicate, so its O, Ti, Si,
+       Cr, W are Earth's by construction - no homogenisation needed - and its
+       core is small because the target's iron had already sunk.
+ (5) DESPINNING.  The system starts with 1.5-3x the present angular momentum.
+       The evection resonance removes the excess (Cuk & Stewart 2012), leaving
+       the present 3.44e34.  Without this step the model fails the angular
+       momentum budget; with it, it closes.
+
+2. WHAT THE HYBRID BUYS, AND WHAT IT COSTS.
+   Fixes vs Edwards: the tangential impulse, hence the factor-21 gap in B41.
+   Fixes vs the canonical giant impact: provenance.  The canonical disk is up to
+   70 wt % impactor (Melosh 2014), which is the isotopic crisis; here the Moon
+   is target silicate and the impactor's silicate stays in the target.
+   Costs: it REQUIRES a fast-spinning target and a resonance.  Which means it is
+   not new - it is Cuk & Stewart, Science 2012, "Making the Moon from a
+   fast-spinning Earth: a giant impact followed by resonant despinning", whose
+   own published statement is that a 5 h post-impact day cannot loft enough
+   Earth material and 2-3 h is needed.  Canup (Science 2012) reaches the same
+   chemistry by using a much larger impactor.  Both are the hybrid under
+   different parameter choices.
+   Does NOT fix: the Moon's bulk FeO (see 3.1), the lunar core (3.3), the
+   near/far dichotomy (late and tidal either way).
+
+3. THE OBSERVATIONS THAT WOULD DECIDE IT, ranked.
+
+ 3.1 BULK-MOON FeO TO +-0.5 wt % - the decisive one, and it currently fails.
+     The argument does not need a model.  Every accessible layer of a
+     differentiated Earth has FeO and K moving TOGETHER:
+         ordinary depleted mantle   FeO 8.1 wt %, K normal
+         late-stage residual melt   FeO UP, K UP (this is what KREEP is)
+     The Moon has FeO UP (12-13 wt %) and K DOWN 10-100x.  No single terrestrial
+     layer does both, so "the Moon is a piece of Earth" is not yet consistent
+     with the two best-measured bulk properties.
+     The escape is that the FeO number is the weakest in the file: estimates run
+     8-17 wt %, most say 12-13, but one careful geophysical inversion gives
+     9.4-10.9 with a floor of 8.3, and Warren argues the lunar Mg# may be
+     indistinguishable from Earth's.  If the Moon is really 9-10 wt % and the
+     early upper mantle was similar, the shell picture survives and the K
+     depletion is pure vapour loss - exactly as the model wants.
+     TEST: a dedicated bulk-Moon FeO determination to +-0.5 wt % (existing
+     sample collections plus gravity/seismology inversion), paired with the
+     FeO of the EARLY upper mantle from Archean komatiite source regions.
+     Two numbers.  That is the cheapest decisive measurement in this whole
+     subject, and it decides "Moon = Earth's surface" versus "Moon = Earth's
+     interior" outright.
+
+ 3.2 A NUCLEOSYNTHETIC EXCESS IN EARTH THAT THE MOON LACKS - the discriminator
+     for hybrid against canonical-with-mixing.
+     If the Moon is target silicate only, the impactor's silicate went into the
+     EARTH, so the Earth must carry a Theia signature and the Moon must not.
+     A canonical impact that mixes thoroughly predicts the opposite partition
+     (Moon up to 70 % Theia, Earth 10 %).
+     The required precision: about 2-5 ppm in epsilon-50Ti or epsilon-54Cr to
+     resolve a 1-2 % Theia contribution.  Present data show NO terrestrial
+     anomaly, which means either Theia was isotopically identical (possible if
+     it formed at the same heliocentric distance) or the impactor's silicate is
+     not in the accessible mantle.
+     NOTE THE ASYMMETRY: this test is EARTH-side, not lunar.  No improvement in
+     lunar sample analysis can separate hybrid from well-mixed impact; only a
+     terrestrial anomaly can.
+
+ 3.3 THE LUNAR CORE.  A silicate shell contains no metal, so shell fission
+     predicts a core of essentially zero.  The Moon has 1-2 wt % (outer core to
+     330 +- 20 km, inner core 240 +- 10 km).  So the shed mass must have
+     entrained metal, which constrains how deep the impact mixed.  TEST: the
+     Moon's highly siderophile element pattern against Earth's mantle - does the
+     Moon inherit Earth's HSE depletion (shell signature) or show its own
+     core-scavenging (separate differentiation)?
+
+ 3.4 VOLATILE-DEPLETION GRADIENTS.  A coherent shed blob is vapour-depleted at
+     its surface and less so inside; disk droplets are each depleted uniformly.
+     TEST: does delta-41K / delta-66Zn vary with the inferred depth of the mare
+     basalt source region?  A gradient favours a coherent blob, uniformity
+     favours a disk.
+
+ 3.5 NOT TESTS, though they are often offered as such: identical isotopes,
+     the near-circular orbit, the 5.1 deg inclination, the magma ocean, the
+     fossil bulge, the ancient dynamo.  Every one of them comes out the same
+     under both models (see moon_anomaly_catalogue.txt).
+
+4. WHAT I WOULD DO FIRST.
+   (a) Nail the bulk-Moon FeO.  It is the only measurement that can kill the
+       provenance claim outright, it is cheap, and the current uncertainty
+       (8-17 wt %) is wider than the entire effect being argued about.
+   (b) Do not look for a lunar test of hybrid versus canonical impact.  There
+       isn't one at achievable precision.  The test is a Theia signature in the
+       Earth's mantle, and it needs an order of magnitude better nucleosynthetic
+       precision than exists.
+
+5. STATUS.  Sketch only.  No claim is made that the hybrid is correct; the claim
+   is that it is the weakest version of "the Moon is Earth's skin" that survives
+   the angular-momentum budget, that it is already published as Cuk-Stewart, and
+   that its principal quantitative obstacle is the FeO/K pairing in 3.1, which
+   is a measurement gap rather than a refutation.

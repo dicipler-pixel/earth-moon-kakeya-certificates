@@ -1,0 +1,115 @@
+THE LUNAR ANOMALY CATALOGUE: EVERY WEIRD FACT IN ONE TABLE
+25 November 2026.  Values are the standard measured ones; where a figure is
+model-dependent or disputed it is marked.  Status: E = established, D = debated,
+M = model-dependent.  "Constrains" says what the fact actually bears on, which
+is the column that matters for the pattern.
+
+ ID  FACT                                        VALUE                          STATUS  CONSTRAINS
+ --  ------------------------------------------  -----------------------------  ------  -----------------
+ DYNAMICS AND ORBIT
+ D1  mass ratio                                  Earth:Moon = 81.34:1           E       how it formed
+ D2  size relative to primary                   27.3 % of Earth's radius       E       how it formed
+ D3  comparison                                  largest satellite/primary      E       how it formed
+                                                 ratio except Pluto-Charon
+ D4  eccentricity                                0.0549 (near-circular)         E       dissipative history
+ D5  inclination to ecliptic                     5.145 deg                      E       Laplace-plane history
+ D6  obliquity                                   1.54 deg, Cassini state 2      E       tidal history
+ D7  recession                                  3.82 cm/yr (lunar laser)       E       tidal dissipation Q
+ D8  angular momentum budget                     3.44e34 kg m2/s, 80 % orbital  E       the formation event
+ D9  fossil bulge                                degree-2 shape exceeds the     E       early lunar distance:
+                                                 present equilibrium tide               15-32 Earth radii
+ D10 fossil bulge - implied orbit                a = 15.2-17.8 R_E (25-50 km   M       Moon was much nearer
+                                                 lithosphere), e ~ 0.2; 32 R_E         200-300 Myr after
+                                                 for the later bulge (GBT14)           accretion
+ D11 fossil bulge long axis offset                ~36 deg from the Earth line   E       true polar wander
+ INTERIOR
+ I1  core radius                                 outer-core top 330 +- 20 km    E       bulk composition
+ I2  inner core                                  240 +- 10 km, solid Fe         E       thermal history
+ I3  partial-melt layer above the core           480 +- 15 km, 10-30 % melt     E       thermal history
+ I4  core mass fraction                          ~1-2 % of the Moon             E       formed from silicate
+ I5  present-day core state                      partly liquid (LLR, k2)       E       thermal history
+ I6  moment of inertia factor                    ~0.393 (GRAIL)                 E       density structure
+ I7  deep moonquakes                             700-1,200 km depth             E       tidal stressing
+ I8  bulk density                                 3.344 g/cm3 (Earth 5.514)     E       iron-poor bulk
+ MAGNETISM
+ M1  ancient dynamo field                        20-110 microtesla              E       needs an energy source
+ M2  dynamo epoch                                4.25-3.56 Ga strong;          E       the hardest anomaly
+                                                 <4 microtesla by 3.19 Ga;
+                                                 possibly to ~1 Ga (Tikoo 2017)
+ M3  crustal magnetic anomalies                   up to hundreds of nT;          E       remanent magnetisation
+                                                 magnetised regolith
+ M4  lunar swirls                                albedo markings antipodal to   E       crustal field + space
+                                                 magnetic anomalies                     weathering
+ GEOCHEMISTRY - WHOLE BODY
+ G1  oxygen isotopes                             indistinguishable from Earth   E       made of Earth material
+ G2  titanium isotopes                            indistinguishable from Earth  E       made of Earth material
+ G3  silicon, chromium, tungsten isotopes         indistinguishable from Earth  E       made of Earth material
+ G4  volatile depletion                          K, Na, Zn, Pb low by 10-100x   E       vapour loss
+ G5  heavy-isotope enrichment of volatiles        d41K ~ +0.4 permil;            E       Rayleigh distillation
+                                                 d66Zn ~ +0.8 permil                    (decisive)
+ G6  bulk FeO                                    8-17 wt %, most estimates      M       "top of Earth" vs
+                                                 12-13; one inversion 9.4-10.9;         deeper source
+                                                 Earth's mantle 8.1
+ G7  Mg#                                          ~80 (model), possibly higher   M       same
+ G8  refractory element enrichment                contested; Al2O3 2.5-7 wt %    D       same
+ G9  water                                        trace in apatite and glasses,  E       not bone-dry, but
+                                                 polar ice; bulk still depleted        15-100x poorer than Earth
+ G10 redox state                                  more reduced than Earth        D       formation conditions
+ GEOCHEMISTRY - CRUST AND HEMISPHERES
+ C1  crustal thickness                            ~30 km nearside, ~50 km        E       asymmetry is crustal
+                                                 farside
+ C2  anorthositic flotation crust                 30-50 km, >90 % plagioclase    E       global magma ocean
+ C3  ferroan anorthosite ages                     4.35-4.45 Ga                   E       magma-ocean timing
+ C4  Procellarum KREEP Terrane                    Th to 10-15 ppm, U to ~20 ppm  E       late-stage residuum
+ C5  maria                                        concentrated nearside          E       thin nearside crust
+ C6  high-Ti mare basalts                         TiO2 to ~13-14 wt %            E       ilmenite-bearing
+                                                                                        cumulates
+ C7  Mg-suite rocks                               crust-mantle interaction       E       post-LMO magmatism
+ C8  mantle asymmetry from Chang'e-6 (2025)       NONE - cumulates similar       E       asymmetry is LATE,
+                                                 both sides; crust differs              not accretional
+ C9  South Pole-Aitken basin                      2,500 km, 8 km deep            E       largest impact structure
+ C10 farside crust more magnesian                 CE6 anorthosites higher Mg#    E       lateral transport after
+                                                                                        tidal locking
+ SURFACE AND VOLATILES
+ S1  regolith thickness                           4-5 m maria, ~10 m highlands   E       surface processes
+ S2  space weathering                             nanophase iron, agglutinates   E       surface processes
+ S3  geologically dead                            ~3 Gyr with no major volcanism E       thermal history
+ S4  late heavy bombardment                       possible spike ~3.9 Ga         D       early impact flux
+ S5  polar volatiles                              ice in permanently shadowed     E       delivered, not endogenous
+                                                 regions (LCROSS 2009)
+ COMPARATIVE
+ K1  no exomoon has been detected                 -                              E       nothing yet
+
+WHAT THE TABLE SHOWS, IN FOUR LINES.
+ 1. EVERY whole-body fact (G1-G5, I1-I4, I8, D1-D3) follows from two statements:
+    the Moon is differentiated terrestrial silicate, and it was vaporised.  Not
+    one of them requires material from outside the Earth.
+ 2. The hemispheric facts (C1-C10) are LATE, not accretional.  C8 is the
+    decisive one: the mantle is symmetric, the crust is not.  So the dichotomy
+    constrains tidal history after locking, not the formation event.
+ 3. The frozen-in facts (D9-D11, M1-M3) constrain where the Moon was and how
+    fast it spun: 15-32 Earth radii within 200-300 Myr of accretion.
+ 4. NOTHING in this table discriminates fission from impact.  What discriminates
+    is the energy and angular-momentum budget of the event itself, which is not
+    a lunar observable at all.
+
+THE THREE GENUINELY UNEXPLAINED ITEMS, ranked.
+ U1  M2, the dynamo.  20-110 microtesla from a 330-km core for 0.7-3 Gyr is the
+     least comfortable fact in the table.  A convecting 330-km core should not
+     sustain an Earth-strength field that long; the candidate drivers
+     (precession, mechanical stirring by impacts, core crystallisation) are all
+     problematic and none is demonstrated.
+ U2  G6, bulk FeO.  If the Moon is 12-13 wt % FeO against the mantle's 8.1, it
+     is NOT a sample of Earth's upper mantle.  But the range is 8-17 and one
+     careful inversion lands at 9.4-10.9, so this is suggestive, not decisive.
+     It is the single measurement that would settle "surface or interior".
+ U3  C1/C4, why the hemisphere asymmetry has the sign it does.  The 2025 tidal
+     model works but is not the only survivor.
+
+CORRECTION TO AN EARLIER NOTE IN THIS DIRECTORY.  moon_anomaly_pattern.txt said
+the fossil bulge implies the Moon froze "in a closer, faster state" without
+numbers, which invited the reading that it formed near the surface.  The
+published inversions give 15-32 Earth radii (D10), i.e. much closer than today's
+60 but nowhere near contact.  The fossil bulge therefore does NOT support a
+formation at a few Earth radii, and the "born just above the surface" reading of
+fission is not what the shape evidence says.

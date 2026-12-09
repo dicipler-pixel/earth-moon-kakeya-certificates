@@ -1,21 +1,36 @@
-# The Weight Between and the Exit Line — code and proofs (v5)
+# The Weight Between and the Exit Line — code and proofs (v6)
 
-Jeromie Beasley, 4 November 2026; revised 30 November 2026.
+Jeromie Beasley, 4 November 2026; revised 1 December 2026.
 
 This archive holds everything behind the numbers and the machine-checked steps of the paper
-*The Weight Between and the Exit Line*. The paper itself (PDF) and its web edition (HTML) are
-uploaded as separate files beside this archive.
+*The Weight Between and the Exit Line*. The paper itself (PDF) is uploaded beside this archive.
+This archive carries no HTML edition; the PDF is the deliverable.
 
-**What is new in v5.** The paper's one open step is closed. §5.5 now derives the entanglement
+**What is new in v6.** A referee read of v5 found two defects, and the consolidation was added.
+(1) Equation (3) was missing the $(d\xi)^2$ in the numerator; it is restored. (2) Lemma 5.8 now
+defines $\psi_\lambda$, the half-chain vector whose Fourier kernel is $F_\lambda$, which v5 used
+without definition. (3) Section 5.6 now names the two steps that were asserted without proof in the
+first version of the argument. (4) A new Section 5.7 states what the derivation closes and what it
+does not: it answers Statement 26.1 of the companion VOTKP manuscript, and the question in that
+manuscript's Section 29.1, for the cut-edge family; it does not identify those levels with a measured
+peel ladder, and it does not claim completeness. (5) The same section records that the branch-exchange
+identity $\Gamma\Gamma'=\tfrac12$ is a relation in the chart (VOTKP Section 25.1) and is *not*
+realised by the measured peel archive: of 3,570 steps to $Z=85$, the eight outside the wall have no
+partner in their own element, closest miss 8.4 per cent. (6) A bibliography entry for the VOTKP
+manuscript, recording that the deposited version 2.9 contains neither the exit line nor the Petermann
+factor, so the citations are to version 3.4A.
+
+**What was new in v5.** The paper's one open step is closed. §5.6 now derives the entanglement
 ladder from $T_R$: the Schwarz--Christoffel rectangle of the hidden-band curve (Lemma 5.5), the
 biorthogonal Bloch mode (5.6), its endpoint quantisation (5.7), the half-chain Cauchy sum giving the
 level of $C_R$ (5.8), and the third-kind period identity that fixes the phase as the Abel image of
 $z_0=-v/w$ (Theorem 5.9). `scripts/s19_period_identity.py` evaluates the five period quantities by
 direct quadrature at six gapped points and checks the identity in both forms. `notes/exit_ladder/`
-holds the working note behind §5.5 with every identity and number, including a check script that
-independent code reproduces. Nothing in the paper now rests on a numerical agreement; the remaining
-scope statement, that the argument covers the cut-edge family and not the whole spectrum of $T_R$,
-is carried in the paper's Scope paragraph.
+holds the working note behind §5.6 with every identity and number, including a check script that
+independent code reproduces. No statement about the ladder now rests on a numerical agreement; the
+finite-block census exit remains a numerical result, with the controls the status table records.
+The remaining scope statement — the argument covers the cut-edge family, not the whole spectrum of
+$T_R$ — is carried in the paper's scope subsection.
 
 ## Layout
 
@@ -27,7 +42,8 @@ is carried in the paper's Scope paragraph.
 | `outputs/` | The printed results of the scripts from the reference run quoted in the paper. |
 | `figures/` | Figure `fig09_exit_ladder_v2` (PNG and PDF) used by the paper, made by `scripts/fig09_exit_ladder_v2.py`; `fig09_exit_ladder` is the earlier figure, made by `scripts/fig09_exit_ladder.py`. |
 | `lean/votkp/` | The author's Lean file `VOTKP/MatterDisk.lean` (Lean 4 v4.34.1, Mathlib v4.34.1). Build with `lake build` inside `lean/votkp/`. |
-| `notes/exit_ladder/` | The working note behind §5.5 (`abel_step.md`, `.tex`, `.pdf`) with `abel_step_checks.py` (the exact algebraic proof, plus a 200-point sweep), `tR_spectrum.py` (independent diagonalisation of $T_R$ and the four-point check of $\lambda_j=j\tau+i\eta$), `ladder_check.py`, `structure_probe.py` (a recorded dead end) and `tail_probe.py`. |
+| `notes/mirror_test.py`, `notes/mirror_test.md`, `notes/peel_v1_1.json` | The branch-exchange test and the peel data it runs on. The data file is the element table of the deposited peel table v1.1 (doi:10.5281/zenodo.24432624), extracted verbatim from its embedded JSON, elements to $Z=85$ only; `python3 notes/mirror_test.py` runs from the package root and needs nothing outside it. |
+| `notes/exit_ladder/` | The working note behind §5.6 (`abel_step.md`, `.tex`, `.pdf`) with `abel_step_checks.py` (the exact algebraic proof, plus a 200-point sweep), `tR_spectrum.py` (independent diagonalisation of $T_R$ and the four-point check of $\lambda_j=j\tau+i\eta$), `ladder_check.py`, `structure_probe.py` (a recorded dead end) and `tail_probe.py`. |
 | `lean/formal_suite/` | The imported formal suite `MatterGas` (matrix-block theorems for the weight between), prepared with OpenAI tools for the formal development of *Matter, Then On Down* and kept as imported. Build with `lake build` inside `lean/formal_suite/`. Its `formalization_status.md` refers to audit files that are not in this archive; see `lean/formal_suite/AUDIT_ARTIFACTS_NOT_INCLUDED.md`. |
 
 ## Running the scripts
@@ -65,7 +81,7 @@ Reference environment: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, SymPy 1.14.0, 
 | Theorem 3.1(1), idempotent case with no Hermiticity | `idempotent_cross` | `MatterDisk.lean` |
 | Theorem 3.1(2), order and size | `boundary_bounds`, `boundary_le_local_defect`, `local_defect_le_quarter` | `MatterGas/Boundary.lean` |
 | Theorem 3.1(5), trace zero iff no cross block | `boundary_trace_zero_iff` | `MatterGas/Boundary.lean` |
-| Theorem 4.1, every square block is the compression of an idempotent | `arbitrary_block_idempotent` | `MatterGas/Boundary.lean` |
+| Not stated as a paper theorem: every square block is the compression of an idempotent (a supporting lemma, stronger than what the paper needs) | `arbitrary_block_idempotent` | `MatterGas/Boundary.lean` |
 | Proposition 4.2, final equivalence `1 + u²/p = 2 ⇔ p = u²` | `exit_line` | `MatterDisk.lean` |
 
 The Cayley domain for complex ratios, the commuting operator (Theorem 5.2) and the exit-ladder
@@ -78,11 +94,14 @@ are not in this archive (`lean/formal_suite/AUDIT_ARTIFACTS_NOT_INCLUDED.md`).
 Proved: the weight-between theorems, the offset speed limit, the Petermann line, the hidden
 Hermitian band, the entrywise commuting operator, the conditional crossing (any ladder of the
 stated form crosses the rim all at once), the exact crossing of the proposed phase on the
-Petermann line (both directions), the domain lemma 0 < s < 1, and the dimer limit. Measured on
-low-index edge levels at 200 sampled points (600 selected levels): the ladder form
-`ε_j = jΔ + iθ` with its elliptic spacing and Abel phase, and independently, the census
-rotation of plain blocks against that phase. Open: deriving that ladder analytically for the
-coupled chain.
+Petermann line (both directions), the domain lemma 0 < s < 1, the dimer limit, and the ladder form
+`ε_j = jΔ + iθ` with its elliptic spacing and Abel phase for the cut-edge family (Theorem 5.9),
+which is the derivation that Statement 26.1 of the VOTKP manuscript leaves open. Measured on
+low-index edge levels at 200 sampled points (600 selected levels) as an independent check: the same
+ladder; and, independently, the census rotation of plain blocks against that phase. Verified for the
+peel archive: that no outside-wall step has a branch-exchange partner (`notes/mirror_test.py`).
+Not claimed: completeness of the cut-edge family inside the spectrum of $T_R$, and the identification
+of these levels with a measured peel ladder.
 
 ## Licence
 

@@ -39,7 +39,7 @@ def levels(v,u,L,w=1.0,nlev=9,tail=40):
     for i in np.argsort(np.abs(ev))[:4*nlev]:
         r=R[:,i]; r=r/np.linalg.norm(r)
         if np.abs(r[-tail:]).max()>1e-8: continue      # must decay away from the cut
-        nu=r.conj()@C@r                                # biorthogonal Rayleigh quotient
+        nu=r.conj()@C@r                                # quotient r^*Cr, kept only because res below validates it
         res=np.linalg.norm(C@r-nu*r)
         if res>1e-6 or abs(nu)<1e-13 or abs(1-nu)<1e-13: continue
         out.append((ev[i].real, np.log((1-nu)/nu), res))

@@ -1,0 +1,154 @@
+Merged salvage list
+===================
+2026-11-23. Deduplicated across the seven accepted catalogues of swarm smwtdjt8u
+and my own ranking, reordered where the members' evidence disagreed with mine.
+"Votes" = how many independent catalogues nominated the item without conferring.
+Every citation below was either opened by me or checked by a member whose other
+citations I verified.
+
+1. THE SOFT-SECTOR TRANSPORT FIELD  (votes 3: linear algebra, normal forms,
+   cross-domain)
+   Cite: 10.5281/zenodo.22080702, section 2, Theorem 1 and Remark 2 (spectrum
+   {cos^2 v, 1}); paper/notes/kakeya_field_two_branches.txt (corrected).
+   Why first: it is the only item on this list that is new mathematics rather than
+   recovered bookkeeping. On the corrected operator the dominant direction e_p is
+   blind to the syzygy equator; the subdominant e_v carries the fold and has
+   exact persistence |cos v1 cos v2 cos dp + sin v1 sin v2|^2 and a smooth line on
+   the equator (gap sin^2 v is maximal there).
+   First action: write the standalone derivation with three regimes stated
+   separately - smooth separated soft line at syzygy, fold of dPhi at syzygy,
+   spectral coalescence at the poles - and do not reuse the refraction chain.
+
+2. THE GATE-6 CENSUS DROP-IN, AND WHAT IT REFUTES  (votes 2)
+   Cite: 10.5281/zenodo.21918464, section 3 (Gates 1-2), section 7 Open Problem 1,
+   Conjecture 3.1 and Theorem 4.1; drop-in census_closure_v5.tex + KAKEYA-
+   CENSUS-03.py + gate6_out.json, dated 17 August, never integrated (v4 is 13
+   August). Reran here: byte-identical, 0.17 s.
+   Why: it answers a published open problem AND produces the regime where the
+   capacity is not flat, which is a numerical refutation of Conjecture 3.1's
+   universality; Theorem 4.1 survives only where its flatness input holds.
+   First action: insert the drop-in with the proposition restricted to the coarse
+   window (two exceptions in cell 6), and state the conjecture's fate explicitly.
+
+3. THE SCOPE-SPLIT REFRACTION PROPOSITION  (votes 3: bookkeeping, normal forms,
+   measurement)
+   Cite: June draft section 5.3 (finite interface); paper/notes/refraction_vs_fold.txt
+   (corrected identity sqrt(R) sin psi sin v = p_phi/sqrt(2E), exponent k, fitted
+   2.01; orbit measurement sin psi = 0.546 at all six crossings).
+   Why: a true mechanism was dropped because its overextended application died;
+   splitting the two recovers the mechanism without the false claim.
+   First action: one page, two hypotheses (finite jump; rotationally symmetric
+   weighted metric), one boxed exclusion (nothing about the Newtonian orbit), the
+   figure-eight only as a false control.
+
+4. STATEMENT-FIDELITY LINT BESIDE THE AXIOM AUDIT  (vote 1, highest credibility
+   value)
+   Cite: .scratch/lk/LIMITATIONS.md:12-14; .scratch/lk/MixedIntake/AK_original.lean:64
+   (below_floor_excluded : forall p q, 9p < 16q -> 9p < 16q, proved by fun p q h => h);
+   scripts/AuditKakeyaBridges.lean.
+   Why: 127/127 theorems can pass an axiom allowlist while one of them restates its
+   hypothesis. The two audits answer different questions and only one exists.
+   First action: extend the audit to all 14 modules, add a substantive/bookkeeping/
+   control column per paper claim, and make a non-progress detector for forall x, P -> P
+   with this declaration as its regression case.
+
+5. PRE-REGISTERED KILL GATES  (vote 1)
+   Cite: 10.5281/zenodo.22986657, russell-rebuild/scripts/check_charts_v1.py:2-6
+   (conditions K1-K4 fixed before the run) and the reported Mars failure
+   f = 0.00589 > 5q/4; 10.5281/zenodo.22080702, section 8 Proposition 13
+   (prediction recorded before the unequal-mass test).
+   Why: the only discipline in the corpus that ever produced a *published* negative.
+   First action: before the next search (two free generators), commit the three
+   kill conditions and ship the output even if a headline claim fails.
+
+6. CLEAN-ROOM CONTRACT VALIDATORS IN THE RELEASE PATH  (vote 1)
+   Cite: research/epoch-contract/verify_ak.py and verify_earth_moon.py; absence of
+   any call from repro/verify_release.py (verified: the file never names them).
+   Why: they separate partial success from qualification on the published contracts.
+   First action: wire both into verify_release.py with the three present examples as
+   expected-rejection regressions, labelled "public-contract checker", never
+   "official verifier".
+
+7. RECONNECT THE 11+4 ADVERSARIAL SUITE  (vote 1)
+   Cite: repro/legacy_dag/verify_engine.py; repro/verify_release.py calls only
+   check_all.py (verified: no mention of verify_engine).
+   Why: the corpus already rejects eleven arithmetic controls and four graph
+   corruptions; the release runs none of them. Reran: 11 rejected in 3.1 s.
+   First action: call verify_engine.py in the full runner and fail unless every
+   named corruption is rejected.
+
+8. MACHINE-READABLE PROVENANCE WITH A RELEASE TEST  (vote 1)
+   Cite: 10.5281/zenodo.21978567 (Atlas) and card set v7 B1-B207,
+   10.5281/zenodo.23590925; the manual reconciliation in V2's appendix.
+   Why: the manual version kept 72 records from becoming 72 papers and kept
+   overlapping counts from being summed. It is the layer most likely to vanish.
+   First action: provenance.json with artifact hash, revision, status,
+   superseded_by and counting domain; a release test rejecting any proof that
+   depends on a quarantined statement or sums overlapping domains.
+
+9. A SECOND COVERAGE SEMANTICS FOR EVERY COMPRESSED COVER  (vote 1)
+   Cite: repro/legacy_dag/earth_families.py:195-245; the two traversals of the
+   six-addition certificate (9,955,864 memoised; 48,206,948 without).
+   Why: a DAG that agrees with itself proves nothing about the universe it claims.
+   First action: extract the flat audit as a standalone checker and call it beside
+   every DAG checker; for larger covers use two genuinely different recursions.
+
+10. THE A2/A3 PATH ATLAS, AND THE OPTIC-AXIS EXACT LOOP  (votes 2: normal forms,
+    measurement)
+   Cite: 10.5281/zenodo.22080702, section 5 Proposition 8 and section 13 item 3
+   (the cusp prediction); 10.5281/zenodo.22543487, section 4 Theorem 6 (the
+   convergence-order-to-exact-expansion loop); the attribute file
+   .ultramath/smwtdjt8u/m5/verify_normal_forms.py (A3 gives exponent 8 on y = 0,
+   exponent 4 on x = 0).
+   Why: the fold insight converted one exponent into a theorem; the cusp is the
+   smallest extension that makes a new prediction, and it is path-dependent.
+   First action: derive the exact coincidence equations for unequal masses,
+   eliminate to a polynomial for the axis coordinate, and test the printed
+   candidates a^2 = 5/7, 2/7 at m = (1,2,3) by exact substitution.
+
+
+UPDATED 2026-11-23 after the eighth catalogue (enumeration and search)
+----------------------------------------------------------------------
+Two additions from that catalogue, both with stop conditions, which the earlier
+ten lacked:
+
+11. EXTEND THE ILP-WITNESS / TRANSVERSAL RECURSION FROM SIX ADDITIONS TO SEVEN
+    Cite: paper/paper1/earth_moon.tex:511-577 (the six-addition theorem and its
+    two traversals; 168,592,708,201 labelled sets).
+    First action: freeze the witness supplement, reuse the 120/24/351 seeds and
+    run the memoised cover at depth 7 with the branching rule unchanged; ask ILP
+    only for a new colouring or signature at an uncovered T, verify every added
+    witness edge by edge, then rerun with a second traversal.
+    Stop condition: zero uncovered sets at |A| <= 7 under two independently
+    counted traversals; otherwise publish the named uncovered branch, never a
+    negative claim.
+
+12. PORT THE FIRST-ESCAPE COVER TO THE OTHER DECLARED CORES
+    Cite: repro/legacy_dag/EXECUTION_REPORT.md:79-96 (the 30 one-entry label
+    mutations and the changed-orientation core); the calibration-core version at
+    manuscript/earth_moon_kakeya_epoch_v2.tex:603-641.
+    First action: run the cheap singleton driver on each declared core with a
+    core-specific positive extension control, emit independently checked duals or
+    a completing witness, then attempt two-fixed-plus-one-free at T = empty.
+    State X_q explicitly and use the disjoint class counters from the outset.
+    Stop condition: every class matches a fraction-free recomputation; every
+    putative completion is rank-checked; no finite slope cutoff.
+
+Consensus note: three independent catalogues (cross-domain, enumeration, and my
+own reading) converge on Gate 6 as the single most valuable revival, and for the
+same reason each time - it answers a published open problem, refutes an overbroad
+published conjecture, and needs only an insertion plus a corrected statement.
+
+Honourable mentions, not in the top ten: adjugate/mod-p curvature certificates
+(10.5281/zenodo.22543487 section 4); tensor-first transport with the rank-one
+hypothesis checked (10.5281/zenodo.21799194 section 9.1); the interleaved SCREEN
+pilot; crystal-optics degeneracy certification; backporting the rejection-aware
+gate to Tesla and Russell; the pruning counterexample trace
+(OperatorFirst/KakeyaSeedingControl.lean).
+
+What changed from my earlier ranking: I had put the census gate first. Three
+independent catalogues nominated the soft-sector field, and it is the only entry
+that is new mathematics rather than editorial recovery, so it goes first and the
+census gate second. The statement-fidelity lint moves up from nowhere to fourth on
+the strength of the tautology finding: a formal layer that certifies 127 theorems
+and cannot say which of them has content is a liability, not an asset.

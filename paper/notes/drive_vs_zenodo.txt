@@ -1,0 +1,65 @@
+Google Drive "dicipler downloads" against Zenodo
+================================================
+2026-11-23. The folder was listed through Drive's public embedded folder view
+(no credentials, no connector) and the 49 files of "disciplers current papers"
+were downloaded and hashed.
+
+WHAT THE FOLDER CONTAINS
+  Top level, 11 entries: 6 subfolders and 5 loose files (four arXiv PDFs and one
+  video sample). Recursing three levels reaches 4,861 files, but most of them are
+  in "New folder", which is a saved web page (2,808 files of page assets) and not
+  source material. The version archives are "sept 26 updates" (573 files),
+  "oct 26 updates" (830), "nov 26 updates" (421).
+
+"DISCIPLERS CURRENT PAPERS", 49 FILES
+  32 are byte-identical (MD5) to files already in the Zenodo corpus. So that
+  folder is a sync of the deposited set, not an independent copy: provenance is
+  confirmed cryptographically for two thirds of it.
+  15 are earlier versions, each superseded by a later Zenodo record:
+    VOTKP v2.1 pdf/html/md/zip      -> v2.9, 10.5281/zenodo.23340757
+    iqgt_grassmannian_v6 pdf/zip    -> v7.2, 10.5281/zenodo.23351266
+    nonnormality_is_connection_energy_v7.pdf -> v15, 10.5281/zenodo.23787997
+    screening-SCREEN-PROG-03.pdf    -> SCREEN-PROG-04, 10.5281/zenodo.23726273
+    Two Trees in One Ball v2, v3    -> v4, 10.5281/zenodo.23847114
+    blkhole_v2_final.pdf, bh_paper_v8_5_1.pdf/html,
+    bh_mixer_v1.html, bh_v8_5_code_and_sources.zip
+                                    -> bh_paper_v10, 10.5281/zenodo.23493466
+  2 are not papers at all: CURRENT_PAPERS_20261011.md and _20261013.md, which are
+  a curated inventory of the current set with sizes and MD5s. They are the most
+  useful files in the folder.
+
+TWO THINGS THE INDEX FILES EXPOSED
+  1. A version, not a record. 10.5281/zenodo.22804072 (17 September, v7 of
+     "Non-Normality Is Connection Energy") exists and is published, but it does
+     not appear in a Zenodo search: it is an older version of the concept whose
+     latest version is 23787997. Zenodo returns only the latest version by
+     default, so its absence is expected, not a gap.
+  2. A record the corpus was missing. 10.5281/zenodo.24403983 (20 November),
+     "Count Me as One, with the Dirac Anchor Recovered: The Figure-Eight Knot,
+     the Trefoil's Turn and One Trace Ladder, joined to APS Rulers, the Chiral
+     Seed and a Signed Boundary Test", carries no ORCID on its creator entry, so
+     the ORCID search that built the corpus never returned it. Searching by name
+     finds 43 records; the ORCID search finds 42. The file set is now 43 records,
+     the new one fetched, MD5-verified against the record and added to MANIFEST
+     and INDEX.
+
+KNOTINFO CHECK ON THE NEW RECORD'S PREMISE
+  The paper's arithmetic premise is that two quadratics, z^2 - z + 1 and
+  z^2 - z - 1, split Thurston's gluing equation for the figure-eight knot on its
+  symmetric slice, and that the trefoil's Alexander walls are roots of the first.
+  KnotInfo (database_knotinfo 2026.11.2) gives
+    trefoil 3_1    : Alexander polynomial 1 - t + t^2, determinant 3
+    figure-eight 4_1: Alexander polynomial 1 - 3t + t^2, determinant 5,
+                      hyperbolic volume 2.0298832128
+  Both are consistent with the premise and the relation between them is exact:
+  1 - t + t^2 is z^2 - z + 1 in the variable t, so its roots are the primitive
+  sixth roots of unity and lie on the unit circle; and if z solves z^2 - z - 1
+  then z^2 solves 1 - 3t + t^2, since ((1 +- sqrt 5)/2)^2 = (3 +- sqrt 5)/2. So
+  the two quadratics are tied to the two knots through Alexander polynomials, and
+  the squaring is the bridge. This checks the arithmetic input, not the Lean
+  claims of that paper, which were not rebuilt here.
+
+WHAT REMAINS UNPULLED
+  The three update archives and "New folder" were listed but not downloaded: they
+  hold the version history (1,800+ files) rather than sources needed now. If a
+  particular older version matters, its id is in .scratch/drive_tree.json.

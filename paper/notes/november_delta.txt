@@ -1,0 +1,181 @@
+NOVEMBER 2026: WHAT IT ADDS, WHAT IT DROPS
+==========================================
+Consolidated sheet, 2026-11-23. Basis: the 43 local Zenodo records, twelve of them
+October (8-31 Oct) and eight November (1-22 Nov), read in full or in package form;
+per-record audits from swarm smwtemxcc (six accepted) plus my own checks. Grades are
+literal: ADDED / UNCHANGED / NARROWED / ABSENT (no claim either way) / BROKEN.
+"Absent" is never a retraction.
+
+-------------------------------------------------------------------------------
+1. THE EIGHT NOVEMBER RECORDS
+-------------------------------------------------------------------------------
+23969285 (5 Nov) Opened Matter / boundary census
+  ADDS: X_A = C_AB C_BA positive and bounded by 1/4; X_A and X_B share their
+  positive spectrum; operator-norm stability with a certified margin; X_A below the
+  local defect |C_A - C_A^2|; for Slater states four times tr X_A bounds the Gaussian
+  mutual information below with a sharp constant; the signed boundary offset
+  tau = log det(I - C_A)/det C_A with its speed bound.
+  RELATION TO OCTOBER: the NAME "the weight between" is October's (23690415 section
+  2, where it is the projector-motion decomposition V = PV(1-P) + (1-P)VP). The
+  November object is different. Name continuity, new mathematics - a reader could
+  easily take them for the same quantity, so any citation must say so.
+  DROPS: October's ordinal/zero-entropy machinery and the atlas cards on it are
+  absent, no claim.
+
+23972187 (5 Nov) Geometric flux to magnetic charge
+  ADDED: a 17-theorem Monopole.lean building the curvature from Lean's actual deriv
+  operator (hasDerivAt_proj_comp, then berry_curvature_from_derivatives); exact
+  normalised-flux theorems; north/south charts and a no-continuous-axis-extension
+  result; a conditional bridge F_B = kappa f^* Omega, Phi_B = 2 pi kappa deg f;
+  charge-record countermodels.
+  UNCHANGED: Omega_theta_phi = sin(theta)/2 and the integer 1 were already IQGT
+  Appendix B. New proof route, not new theorem - not superseded.
+  ABSENT: October's random saturation tests, external measured maps, Riesz-Kato and
+  bath machinery.
+  SCOPE, stated by the paper: "The companion code does not construct that bundle,
+  its transition-function winding, or its Chern class."
+
+24040319 (7 Nov) The volume of the knot potential
+  ADDED: the vacuum disk G(z) = (z-w)/(z-conj w) with an exact 120-degree rotation
+  law; the bowl series and an unfitted volume law (median 0.076 percent on 12,954
+  knots, negative control 1.3 percent); nearest-the-vacuum root selection (31/31,
+  Spearman 0.995); PARI integer flattenings with branching, exact Chern-Simons in
+  454 of 454 runs against a 1-of-79 null; the CKK potential read from a PD drawing
+  (64 placements tested, one rule survives); the decay-direction polynomial P_K
+  (79/79 top roots, 13/13 drawing independence); Jones climb/turn statistics; the
+  sl(N)-line HOMFLY regression; a spanning-tree polynomial Q with Q(1) = det on
+  1,846 of 1,846 alternating knots; an imported surfaceology reproduction.
+  NOT NEW, though it reads new: the threshold Gamma^2 = 1/2 is Two Trees v4
+  Theorem 5.3; the Mahler-measure line is prior art the paper cites.
+  DROPS: October's knot censuses beyond the reused data are absent, no claim.
+
+23858157 (1 Nov) and 24210039 (14 Nov) The neutrino papers
+  These are ONE paper revised: 14 November says "version 10 of When the Neutrinos
+  Leave" and repeats the 1 November abstract opening verbatim.
+  NEW DEPARTURE: no October record mentions neutrinos or McCormick. The object of
+  study is McCormick's simulation, cited at his own DOIs (23808376 v1.0,
+  24129915 v1.1).
+  ADDS: connection energies on the single kept link (18||[L,L*]||^2 = kappa^2 k^2/3,
+  and k^2 kappa_1^2/3 + 4k(kappa_2-kappa_1)^2 with split rates); sound-speed cut
+  weight E_B = k/sqrt3; five collapse runs with kill lines fixed before the runs;
+  the exact kappa > 2k/pi onset; eleven shear/flux thresholds giving an offset near
+  linear in link rapidity at 1.10 +- 0.01; readout-Gramian ranking; reversed-history
+  controls; full-GR shifts to 5.5e-3; the multigroup split-link identification.
+  NARROWED WITHIN NOVEMBER: "One reading survives every run" is narrowed when the
+  frozen memory form fails split collisions; "closure ... exact" becomes quantified;
+  R_nu independence becomes "nearly, not exactly".
+  EVIDENCE GAP: the package ships 17 Lean files (8 modules + 9 false controls) with
+  76 theorem/lemma declarations and zero sorry, matching the PDF's counts, but no
+  .olean, no build log and no kernel replay, while the PDF asserts a build at commit
+  5b7b5cb that compiles every module and replays every proof.
+
+24282998 (16 Nov) Flock of balls on the field
+  ADDS: travelling-field dynamics (links carry travel time, faces scatter in
+  transit, light booked between balls and gaps); two graded hypotheses (tunnelling
+  by sech(kappa delta), per-ball clock 1/z); a 384-cell locking hunt with a Kuramoto
+  positive control; shared-mode spectra; a retarded-push instability with an
+  effective one-step delay.
+  DROPS: the electron-sea projector and its census, offset-speed, energy-ledger and
+  bond-current readouts - model replacement, not retraction.
+  INTERNAL CORRECTION: v1 says "1,920 ball pairs with different free rates"; v2 says
+  1,728 and names the 192 equal-rate mirror pairs it excludes. I recounted from
+  sweep2.jsonl: 1,920 pairs, 1,728 with different rates, 0 agreeing in both windows,
+  closest miss 0.020844, max book error 1.39e-11. v2 is right.
+  Also: an arm-arm face-sign defect found and partly repaired in v2, while the
+  shipped mixer/white pages and the clip still use v1.
+
+24403983 (20 Nov) Count Me as One / figure-eight knot, 70 pages
+  ADDS: a Lean-checked map joining Thurston's two symmetric gluing branches,
+  Riley's defect, trefoil and figure-eight monodromies, Alexander polynomials and
+  A-polynomial ramification; the trefoil signature walls as solutions of the
+  figure-eight edge equation; chiral-eta results; the BHL +-2 trefoil-surgery test.
+  NOT NEW: the figure-eight volume, signature walls, torus-knot rho windows, the
+  golden/Alexander-root link and the Apery/Catalan factor are all October's.
+  THE TWELVE "BROKEN" CLAIMS ARE CHAT CLAIMS: the paper's own provenance says Part II
+  was assembled from recovered old chats. No October DOI claim is retracted.
+  CHECKED BY ME: phi0 - M positive through degree 128; gluing and golden residuals
+  0; phi^10 + phi^-10 = 123 exactly.
+  WEAKER THAN OCTOBER: no independent rerun of the D25/CMaO builds, the combined
+  Lean project is not shipped whole, no preregistration.
+
+24432624 (22 Nov) Periodic table of elemental peels v1.1
+  UNCHANGED: the peel step and reflection (VOTKP Theorem 8.1); the wall
+  z > 3 + 2sqrt2 iff Gamma^2 > 1/2 (Two Trees Theorem 5.3, the Schottky threshold);
+  the scalar connection-energy ratio (NN v15 section 4).
+  ADDS: the two-coordinate element address; the H-At wall census (3,570 steps, 8
+  outside, all eight first openings of a noble-gas core); the anion-rung census (53
+  of 65 baseline rungs outside); noble-core strand crossings; the Ag-Si cutoff
+  window; two-face uniqueness; optical/DFT/Russell readings; the francium
+  prediction; heavy-anion checks.
+  CHECKED BY ME: the 3,570/8 census reproduced exactly from the pinned archive, with
+  the eight being Li, Be, B, C, Na, K, Rb, Cs; over all 118 elements the same
+  computation gives 5,714, so the Z <= 85 restriction must travel with the number.
+  The NIST archive is byte-identical to October's (SHA-256 75e67478...f62c).
+  REPLAYABLE, unlike the neutrino package: LoopWall.lean compiles with core Lean in
+  77 s (exit 0); OpeningMap exceeds 300 s.
+
+-------------------------------------------------------------------------------
+2. CROSS-CUTTING (from the reviewed cross-cutting draft, checked where possible)
+-------------------------------------------------------------------------------
+October method families that DO NOT RETURN in November, each "absent, no claim":
+  permutation coboundary expansion and Hamming-native witnesses (23245792);
+  the gyromorph band-edge rectification protocol (23351688);
+  the electron-screening measurement design (23726273);
+  the positive-map colour leader and Schrodinger colour metric (23698438);
+  the specialised non-normality branches - Ihara-Bass, Pincherle, Klyachko,
+  elliptic-curve primes, Koide (23787997);
+  quaternion-tree ping-pong and Schottky discreteness (23847114);
+  bath-driven dissipative-cost calculations (23351266);
+  Kerr/ringdown and four-body rigidity walls (23493466);
+  Thomas-Fermi peel asymptotics and supervised periodic-group classification
+  (23340757).
+
+The portable core that DOES continue: the Smith/peel coordinate; projector and cut
+accounting; the offset and weight bounds; the connection-energy identity. Everything
+else in October is either specialised to a problem November does not touch or is a
+measurement design that no November paper picks up.
+
+What is new as a KIND of work in November, not just a new result:
+  - auditing someone else's computation (McCormick's code, at his DOIs);
+  - per-claim grading with five named grades and preregistered kill lines;
+  - Lean modules built around actual derivatives rather than stated formulas;
+  - discrete censuses over pinned public archives (NIST) as evidence.
+
+-------------------------------------------------------------------------------
+3. WHAT NOVEMBER NARROWS OR CORRECTS (not retracts)
+-------------------------------------------------------------------------------
+  - Flock: 1,920 -> 1,728 pairs, with the 192 mirror pairs named.
+  - Neutrino: "one reading survives every run" -> conditional; "closure exact" ->
+    quantified; R_nu "independent" -> "nearly, not exactly".
+  - Count Me as One: 201 theorems / 16 controls -> 280 / 25 at commit 3a4902cc;
+    twelve BROKEN chat claims replaced; "the gluing formula of DT-O5 is not proved
+    here"; positivity bounded at q^128, not all degrees.
+  - No October DOI claim is explicitly retracted anywhere in the eight records.
+
+-------------------------------------------------------------------------------
+4. WHAT ACTUALLY NEEDS DOING NEXT
+-------------------------------------------------------------------------------
+Ordered by what it unblocks. Nothing here is speculative; each item has a named file
+or record.
+  1. Ship the November Lean build evidence. The neutrino package asserts a build at
+     commit 5b7b5cb with kernel replay and ships neither .olean nor a log. Copy the
+     arithmetic supplement's pattern: a CI job, a gate script, saved logs.
+  2. Ship the combined knot Lean project whole. Count Me as One names theorems from
+     cmao_combined_lean but does not deposit it, so no reader can re-elaborate.
+  3. Fix the Flock packaging split. v1 pages and the clip are still shipped beside
+     v2 while v2 changes the numbers; either rebuild them from v2 or label them
+     superseded in the README.
+  4. Attach the definition to the 3,570. State Z <= 85 explicitly next to the number,
+     or a reader who counts all elements gets 5,714 and concludes error.
+  5. Say plainly that "the weight between" names two different objects (October's
+     projector decomposition, November's X_A = C_AB C_BA).
+  6. Decide the peel-wall question. My certificate (paper/notes/peel_certificate/)
+     shows the peel's own 2x2 objects never give a nonzero W+1 nilpotent; either
+     exhibit the intended W and certify it with the script, or record v15 unchanged.
+  7. Give the Open Questions a home. November introduces at least five (the Flock's
+     law of motion for the ball field; the a1^2+a2^2=1 axis relation; the cusp hunt;
+     the reduced monodromy; conical refraction at trajectory level). They are
+     scattered across abstracts and appendices; one page collects them.
+  8. Keep the December boundary visible. Every November paper grades its own novelty;
+     a short "what changed" note per deposit, like the Flock's v1->v2 entry, would
+     stop the next audit from having to reconstruct it.

@@ -199,7 +199,7 @@ $(\star)$ asserts only that $\eps$ is \emph{affine} in the Abel coordinate, with
 fixed by \eqref{eq:ratio}, and no elliptic integral has to be evaluated. Second, $(\star)$ has sharp consequences, re-tested here from an
 independent finite-section implementation (\texttt{ladder\_check.py}, built from the Fourier
 coefficients of $P$ rather than from the paper's script; $w=1$, blocks of 100 and 200 cells, $\nu$ the
-biorthogonal Rayleigh quotient $r^*C_Rr$): $\Rea\eps_j/\Delta$ is an integer to $10^{-4}$, so there is
+quotient $r^*C_Rr$, not the biorthogonal one, which for a complex-symmetric block pairs with $r^{\mathsf T}$; the value is kept only because the right-eigenpair residual is checked with it): $\Rea\eps_j/\Delta$ is an integer to $10^{-4}$, so there is
 no real offset; $\Ima\eps_j=\theta$ on the inner levels, better than $10^{-7}$ for $|j|\le2$ and
 degrading towards the rim ($10^{-6}$ at $|j|=3$, $10^{-3}$ at $|j|=4$, where $\nu$ lies within
 $10^{-10}$ of $0$ or $1$); and the spacing reproduces $2\pi K'/K$ to a relative

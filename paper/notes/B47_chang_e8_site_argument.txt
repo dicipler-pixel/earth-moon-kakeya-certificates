@@ -1,0 +1,118 @@
+B47  ARGUMENT FOR MOVING CHANG'E-8's SEISMOMETER OFF THE SOUTH POLE TO A WESTERN
+     NEARSIDE SITE.  A draft, with the numbers that carry it.
+25 November 2026.  Follows B44 (which phases pin the core) and B46 (the fleet).
+Numbered B47 provisionally.
+
+THE CLAIM.  A seismometer at the lunar south pole adds almost nothing to the
+measurement that would settle the lunar core radius.  A seismometer at a
+western nearside site (roughly 45-60 deg W) turns that measurement from marginal
+into decisive.  If only one of the two can exist, the nearside one is worth
+several times more.
+
+1. WHAT THE MEASUREMENT IS, AND WHAT STOPS IT.
+   B44 established: the core radius is pinned by PcP travel times at two
+   well-separated epicentral distances, because one distance cannot separate
+   reflector depth from mantle velocity.  The signal is large - moving the core
+   radius from 330 to 414 km shifts PcP by 21.5 s (381 to 414 by 8.5 s), against
+   a single-arrival pick error of about 0.5 s.
+   The instrument is not the limit.  THE LIMIT IS KNOWING WHERE THE MOONQUAKE
+   WAS.  An epicentral-distance error delta produces a travel-time error
+   delta/v, and with v = 7.5 km/s that is 0.13 s per km.
+
+2. THE ERROR CHAIN, COMPUTED.
+   Location uncertainties below are 1-sigma horizontal, from a linearised
+   inversion with 0.5 s arrival picks, for a deep moonquake at (0, -30, 800 km)
+   - and travel-time error is the worst-case case where the location error lies
+   along the source-station arc:
+       configuration                    horiz 1-sig   arc err   travel-time err
+       Apollo four only                 364 km        14.9 deg      48.5 s
+       Apollo + FSS                      61 km         2.5 deg       8.1 s
+       Apollo + FSS + POLAR Chang'e-8    52 km         2.1 deg       6.9 s
+       Apollo + FSS + WESTERN Chang'e-8  20 km         0.8 deg       2.7 s
+       Apollo + FSS + WESTERN + Chang'e-4 19 km        0.8 deg       2.5 s
+   Read against the 21.5 s signal:
+       Apollo alone            48.5 s > 21.5 s  ->  CANNOT DECIDE, by a factor 2.3
+       Apollo + FSS             8.1 s          ->  marginal; cannot resolve 381
+                                                   from 414 (8.5 s signal)
+       Apollo + FSS + pole      6.9 s          ->  still marginal
+       Apollo + FSS + WEST      2.7 s          ->  8:1 on 330-vs-414, 3:1 on
+                                                   381-vs-414.  DECISIVE.
+   So the polar station buys a 12 % improvement in an already-marginal number.
+   The western station buys a factor of 3, and crosses the threshold.
+
+3. WHY, IN ONE GEOMETRIC SENTENCE.  AZIMUTHAL DEGENERACY.
+   From a typical near-equatorial moonquake nest at (0, -30), the bearings are:
+       A15  48 deg     A16 102 deg     FSS 175 deg
+       polar Chang'e-8  179 deg  <-- 3.7 deg from FSS
+       western (-5, -45) 251 deg <-- 76 deg from FSS
+       western (10, -55) 251+ deg <-- 117 deg from FSS
+   The Apollo array is compact: all four stations lie between 48 and 115 deg, a
+   294 deg gap.  FSS begins to fill it.  A SECOND STATION AT THE SAME BEARING
+   adds nothing to azimuthal coverage, and the pole is within 4 deg of FSS's
+   bearing for the great majority of the nearside nests, because both are
+   reached from a nearside source by a roughly southward path.  A western
+   nearside site is nearly orthogonal to FSS as seen from those nests.
+
+4. WHAT THE WESTERN STATION ALSO BUYS.
+   (a) A NEAR station.  At (-5, -45) it sits only 15.8 deg from that reference
+       nest, giving strong depth leverage; Apollo is at 33-46 deg.
+   (b) AZIMUTH FOR THE NEARSIDE, which is where the moonquakes are.  Almost all
+       deep moonquake nests are nearside; a western nearside site is on the
+       same hemisphere and hears them directly rather than through a long
+       farside path.
+   (c) DIRECT-TO-EARTH COMMUNICATIONS.  A nearside site needs no relay
+       satellite; the polar site needs one (Chang'e-7 flies a dedicated polar
+       relay).  That is an engineering simplification, not a complication.
+
+5. THE HONEST COUNTERARGUMENTS, AND WHAT THEY COST.
+   (a) CHANG'E-8 IS AN ILRS PRECURSOR.  Its mission is resource utilisation and
+       station technology demonstration at the south pole; the seismometer is a
+       minor payload.  Moving the LANDER is not on the table, and this note does
+       not ask for it.
+       WHAT WE ASK INSTEAD: that the seismometer fly as a separate, small,
+       deployable package - a piggyback on any nearside delivery, a penetrator,
+       or a CLPS-style rideshare - rather than as part of the polar lander's
+       fixed payload.  The instrument is small; the site is what matters.
+   (b) THE POLE IS THERMALLY EASY, THE NEARSIDE IS NOT.  Polar sites have benign
+       temperatures and near-permanent illumination; equatorial sites have
+       14-day nights.  BUT CHANG'E-4 ALREADY SURVIVED NEARSIDE-CLASS NIGHTS ON
+       THE FARSIDE for many lunations with RHUs and batteries.  This is a solved
+       problem, not a new one.
+   (c) CHANG'E-7 IS ALREADY AT THE POLE, SO WHAT DOES A SECOND ONE ADD?  It adds
+       a second instrument type and years of additional life - genuinely useful
+       for local seismicity and for the surface environment.  It does not add
+       geometry, and geometry is the scarce resource for the core question.
+   (d) THE SCHEDULE MAY MISS FSS ANYWAY.  FSS launches 2026 (CNES) to 2027
+       (JPL) and lives >=4.5 months.  Chang'e-8 is ~2028.  THEY MAY NOT
+       OVERLAP.  This cuts both ways: it is an argument for a nearside station
+       that is up EARLY, not for one that is up late.
+       The saving grace: deep moonquakes are REPEATERS at fixed nests, so an
+       event recorded by Apollo in 1975 and by a new station in 2028 is
+       effectively the same source.  Simultaneity is not required for the
+       source geometry - only for calibration, and calibration is the thing
+       this whole measurement is short of.
+
+6. THE ONE THING THAT MUST ACCOMPANY ANY NEW STATION.
+   The 330 vs 365-381 km dispute is not about data quantity, it is about
+   whether the stacked energy peaks are phases or scattered noise (B44).  A new
+   station at a new distance settles that automatically, because the phase
+   arrives at a predicted time that the old controversy never tested.  But it
+   only works if the Apollo waveforms are digitised, clock-calibrated and
+   instrument-response-corrected to the same standard.  That is a data-archive
+   job costing a small fraction of a lander, and it is the highest
+   value-per-dollar item in the whole programme.
+
+7. SUMMARY OF THE ASK.
+   - Do not move the Chang'e-8 lander.  Move the SEISMOMETER, or fly it
+     separately, to roughly 45-60 deg W on the nearside.
+   - If that is impossible, the next best third leg is Luna 27 at SPA, accepting
+     its 2028-2030 schedule risk.
+   - Fund the Apollo archive calibration either way.
+   - Judge every proposed station by one number: its bearing from FSS as seen
+     from the deep moonquake nests.  Anything within 20 deg of 175 deg is
+     redundant for the core question, however good the instrument.
+
+STATUS.  Draft for the person to redact.  The location-error numbers are from my
+own linearised inversion (0.5 s picks, uniform 7.5 km/s); they are order-of-
+magnitude correct and should be replaced by a proper 3-D ray-tracing inverse
+before this goes to any agency.

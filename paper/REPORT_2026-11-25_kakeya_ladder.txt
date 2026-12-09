@@ -1,0 +1,226 @@
+ARITHMETIC KAKEYA: THE TWO-RAIL LADDER CANNOT REACH 67/40
+Session report, 25 November 2026.  Jeromie Beasley project.
+Everything below is either proved here, verified by exact computation in this
+session, or quoted from a named source.  Claims are labelled; nothing is
+promoted from "checked numerically" to "proved".
+
+
+1. THE PROBLEM AND THE MODEL
+
+The Epoch FrontierMath arithmetic Kakeya problem asks for a finite X in Z^2 with
+a + b != 0 for every nonzero (a,b) in X, such that for every finite G in Z^2,
+|(1,-1).G| is at most max_{x in X} |x.G| raised to the power 67/40 = 1.675.
+The best known exponent is gamma = 1.6751308706 (Katz-Tao); the benchmark's own
+easier construction scores 7/4 = 1.75.
+
+The project works in the tensor-tower ("literal box") model.  A construction is:
+  - vertices (i,r), i = 0..b-1, r = T or B (two rails);  n = 2b;
+  - labels are nonzero integer pairs (a,c) with a + c != 0, the coordinatewise
+    admissibility condition; a label acts at a vertex by a x_v + c y_v;
+  - edges: for each cut i there are two rail edges (top and bottom) carrying ONE
+    shared label X_i, and each column has a rung edge with its own label;
+  - a disclosure (a "single-site generator") at a vertex imposes a x_v + c y_v = 0
+    with its own label;
+  - FORCING: from the row space U of all rows, whenever the difference
+    functional x_v - y_v lies in U, adjoin x_v and y_v.  The object COMPLETES if
+    U reaches the full coordinate space.  A gain is productive only if adjoining
+    x_v and y_v raises the rank, which needs q_v not identically zero on the dual.
+  - score = (number of edge rows + number of disclosures) / (n - |T|), with the
+    initially known set T empty throughout this report.
+
+A completing object with score S proves the exponent S.  So a construction with
+S <= 67/40 answers the benchmark.
+
+
+2. THE HEADLINE RESULT (proved, and verified numerically from both sides)
+
+THEOREM (ladder impossibility).  Take the full [b,2] ladder: all b-1 cuts
+present, both rails, all b rungs, and r disclosures at distinct vertices with
+arbitrary admissible integer labels.  If the object completes, then
+
+      r >= b + 1,
+
+and consequently its score satisfies
+
+      (3b - 2 + r) / (2b) >= (4b - 1)/(2b) = 2 - 1/(2b) >= 7/4
+
+for every b >= 2.  Since 7/4 = 1.75 > 67/40 = 1.675, NO two-rail ladder reaches
+the cap, at any length and with any number of disclosures.
+
+PROOF (one step, no forcing).  Let K be the initial dual, the annihilator of all
+rows, and let D be the subspace of K consisting of the "doubled" vectors, those
+with h(T_i) = h(B_i) for every column i, writing h = p(1,-1) + q(1,1).
+  - every rung row vanishes identically on D: it reads
+    h_i (p(T_i) - p(B_i)) + (q(T_i) - q(B_i)), and both differences are zero;
+  - every cut row collapses to x_i (p_{i+1} - p_i) + (q_{i+1} - q_i);
+  - a disclosure at either vertex of column i collapses to q_i + g p_i.
+So D IS the dual of the path on b vertices with the b-1 cut labels as edge rows
+and the r disclosures as site rows.  Completion drives K to zero, hence D = 0,
+hence that path's rows span 2b dimensions, hence (b-1) + r >= 2b, i.e. r >= b+1.
+If only c of the b-1 cuts are present the same line gives r >= 2b - c.
+
+SHARPNESS.  r = b+1 completes for every b >= 2, at score 2 - 1/(2b), so the
+bound is exact and the smallest score any ladder attains is 7/4 at b = 2.
+
+CONSEQUENCE.  The two-rail ladder is not a route to the benchmark at all.  It is
+an impossibility theorem, not a search target.
+
+
+3. THE THRESHOLD
+
+r_0(b) = b + 1 for every b >= 2, where r_0 is the least number of disclosures
+for which some placement and labelling completes.
+  - lower bound: the theorem above;
+  - upper bound: an explicit integral family with r = b+1 that completes, with
+    rank 4b-1, dual dimension 1 and one productive gain;
+  - exact values: r_0(2) = 3, r_0(3) = 4.
+Every score a ladder can reach is therefore 2 - 1/(2b): 1.75 at b=2, 1.875 at
+b=4, 1.9167 at b=6, and increasing toward 2.
+
+
+4. THE ELEMENTARY CASES, KEPT BECAUSE THEY CARRY THE MACHINERY
+
+(a) r = 3, every b >= 3: NO for every placement of three distinct disclosures
+and every admissible rational labelling.  Proof: an end-column dual barrier
+(p = 1, q = -x on both vertices of an end column, zero elsewhere) forces a
+disclosure in each end column with a label not parallel to the cut; the system
+is tight (rows N = 3b+1 and cycle rank b-1 give N + beta = 2n), so a completion
+has independent rows, dual dimension b-1 and exactly b-1 productive gains; the
+tight-step equality leaves an UNDISCLOSED CORNER as the only possible first
+target; forceability there equalises the cut prefix and the interior disclosure
+slope; then BOTH p and q vanish at that corner on the original dual, so the
+proposed first gain would raise rank by zero.  The endpoint-only placements give
+all cuts equal, a post-gain dual equal to the explicit subspace
+F = {s_0 = s_J = 0, all d_i = 0} of dimension b-2, on which every vertex with
+vanishing p also has vanishing q: forcing stalls with a nonzero dual.
+
+(b) r = 4, every b >= 6: NO.  Superseded by section 2 (which gives b >= 4), but
+its PEELING LEMMA is the useful tool for other shapes: projecting a completing
+system onto the complement of a set of columns replays every gain legally, so
+deleting whole columns from a completing ladder leaves a completing ladder on
+each remaining segment, and each cut into the segment contributes two
+disclosures of one common slope, one at each vertex of the end column.
+
+(c) n = 4, three disclosures, score 7/4: completes.  The [2,2] box with three
+disclosures is a LEGAL copy-rule object with admissible labels.  This corrects
+Paper 2 section 8, which calls 7/4 "a property of an inadmissible object": the
+paper's particular four-vertex topology is inadmissible (its two axis-1 edges
+carry different labels), but the SCORE 7/4 is attained by a legal object.
+
+
+5. WHAT THE LITERATURE DOES AND DOES NOT GIVE
+
+Farnamfar, "Sharp optimality of 11/6 for literal ladder constructions"
+(Zenodo 10.5281/zenodo.23337952) and "Sharp colour bounds and structural
+obstructions for three-direction sums-differences constructions"
+(Zenodo 10.5281/zenodo.23385419), both October 2026, work in a THREE-DIRECTION
+framework: Definition 2.1 admits only the labels {0, A, B, C} with A = (1,0),
+B = (0,1), C = (1,1), and the entropy translation takes the maximum over
+exactly those three directions.  His Theorem 5.1 (double-path) then gives
+m + r >= 2N, i.e. r >= b + 2, hence score >= 2, for a completing [b,2] ladder.
+That is stronger than r >= b+1 -- but only for three labels; his Lemma 5.2 runs
+in the lattice {0, <e0>, <e1>, <e0+e1>, P} and uses the three-direction
+structure essentially.  This project's model allows every admissible integer
+pair, and the general-label constant is 2 - 1/(2b), not 2.
+
+So: his three-label theorem does not imply ours, ours does not imply his, and
+neither is a corollary of the other.  Where the two overlap (three labels) his
+result is stronger.
+
+Also relevant, and the author's own: the Lean repository
+dicipler-pixel/arithmetic-kakeya-finite-bridges (28 October 2026, Lean 4.33.0,
+127 theorems, 0 sorry, kernel replay and axiom audit in CI) contains the
+machine-checked CUT OBSTRUCTION, completion_has_independent_cut_rows: if an
+admissibly labelled system completes, then every nonempty cut that starts
+unknown keeps two surviving labels with nonzero determinant.  For the ladder
+that is the end-column barrier of section 4(a) generalised to every cut, and
+the record should cite it there rather than present that step as new.
+
+
+6. HOW IT WAS CHECKED
+
+All arithmetic exact (integers, sympy Rational, Fraction).  No floating point in
+any decision.
+
+Ladder theorem, lower bound:
+  - r = 3: exhaustive at b = 3 over all 20 placements and all 390,625 labellings
+    from the slopes {-3,-2,-1,0,1} -- 7,812,500 cases, zero completions; then
+    5,000,000 random trials each at b = 4,5,6,7,8,9, zero.
+  - r = 4: 8,000,000 random trials each at b = 6,7,8,9,10,12, zero.
+  - The load-bearing algebraic lemma of the r=3 proof (forceability forces the
+    cut prefix and the interior disclosure slope to agree) was checked exactly
+    at b = 3 over every slope in {-2,...,3}: 229,500 forceable configurations,
+    none violating the conclusion.  With the two end-cut hypotheses dropped the
+    lemma is FALSE, so those hypotheses are load-bearing.
+  - The proofs themselves are symbolic and uniform in b; the searches are
+    falsification only.
+
+Ladder theorem, sharpness: my own code, 1,500,000 random trials at each b:
+      b=2: r=2 -> 0 completions;         r=3 -> 104 in 300,000
+      b=4: r=4 -> 0;                     r=5 -> 440
+      b=5: r=5 -> 0;                     r=6 -> 422
+      b=6: r=6 -> 0;                     r=7 -> 287
+      b=7: r=7 -> 0;                     r=8 -> 245
+  Both directions confirmed at five values of b, and the completions found match
+  the explicit family.  Detection control: the same code finds the known b=3
+  completions, so a null result is not a dead detector.
+
+Member replays, run here before acceptance: the r=3 verifier passes 2,504 exact
+identities; the r=4 verifier passes 9,375 exact base controls and 0 survivors
+over all C(2b,4) placements for b = 6..12; the threshold construction passes
+direct primal exact-Q rank and witness checks at b = 2,3,4,6.
+
+
+7. WHAT IS NOT ESTABLISHED
+
+  - Nothing about the exponent outside this family.  The arithmetic Kakeya
+    conjecture is open; this report says nothing about it.
+  - Nothing about other tower shapes.  The theorem is about two-rail ladders
+    with a single shared label per cut.  Multi-level towers, [L,3] boxes and
+    every other shape are untouched, and the peeling lemma is the tool to try
+    on them.
+  - b = 4 and 5 with exactly four disclosures: undecided by the r=4 argument,
+    and irrelevant, since 7/4 and 1.7 are above the cap.
+  - The r=3 and r=4 proofs are special cases of the theorem and are kept only
+    as the elementary cases and as the source of the peeling lemma.
+
+
+8. CORRECTIONS MADE TO THE PROJECT RECORD TODAY
+
+  1. Paper 2 section 8: "the score is a property of an inadmissible object" is
+     false; 7/4 is attained by a legal [2,2] box with three disclosures.  The
+     sentence needs narrowing in both twins (arithmetic_kakeya.txt and .tex),
+     which means a PDF rebuild and a re-hash of the Zenodo package.
+  2. The q40 README said "the q = 40 frontier is CLOSED".  Only the tight end
+     (the (28,40,3) ladder) is closed; the m >= 41 slices of [20,2]/[2,20] are
+     not.
+  3. A note in the q40 directory claimed the (28,40,3) ladder closure was "a
+     corollary of Farnamfar Theorem 1.2(3)".  It is not: his labels are three,
+     ours are all admissible pairs.  Corrected in farnamfar_scope.txt.
+  4. The same note then called the ladder "the cheapest live family".  That is
+     now retracted by section 2 above: the family cannot reach the cap at all.
+  5. The end-column barrier in the r=3 proof is a special case of the author's
+     own Lean cut obstruction and should be cited as such.
+
+Method note worth keeping: in the r=3 round, ten independent swarm members
+produced the same proof and ALL TEN compared only the s-coefficients of a row
+relation that lives in 2b independent coordinates.  The conclusion was right,
+the derivation was not, and agreement among them was worth nothing.  What
+settled it was an exact check of the lemma over 229,500 configurations.
+
+
+9. WHERE THE FILES ARE
+
+  paper/paper2/q40/ladder_impossibility.txt    the theorem of section 2 (primary)
+  paper/paper2/q40/general_ladder_no.txt       r = 3, every b (elementary case)
+  paper/paper2/q40/general_ladder_r4_no.txt    r = 4, b >= 6 (elementary case)
+  paper/paper2/q40/farnamfar_scope.txt         what Farnamfar does and does not
+  paper/paper2/q40/swarm_round2_status.txt     the runs, and the ten-member error
+  .ultramath/smwvm2b17/m6/general_ladder_no.md r = 3 proof, repaired, reference
+  .ultramath/smwvtw5j8/m8/path_projection_solution.md   the ladder theorem
+  .ultramath/smwvtw5j8/m9/r4_no_b_ge_6.md      r = 4 proof with the peeling lemma
+  .ultramath/smwvtw5j8/m11/threshold.md        r_0(b) <= b+1 construction
+
+Reproduce the searches: .scratch/m6check/ladder.c (r = 3),
+.scratch/m6check/ladderR.c (r from the command line), both compiled with
+gcc -O2; exact replay on any candidate, never modular arithmetic alone.

@@ -1,0 +1,71 @@
+ONE DISCIPLINE, TWO FIELDS: CUT-SPANNING AS AN EXCLUSION PRINCIPLE
+Methods note, one page.  25 November 2026.
+
+The two benchmark papers in this programme - Earth-Moon colouring and arithmetic
+Kakeya - are unified not by a shared object but by an evidence discipline: state
+an admissible class, find one sharp invariant that excludes a whole sub-class,
+certify the exclusion exactly, and name the measurement that would overturn it.
+This note records one instance of that discipline outside mathematics. It is
+offered as illustration. It is not a theorem, and nothing below is a corollary of
+anything above.
+
+1. THE TWO STATEMENTS.
+
+   (A) THE CUT THEOREM (Lean, arithmetic-kakeya-finite-bridges,
+       KakeyaCutCompletion.completion_has_independent_cut_rows).  Let S be a
+       nonempty finite cut that starts unknown, and suppose every nonzero cut
+       restriction is admissible.  If the configuration completes under the
+       forcing process, then there are two generators i and j with
+               det( restriction_S(row_i), restriction_S(row_j) )  !=  0.
+       A cut that carries only one direction leaves a rank deficiency no forcing
+       order can repair.
+
+   (B) THE AZIMUTHAL GAP (lunar seismic network design).  A surface network
+       determines a hypocentre only if its station bearings, as seen from the
+       source, span two dimensions.  The deficit is measured by the largest
+       azimuthal gap.  From a near-equatorial deep moonquake nest the bearings
+       are A15 48 deg, A16 102 deg, Farside Seismic Suite 175 deg; a proposed
+       polar station sits at 179 deg - 3.7 deg from the FSS - and a western
+       nearside station sits at 251 deg, 76 deg away.  The first adds a
+       direction already present; the second supplies the missing one.
+
+2. WHY THEY HAVE THE SAME SHAPE.  Both are spanning conditions across a
+   partition: a cut of vertices, or a partition of stations by bearing.
+   Completion or determination requires two independent directions to survive
+   the partition, and the failure is quantified - by a 2x2 determinant in (A),
+   by an angular gap in (B).  In (A) the consequence is that the configuration
+   cannot complete; in (B) it is that the hypocentre is not located, and with
+   it the measurement that depends on the distance.
+
+3. WHERE THE ANALOGY STOPS, AND IT STOPS EARLY.  The seismic design matrix is
+   not the Kakeya row system.  Restriction to a cut is a linear map on a row
+   space; bearing coverage is a nonlinear function of source position.  Statement
+   (B) is a working rule of geophysics, not a proved theorem, and no theorem of
+   one field follows from the other.  The rhyme is exact at the level of
+   "two directions or nothing".  It is inexact everywhere below that.
+
+4. WHAT THE EXAMPLE ACTUALLY BOUGHT.  Applied to a live controversy it produced
+   a quantitative exclusion rather than a slogan: a proposed mechanism for lunar
+   formation fails by a factor of 21 in specific angular momentum - 2.6e11
+   against 1.2e10 m^2/s, equivalently 40.7 km/s of tangential launch against the
+   1.9 km/s a rotating Earth supplies - and independent of that, the provenance
+   claim fails by a factor of two in bulk FeO against an Earth value known to
+   +-0.1 wt %.  Each exclusion was one inequality, reached before any
+   simulation, and each named the measurement that would overturn it: the lunar
+   core density, and bulk-Moon FeO to +-0.5 wt %.  That is the same order of
+   operations as r >= b+1 for the two-rail ladder, which replaced a sixteen-agent
+   enumeration with one line.
+
+5. LIMITS, STATED SO THE NOTE CANNOT BE OVER-READ.  The lunar exclusion has a
+   factor of 21 margin but a factor of three uncertainty in the source-location
+   errors feeding the seismic argument; it has no formal certificate, no exact
+   replay and no kernel check.  It is an illustration of the discipline, not an
+   instance of the certification.  Calling it "certified" would repeat an error
+   this programme has already had to correct once, when a branch-visit count was
+   quoted as a configuration count.
+
+6. THE ONE-SENTENCE CLAIM THIS SUPPORTS.  The same pattern - admissibility
+   class, one sharp invariant, an exact exclusion, then a named measurement -
+   was applied to a problem in the physical sciences and produced a checkable
+   exclusion and a specific observational proposal; that is evidence the pattern
+   is a method, and it is the only claim it supports.

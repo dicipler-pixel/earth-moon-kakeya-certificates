@@ -1,0 +1,114 @@
+B46  THE LUNAR SEISMIC FLEET: TIMELINES, INSTRUMENTS, AND WHICH SITES ACTUALLY
+     SPREAD IN LONGITUDE.  ONE FINDING CUTS AGAINST THE PLAN.
+25 November 2026.  Follows B44.  (Drafted as B45; renumbered B46 at the person's request.  There is no separate B45.)
+
+1. THE TABLE.
+ mission      flag  launch (window)      landing site            seismometer(s)
+ ------------------------------------------------------------------------------
+ Chang'e-4    CN    2018-12 (flying)     Von Karman, 45.4S 177.6E  LSM on Yutu-2
+                                         (farside, SPA)             rover
+ Chang'e-7    CN    2026 (planned)       Shackleton rim, ~89S      Lunar Seismometer
+                                         (south polar)              (LS) on lander
+ Chang'e-8    CN    ~2028 (planned)      south polar region, ~88S   seismometer
+                                                                    (secondary sources)
+ FSS          US    2026 (CNES) to       Schrodinger basin,        VBB (vertical) +
+              +FR   2027 (JPL page)      ~75S 132E (farside,        SP (triaxial)
+                                         ~500 km from the pole)
+ Luna 27      RU    2028-2030 (slipped   South Pole-Aitken basin,   one of 15
+                    from 2027-28)        ~70S ~180E (TBD)           instruments
+ ------------------------------------------------------------------------------
+ CHANG'E-4 NOTE: the first farside seismometer ever, and still the most
+   "spread" site on the Moon.  Low-sensitivity rover instrument, short duty
+   cycle, but real data already returned.
+ CHANG'E-7 NOTE: 21 payloads (18 by some counts), six international, including
+   a RUSSIAN lunar dust and electric-field probe.  Launch mass 8.2 t;
+   orbiter + lander + rover + hopping probe + polar relay satellite.
+ LUNA 27 NOTE: ESA withdrew in April 2022, so the instrument complement is
+   uncertain; launch has slipped twice.
+
+2. INSTRUMENT SPECS, as far as they are published.
+ FSS   VBB: French CNES/IPGP, the InSight flight spare, adapted for lunar
+           gravity.  VERTICAL COMPONENT ONLY.  Sensitivity 2e-10 m/s^2/rtHz
+           over 0.1-1 Hz; "smaller than a single hydrogen atom".  14 cm
+           diameter cylinder.
+       SP : UK (Kinemetrics with Oxford and Imperial), TRIXIAL, less sensitive
+           but three components.
+       Suite: ~45 kg, 40 cm cube, own solar power and own comms, >= 4.5 months
+           continuous, survives lunar night.  Not deployed on the ground - it
+           sits atop the lander, which is acceptable on the Moon because there
+           is no atmosphere to rock the lander.
+       Lander: SERIES-2 (Draper), CLPS task order CP-12.
+ Chang'e-7 LS: a lunar seismometer on the lander.  THE BANDWIDTH, SENSITIVITY
+       AND COMPONENT COUNT ARE NOT PUBLISHED in any source I could reach
+       (Wang et al. 2023, Natl. Sci. Rev. 11, nwad329 lists it without figures).
+ Chang'e-8 : seismometer confirmed only by secondary sources; specification
+       unknown.
+ Luna 27   : "seismic activity" among 15 instruments; type and specification
+       unknown.
+
+3. GEOMETRY: THE ONE THING THAT MATTERS FOR PINNING THE CORE RADIUS.
+ The Apollo cluster is compact.  Stations A11, A12, A14, A15, A16 span
+   latitude -9.0 to +26.1 deg and longitude -23.4 to +23.5 deg;
+   the largest separation between any two of them is 46.9 deg.
+ Epicentral distance from each Apollo station to each new site (deg):
+                       A11   A12   A14   A15   A16
+   Chang'e-4           129   128   129   160   123
+   FSS / Schrodinger    94   101    99   125    88
+   Chang'e-7 (pole)     88    86    85   115    80
+   Chang'e-8 (pole)     87    85    84   114    79
+   Luna 27 (SPA)       108   105   105   136   100
+ So every new site pairs with the Apollo cluster across 79-160 deg of
+ epicentral distance.  That is precisely the >90 deg lever arm the
+ core-radius inversion needs, and Apollo alone cannot supply it.
+
+4. THE FINDING THAT CUTS AGAINST THE PLAN.
+ CHANG'E-7 AND CHANG'E-8 ARE BOTH AT THE SOUTH POLE.  Their separation is
+ about 1-2 deg, so as seismic stations they are effectively THE SAME SITE.
+ They add time coverage, redundancy, and a second instrument type - but they
+ add essentially NO new geometry.  Two stations planned five years apart at
+ the same place do not make a network.
+
+ WHAT IS ACTUALLY SPREAD, ranked by how much new geometry it adds:
+   1. Chang'e-4 (177.6E, 45.4S)  - already there, weakest instrument
+   2. Luna 27 (SPA, ~180E)       - if it flies, and if it slips again, nothing
+   3. FSS (132E, 75S)            - funded and built, launch 2026-27
+   4. Chang'e-7 and Chang'e-8    - same place; count them once
+ A genuine network needs three sites spanning the Moon, e.g. Apollo-archive
+ nearside + FSS at 132E + SPA at 180E.  The pole is a poor choice for
+ geometry: every polar site is ~90 deg from every equatorial one, so two
+ polar stations carry almost the same information.
+
+5. THE INSTRUMENT-LEVEL CATCH ON FSS.
+ Its VBB - the sensitive one - is VERTICAL ONLY.  That is fine for PcP, which
+ is a P phase and is the phase B44 identified as the direct measure of the
+ core radius.  It is NOT fine for ScS, which needs horizontals.  The
+ triaxial SP is far less sensitive.  So FSS's decisive contribution is
+ VERTICAL PcP AT 88-125 DEG, and the phase plan should be built around that
+ rather than around ScS.
+
+6. WHAT TO ARGUE FOR, CONCRETELY.
+ (a) FSS is the only funded instrument with both the sensitivity and the
+     geometry, and it has a 4.5-month life.  Everything should be aimed at
+     getting PcP picks from it, at distances where an Apollo station saw the
+     same event.  That is a re-analysis of 1977 tapes against 2026 data, and
+     it needs the Apollo waveforms to be digitised and archived - which they
+     are, but the calibration is the hard part (that is the Garcia/Weber
+     dispute in miniature).
+ (b) Chang'e-8 should not go to the pole if the goal is seismology.  Moving it
+     to, say, the western nearside or the equatorial farside would convert a
+     redundant station into a third leg of a real network.
+ (c) Luna 27 at SPA would complete the triangle.  Its schedule is the least
+     reliable element.
+
+STATUS.  Table built, geometry computed, three unverified items flagged
+(Chang'e-7 LS spec, Chang'e-8 seismometer spec, Luna 27 seismometer type).
+The load-bearing conclusion is finding 4: two polar stations are one station.
+
+SOURCES.  CNES FSS project page (VBB 2e-10 m/s^2/rtHz over 0.1-1 Hz; launch
+June 2026; >=4 months; 40 cm, 45 kg; Schrodinger).  NASA JPL FSS mission page
+(launch 2027; vertical VBB = InSight spare; SP by Kinemetrics/Oxford/Imperial;
+>=4.5 months; CP-12).  NASA release (arrival 2026; Schrodinger ~500 km from the
+south pole).  Wang et al. 2023, Natl. Sci. Rev. 11, nwad329 (Chang'e-7 payload,
+LS on lander, Shackleton rim).  Gunter's Space Page and GlobalSecurity
+(Chang'e-7 21 payloads, 8.2 t, Russian dust/electric-field probe).  Roscosmos /
+launch listings (Luna 27, 15 instruments incl. seismic, SPA, NET 2028-2030).

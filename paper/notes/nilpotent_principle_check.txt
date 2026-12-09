@@ -1,0 +1,51 @@
+The nilpotent principle: what I could verify of the ISCO/peel comparison
+=======================================================================
+2026-11-23. Checked against the local corpus, not from the message's summary.
+
+VERIFIED IN v15 (10.5281/zenodo.23787997, 30 October), verbatim
+  - "Where the trace form vanishes on a real traceless pair the operator is a
+    nonzero nilpotent: the wall of the spinning key, of critical damping and, in an
+    explicit encoding, of Koide's lepton relation, which there reads zeta^2 = 3Q-1."
+  - "on the bound the recurrence's companion matrix is a nonzero nilpotent"
+    (the Ramanujan-bound sentence).
+  - Card B13: "ISCO-type generator [[0,1],[-k^2,0]]: A^2 = -k^2 I; at k = 0
+    nonzero nilpotent".
+  So the general principle, the four named instances and the ISCO card are all in
+  v15 exactly as reported.
+
+VERIFIED INDEPENDENTLY (ISCO half), from bh_isco_10.py in
+10.5281/zenodo.23493466 (black hole v10), checks/bh_isco_10.py and its .out
+  - radial wobble: M = [[0,1],[-V''/2,0]], and on the circular family
+    V''/2 = (r-6)/(r^3 (r-3)), so M is a nonzero Jordan block exactly at r = 6.
+    The script's kill condition I2 passes: M6 = [[0,1],[0,0]].
+  - unfolding: gap/sqrt(|r-6|) -> 0.078567 on both sides; since V''/2 has
+    derivative 1/648 at 6, the constant is 2/sqrt(648) = sqrt(2)/18. So the quoted
+    ISCO constant sqrt(2)/18 is right, and I can reproduce it to six digits.
+
+NOT IN THE CORPUS (peel half)
+  No deposited text or script states that the peel wall is a nilpotent. What the
+  peel paper (10.5281/zenodo.24432624, v1.1) actually proves, in
+  lean/LoopWall.lean, is a reflection condition: with z the peel step and
+  Gamma = (z-1)/(z+1), the wall is Gamma^2 = 1/2, equivalently z = 3+2*sqrt(2),
+  and it is proved equivalent to the equal-face condition sinh h_a sinh h_b = 1
+  (theorems wall_quadratic, outside_iff, sinh_sq_form). That is a different
+  statement from a traceless nilpotent.
+  I also searched all 43 records for "W+1", "discriminant" near 128, and
+  "kappa sqrt(delta) -> sqrt(2)": nothing. So the peel-wall nilpotency, its
+  complex traceless W, the discriminant law 128*delta and the constant sqrt(2)
+  are a proposal, not a recorded result.
+
+ARITHMETIC TO FIX
+  The two constants sqrt(2)/18 and sqrt(2) differ by a factor of 18, not 36.
+  (Their squares differ by 324; the gap constants differ by 18.)
+
+WHAT THIS MEANS FOR THE TWO EDITS
+  1. Citing v15's principle and presenting the ISCO as its real instance: safe.
+     Both sides are in the record and the constant is reproducible.
+  2. Presenting the peel wall as the complex instance: needs one computation
+     shipped first - exhibit W, prove tr(W+1) = 0 and (W+1)^2 = 0 with W+1 != 0,
+     and compute the discriminant unfolding. Until that exists, the comparison is
+     an analogy, and by the paper's own November grading that is the ANALOGY or
+     MODEL grade, not EXACT or DERIVED. Writing it as an instance of a proved
+     principle without the certificate would break the paper's own discipline -
+     the same failure mode the grading scheme was introduced to catch.

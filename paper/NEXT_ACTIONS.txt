@@ -1,0 +1,157 @@
+NEXT ACTIONS - the short list
+=============================
+2026-11-23.  Three things here.  Two need your GitHub account; one needs your
+Zenodo account.  Nothing else on this list needs you.
+
+Everything below is checked, not remembered.  The receipts are in
+paper/notes/lean_evidence/README.txt (items 1 and 2) and
+paper/notes/lean_evidence/DEPOSIT_cmao.md (the deposit checklist).
+
+
+THING 1 - SHIP THE NEUTRINO LEAN EVIDENCE (record 10.5281/zenodo.23858157)
+--------------------------------------------------------------------------
+The claim in the paper is already true and already backed by CI.  What is
+missing is that a reader cannot see it.
+
+  repository  github.com/dicipler-pixel/neutrinos-leave-lean
+  commit      5b7b5cb55032cf7ffb46f67cc1dc591cb22419f1   (31 Oct 2026, 18:40 CDT)
+  CI run      https://github.com/dicipler-pixel/neutrinos-leave-lean/actions/runs/41253547440
+              "Lean proof check", push, completed SUCCESS, 31 Oct 23:41 UTC
+  second run  41253552358 (pull_request, same SHA, same result)
+  17 files, 76 theorems/lemmas, 0 sorry.  The job's 11 steps are all success,
+  including the four Appendix C names: build every module / replay every module
+  in the independent kernel checker / axiom audit, theorem inventory and false
+  controls / keep the evidence.
+
+  1. Open the run URL above, signed in as yourself.
+     - Because you are the author, two extra buttons appear at the top right:
+       "Re-run all jobs" and, under the run's summary, the artifact.
+  2. Download the artifact named "lean-evidence" (7,693 bytes, created
+     31 Oct 23:47, not expired).  Artifact downloads are authenticated even for
+     public repositories - that is the only reason this step needs you.
+  3. Add it to the Zenodo record as a second file, or deposit it as a small
+     supplement with "isSupplementTo 10.5281/zenodo.23858157".
+  4. Edit Appendix C so the sentence carries the run, not only the commit:
+       "the build at commit 5b7b5cb (31 October 2026), CI run 41253547440,
+        compiles every module ..."
+  5. Two smaller repairs in the same record:
+     - the 1 November PDF prints the repository as "github.com/dicipler-pixel/n",
+       truncated at a line break.  The 14 November PDF has it in full.
+     - the repository README at that commit says the files "have not yet been
+       compiled".  That was true of the author's laptop and is why CI is the
+       check of record; as written it reads as an admission.  Add one line
+       pointing at the run.
+
+
+THING 2 - GET A GREEN RUN AT THE CMAO COMMIT (record 10.5281/zenodo.24403983)
+-----------------------------------------------------------------------------
+Count Me as One names 280 theorems from github.com/dicipler-pixel/cmao-combined-lean
+at commit 3a4902ccf187943d220900009da96dd6578aa982.  The sources there are the
+cited ones (3a4902cc..HEAD touches README.md only, 32 insertions, zero .lean
+files).  But GitHub Actions reports ZERO workflow runs at 3a4902cc, and the
+repository's verification/report.json therefore stands with nothing behind it.
+
+  1. Open the repository's Actions tab, pick the workflow, and use "Run workflow"
+     on the branch that contains 3a4902cc - or open any existing run whose head
+     SHA is 3a4902cc and press "Re-run all jobs".  (An empty commit will NOT do:
+     it produces a different SHA and leaves the cited one still bare.)
+  2. When it is green, put the run URL in the paper next to the commit.
+  3. Then deposit per paper/notes/lean_evidence/DEPOSIT_cmao.md.  The one thing
+     not to get wrong: the local receipt being built here is Lean 4.35.0 with a
+     locally installed Mathlib, NOT the pinned v4.36.0-rc2, so it corroborates
+     rather than reproduces the project's own gate.  Say so in the description.
+
+
+THING 3 - ONE METADATA FIX
+--------------------------
+Record 10.5281/zenodo.24403983 (Count Me as One) carries no ORCID.  That is why
+your ORCID inventory returned 42 records when you have 43.  Add
+0009-0006-4645-5643 to it.
+
+
+WHAT IS RUNNING WHILE YOU READ THIS
+------------------------------------
+Two local Lean recomputations, as corroboration only, writing their receipts to
+.scratch/lean_evidence/neutrinos/ and .scratch/lean_evidence/cmao/.  They will
+NOT reproduce the pinned toolchains and are not presented as doing so.
+
+  An earlier attempt at these was wrong in a way worth knowing about: the first
+  driver built modules in alphabetical order, so nine FalseControls modules were
+  compiled before the modules they import and "failed" for a missing .olean.
+  Left alone, that receipt would have said 8 of 17 modules build.  It is being
+  redone in dependency order; the corrected driver resumes and writes its
+  receipt after every file, so a kill cannot leave a half-truth behind.
+
+
+THING 4 - ONE SENTENCE IN THE MANUSCRIPT THAT MUST CHANGE
+---------------------------------------------------------
+This one is about the mathematics, not the packaging, and it came out of the
+audit rather than out of drafting.
+
+Both the manuscript (line 232) and research/epoch-contract/verify_ak.py (lines
+6, 162-164) write the contract condition on the label set as
+
+    a + b != 0 for every nonzero (a, b) in X,   X a finite subset of Z^2,
+
+and the checker implements it coordinatewise: it fails the file when a+b == 0.
+That is NOT the same as "no label and its negative are both in X".  Under the
+weaker reading, X = {(0,0),(1,-1)} is admissible, and a one-site tower with the
+single generator (1,-1) scores (0+1)/1 = 1, far under 67/40.  The conjecture
+would be false.  So the coordinatewise reading is forced, and the sentence
+should say so in words rather than rely on the reader.
+
+Before you deposit, put the benchmark's own sentence next to it as a quotation.
+I fetched the Epoch page on 23 November 2026 and got only page boilerplate back,
+so the paper should quote the sentence itself rather than paraphrase it.
+
+
+THING 5 - DO NOT CLAIM 7/4 AS NEW
+---------------------------------
+The benchmark's own prompt says, in terms: "The best-known current value is
+slightly greater than 1.675, derived from an intricate construction.  An easier,
+but non-trivial construction gives 1.75."  So 7/4 is the easier construction the
+problem statement itself names.  Paper 2 should attribute it there.  What is new
+in the four-vertex section is the completeness classification (completes iff
+q = 2, closure exactly {0} at q = 1) and the exact rank-one projector, not the
+score.
+
+A search on 23 November 2026 also surfaced a third-party document at
+projectforty2.ai describing "An Explicit 2 x 2-Minimal Forcing Certificate at
+S = 7/4" for the same problem.  I have not read it.  Read it before writing any
+novelty sentence about that certificate; if it holds up, it is prior art.
+
+
+THING 6 - THE 240 CERTIFICATES, AND THE ZENODO PACKAGE   [RESOLVED]
+-------------------------------------------------------------------
+You found them in the public operator-first repository at commit 5d065097,
+inside the preserved compound-eye-0.4 release. They are now in this repository at
+
+    repro/frontier/certificates/random/000.json .. 239.json
+
+with a README recording where they came from and a SHA256SUMS.txt over all 240,
+copied not moved from the source. The check runs for real:
+
+    AK_REQUIRE_RANDOM=1 python3 repro/legacy_dag/verify_engine.py
+    -> all_passed: true, random_existing_certificates_checked: 240,
+       "CHECKED 240 of 240", 6.2 s
+
+and the tracked receipt repro/legacy_dag/results/engine_verification.json now
+records 240. Four entries in the root SHA256SUMS.txt were refreshed as a
+consequence (verify_engine.py, engine_verification.json, positive_control.json.gz
+and the new certificates directory), after which both release gates pass:
+quick PASS and --full PASS over 293 payload hashes.
+
+Reference [2] is also resolved: the 31 August 2026 note is reproduced inside the
+package as references/constructible_proofs_2026-08-31.pdf, byte-identical to the
+Drive original (SHA-256 9428fd5d...8d392), and the paper now cites it as
+reproduced here rather than as an archive item.
+
+The Zenodo package is rebuilt and verified, now including the 240 certificates and
+the reproduced note:
+    paper/paper2/zenodo/                             284 files, 3.64 MB
+    paper/paper2/arithmetic_kakeya_zenodo_2026-11-23.tar.gz
+    SHA-256 2cc332b31e6da8c56d291fca9060e85f80cfd8457c2734b2a9386859b411f445
+    paper/paper2/arithmetic_kakeya_zenodo_2026-11-23.tar.gz.sha256
+I could not upload it: this environment has no Zenodo connection and I will not
+ask for a token. Upload the tarball, copy the fields from
+paper/paper2/zenodo/ZENODO_METADATA.txt, and put the ORCID in the form.
