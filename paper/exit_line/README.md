@@ -3,8 +3,9 @@
 Jeromie Beasley, 4 November 2026; revised 1 December 2026.
 
 This archive holds everything behind the numbers and the machine-checked steps of the paper
-*The Weight Between and the Exit Line*. The paper itself (PDF) is uploaded beside this archive.
-This archive carries no HTML edition; the PDF is the deliverable.
+*The Weight Between and the Exit Line*. The paper itself (PDF) accompanies this archive and is
+deposited beside it when the archive is released; UPLOAD_STEPS.txt gives those steps. This
+archive carries no HTML edition; the PDF is the deliverable.
 
 **What is new in v6.** A referee read of v5 found two defects, and the consolidation was added.
 (1) Equation (3) was missing the $(d\xi)^2$ in the numerator; it is restored. (2) Lemma 5.8 now

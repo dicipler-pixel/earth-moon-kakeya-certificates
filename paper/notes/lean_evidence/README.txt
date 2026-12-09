@@ -1,7 +1,8 @@
 Lean evidence for the two November papers: what exists, what to ship
 ====================================================================
-2026-11-23. Files here: DEPOSIT_cmao.md (checklist), this note, and two build
-directories produced by build_evidence*.py (see receipts inside them).
+2026-11-23. Files here: DEPOSIT_cmao.md (checklist) and this note. The two build directories
+produced by build_evidence*.py are NOT included: they are working evidence, they are not
+shipped, and the receipts printed below are the record of what they returned.
 
 ITEM 1 - THE NEUTRINO LEAN: the evidence already exists, it is just not shipped
   Repository  github.com/dicipler-pixel/neutrinos-leave-lean (public)

@@ -94,7 +94,7 @@ single most consequential drift, because it inverts the value of the most natura
 constructive trivialisation. A construction proves the theorem and loses the game.
 
 **Drift 3 — scoring.** `2^(1−k)` means a row held by twenty teams pays one part in 524,288 per
-team, while a row held by one team pays a half. The scoreboard therefore rewards **finding an
+team, while a row held by one team pays the whole point and a row held by two pays a half. The scoreboard therefore rewards **finding an
 uncontested row**, not proving a stronger theorem. A team can improve its standing by solving an
 easier row nobody else bothered with, and two teams tied on a hard row both do worse than each
 alone on two easy ones. Nothing about this is hidden; it is simply not the conjecture.
@@ -214,7 +214,8 @@ Every quantitative claim above is reproducible from the challenge's own artefact
   "Stable AC moves" and "Reachability" sections.
 - Road counts, fixed-point and isolation measurements, the 3.74-million-state shortcut search, and
   the 400-million-state rank-3 total: recorded with exact commands in the working notes for this
-  campaign (`FINDINGS.md`, `STATUS_20261130.md`).
+  campaign (`FINDINGS.md`, `STATUS_20261130.md`). Those notes are not in this repository, so these
+  figures are reported, not reproducible from it.
 - Kakeya: Katz–Tao arXiv:math/9906097v3; Lemm arXiv:1404.3745v2, Theorems 2.1 and 2.2;
   Green–Ruzsa arXiv:1712.02108; and the FrontierMath problem statement as quoted, which carries no
   citation for the 3/2 sentence.

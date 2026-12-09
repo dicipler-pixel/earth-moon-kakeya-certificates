@@ -1,6 +1,6 @@
 # The mirror test: $\Gamma\Gamma'=\tfrac12$ against the peel archive
 
-30 November 2026. Script: `paper/notes/mirror_test.py`. Data: the deposited peel table v1.1
+30 November 2026. Script: `paper/exit_line/notes/mirror_test.py`, beside this note. Data: the deposited peel table v1.1
 (Zenodo `24432624`), whose HTML carries the full JSON — 85 elements, 3,570 steps, and the
 $\Gamma^2$ of each step. **The Z ≤ 85 restriction travels with every count below**: the table
 itself notes that over all 118 elements the step count is 5,714, not 3,570.

@@ -33,7 +33,7 @@ it is a claim about the Discovery board.
 | rows with a road the official verifier accepts | 3,331 |
 | distinct (row, move-list) pairs harvested | 13,004 |
 | rows at the live record | 1,037 |
-| rows exactly one move off | 158 |
+| rows exactly one move off | 159 (86 AC, 73 Stable) |
 | rows where our verified road ties an uncredited record | **0** |
 
 Sources merged: the 11.7 MB master workbook split into 52 CSVs, `OUR_BEST_ROADS_20261015.txt`,
@@ -103,11 +103,16 @@ untouched: this is a report about a scoring board.
 
 ## 6. What is left as the record
 
-`research/acc/` holds the corpus (`build/verified_best.json`, 3,331 rows), the two webs, the tools
-(`acclib.py`, `shorten.py`, `acc_search`, `acc_climb`, `acc_meet`, `goalball`, `acc_window`, the
-bluepug bridge), the findings ledger (`FINDINGS.md` §1–§7h), the live export and its re-pricing
-(`LIVE_PRICING.md`), the family analysis (`FAMILIES.md`), the swarm member directories with their
-reports and logs under `.ultramath/`, and this report. Nothing was sent, pushed or published.
+The work described here was done in a working tree that held the corpus
+(`build/verified_best.json`, 3,331 rows), the two webs, the tools (`acclib.py`, `shorten.py`,
+`acc_search`, `acc_climb`, `acc_meet`, `goalball`, `acc_window`, the bluepug bridge), the findings
+ledger (`FINDINGS.md` §1–§7h), the live export and its re-pricing (`LIVE_PRICING.md`), the family
+analysis (`FAMILIES.md`) and the swarm member directories under `.ultramath/`.
+
+**None of that is in this repository.** The public tree carries this report and nothing else from
+the campaign: the corpus, the tools, the ledger and the member reports are working material and
+were not published. The numbers below are therefore not reproducible from this repository, only
+checkable against the board pulls they name. Nothing was sent, pushed or published to SAIR.
 
 ## 7. Addendum, 30 November — two corrections to my own referee note
 

@@ -1,7 +1,7 @@
 NEXT ACTIONS - the short list
 =============================
-2026-11-23.  Three things here.  Two need your GitHub account; one needs your
-Zenodo account.  Nothing else on this list needs you.
+2026-11-23.  Six things here.  Two need your GitHub account; one needs your
+Zenodo account; the rest need only that you read them.  Nothing else on this list needs you.
 
 Everything below is checked, not remembered.  The receipts are in
 paper/notes/lean_evidence/README.txt (items 1 and 2) and
